@@ -17,7 +17,7 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
 ## Layout
 
 - `src/index.njk` — the only page; just includes the sections in order
-- `src/_includes/base.njk` — page shell, fonts, meta
+- `src/_includes/base.njk` — page shell and meta
 - `src/_includes/sections/` — the homepage sections (hero, about, projects, contact),
   each used once; edit the page copy here
 - `src/_includes/components/` — reusable Nunjucks partials, plus the `sectionContent`
@@ -42,7 +42,7 @@ reset → theme → compositions → components → utilities → exceptions
 - **theme/** — design tokens (type scale, space scale, colors, semantic vars)
 - **compositions/** — layout primitives à la Every Layout (`.sidebar`, `.cluster`, `.flow`, etc.)
 - **components/** — page-specific styles (`.site-header`, `.project-list`, etc.)
-- **utilities/** — single-purpose helpers (`.region`, `.text-balance`, font features)
+- **utilities/** — single-purpose helpers (`.region`, `.text-balance`, type steps)
 - **exceptions/** — page- or context-scoped overrides (currently homepage-only)
 
 ## Cache-busting
