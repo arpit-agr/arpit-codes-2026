@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import axe from "axe-core";
 import * as playwright from "playwright";
-import { compare, contactSheets } from "./lib/images.mjs";
+import { compareToBaseline, contactSheets, toBaseline } from "./lib/images.mjs";
 import { followInPageLinks, walk } from "./lib/keyboard.mjs";
 import { checkExternal, checkLocal, collectUrls } from "./lib/links.mjs";
 import { serve } from "./lib/server.mjs";
@@ -52,6 +52,9 @@ const AXE_TAGS = [
 	"wcag22aa",
 	"best-practice",
 ];
+// Dark mode has the same layout as light, only recoloured, so the baseline keeps
+// it at one size. Every dark page is still opened, checked and put in look/.
+const inBaseline = (name) => !/-(phone|wide)-dark\b/.test(name);
 // Two runs of an unchanged site differ by 0 pixels; this only absorbs noise.
 const MAX_CHANGED_PIXELS = 10;
 const MAX_WEIGHT_GROWTH = 1.02;
@@ -514,7 +517,7 @@ async function checkLinks(run) {
 	return counts;
 }
 
-function compareWithBaseline(report, shots) {
+async function compareWithBaseline(report, shots) {
 	const file = path.join(BASELINE, "report.json");
 	if (!fs.existsSync(file)) {
 		add(
@@ -598,12 +601,16 @@ function compareWithBaseline(report, shots) {
 	}
 
 	for (const [name, shot] of Object.entries(shots)) {
-		const old = path.join(BASELINE, "screenshots", `${name}.png`);
+		if (!inBaseline(name)) continue;
+		const old = path.join(BASELINE, "screenshots", `${name}.webp`);
 		if (!fs.existsSync(old)) {
 			add("changed", "Visual", `${name}: no baseline picture`);
 			continue;
 		}
-		const { pixels, resized, diff } = compare(fs.readFileSync(old), shot);
+		const { pixels, resized, diff } = await compareToBaseline(
+			fs.readFileSync(old),
+			shot,
+		);
 		if (pixels > MAX_CHANGED_PIXELS || resized) {
 			fs.mkdirSync(path.join(OUTPUT, "diffs"), { recursive: true });
 			fs.writeFileSync(path.join(OUTPUT, "diffs", `${name}.png`), diff);
@@ -762,7 +769,7 @@ if (args["save-baseline"]) {
 		}
 	}
 } else {
-	compareWithBaseline(report, shots);
+	await compareWithBaseline(report, shots);
 }
 
 const { verdict, text } = summarise(report);
@@ -787,10 +794,16 @@ if (args["save-baseline"]) {
 	}
 	fs.rmSync(BASELINE, { recursive: true, force: true });
 	fs.mkdirSync(BASELINE, { recursive: true });
-	for (const item of ["screenshots", "report.json", "summary.md"]) {
-		fs.cpSync(path.join(OUTPUT, item), path.join(BASELINE, item), {
-			recursive: true,
-		});
+	for (const item of ["report.json", "summary.md"]) {
+		fs.cpSync(path.join(OUTPUT, item), path.join(BASELINE, item));
+	}
+	fs.mkdirSync(path.join(BASELINE, "screenshots"));
+	for (const [name, shot] of Object.entries(shots)) {
+		if (!inBaseline(name)) continue;
+		fs.writeFileSync(
+			path.join(BASELINE, "screenshots", `${name}.webp`),
+			await toBaseline(shot),
+		);
 	}
 	console.log(`Baseline saved in ${path.relative(REPO, BASELINE)}`);
 }

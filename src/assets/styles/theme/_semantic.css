@@ -6,15 +6,12 @@
 		--region-space: var(--space-l-xl);
 
 		--cluster-gap: var(--space-s);
-		--grid-gap: var(--space-s);
 		--repel-gap: var(--space-s);
 		--sidebar-row-gap: var(--space-l);
 		--sidebar-column-gap: var(--space-m);
 		--sidebar-gap: var(--sidebar-row-gap) var(--sidebar-column-gap);
 		--sidebar-content-min-width: 19rem;
 		--sidebar-wrap-at: 60%;
-		--stack-gap: var(--space-s);
-		--switcher-gap: var(--space-s);
 
 		--font-body: var(--font-sans);
 		--font-heading: var(--font-sans);
@@ -34,9 +31,6 @@
 			var(--black-tint-80)
 		);
 
-		/* brand color */
-		--brand-color: var(--blue);
-
 		/* link */
 		--link-color: var(--text-color);
 		--link-bg-color: var(--body-bg-color);
@@ -46,7 +40,6 @@
 
 		/* border */
 		--border-color: light-dark(var(--black-tint-80), var(--black-tint-25));
-		--input-border-color: var(--text-color);
 
 		/* focus state */
 		--focus-bg-color: var(--fluorescent-green);
@@ -54,15 +47,5 @@
 
 		/* error state */
 		--error-color: var(--red);
-
-		/* success state */
-		--success-color: var(--green);
-
-		/* hover state */
-		--hover-bg-color: light-dark(var(--black-tint-80), var(--black-tint-25));
-
-		/* selected state */
-		/*--color-selection-bg: light-dark();
-			--color-selection-text: light-dark();*/
 	}
 }

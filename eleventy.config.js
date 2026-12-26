@@ -6,7 +6,7 @@ export default async function (eleventyConfig) {
 
 	//Passthrough copy
 	eleventyConfig.addPassthroughCopy("./src/assets/fonts");
-	eleventyConfig.addPassthroughCopy("./src/assets/img/og.jpeg");
+	eleventyConfig.addPassthroughCopy("./src/assets/img/share-image.png");
 	eleventyConfig.addPassthroughCopy({ "./src/assets/favicons": "/" });
 
 	// Lightning CSS. The bundling and fingerprinting happen once per build in
@@ -38,6 +38,8 @@ export default async function (eleventyConfig) {
 		// output image widths
 		widths: ["auto"],
 	});
+
+	eleventyConfig.addFilter("year", (date) => date.slice(0, 4));
 
 	eleventyConfig.addWatchTarget("./src/assets/styles");
 }

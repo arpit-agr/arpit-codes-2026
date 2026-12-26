@@ -1,0 +1,76 @@
+---
+layout: base.njk
+---
+
+{% from "components/section-content.njk" import sectionContent %}
+
+{#
+	The shell of a case study. The page itself holds the story, as sections made
+	with the sectionContent macro. Its front matter holds:
+
+	titleLines  the project's name, split so that one line crosses the spine
+	stem        { line, at }: which line has the letter whose stem becomes the
+	            spine, and how far into it that stem starts, in em. See
+	            components/_spine.css.
+	lede, role, year, tools
+#}
+<main
+	id="main"
+	class="spine spine-from-title"
+	style="--stem-line: {{ stem.line }}; --stem-at: {{ stem.at }}"
+>
+	<header class="page-header region">
+		<div class="flow wrapper">
+			{% include "components/page-title.njk" %}
+			<div class="with-ghost-sidebar">
+				<div class="section-body flow text-box-trim-both">
+					<p class="page-lede">{{ lede | safe }}</p>
+					<dl class="facts">
+						<div>
+							<dt>Role</dt>
+							<dd>{{ role }}</dd>
+						</div>
+						<div>
+							<dt>Year</dt>
+							<dd>{{ year }}</dd>
+						</div>
+						<div>
+							<dt>Made with</dt>
+							<dd>{{ tools }}</dd>
+						</div>
+					</dl>
+					<ul class="cluster" role="list">
+						<li><a href="{{ project.url }}">Visit the site</a></li>
+						<li><a href="{{ project.repo }}">Read the code</a></li>
+					</ul>
+					<picture class="case-picture">
+						<img
+							src="{{ project.thumbnail }}"
+							alt="{{ project.thumbnailAlt }}"
+							eleventy:widths="600,900,1300"
+							sizes="(min-width: 80rem) 39rem, calc(100vw - 3rem)"
+						/>
+					</picture>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	{{ content | safe }}
+
+	<section class="region">
+		{% call sectionContent("more", "More projects", "text-box-trim-both") %}
+			<ul class="flow" role="list">
+				{%- for other in projects %}
+					{%- if other.featured and other.slug != project.slug %}
+						<li>
+							<a href="/projects/{{ other.slug }}/">{{ other.title }}</a>
+							<p class="step-0">{{ other.summary }}</p>
+						</li>
+					{%- endif %}
+				{%- endfor %}
+			</ul>
+		{% endcall %}
+	</section>
+	{% include "sections/contact.njk" %}
+</main>

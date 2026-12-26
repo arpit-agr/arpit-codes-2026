@@ -1,5 +1,41 @@
 import pixelmatch from "pixelmatch";
 import { PNG } from "pngjs";
+import sharp from "sharp";
+
+// Colour levels per channel are this far apart in a stored baseline picture.
+const LEVEL = 51;
+
+/**
+ * Rounds colours to a few levels. Text edges come in hundreds of shades that
+ * make a picture large and tell a reviewer nothing. Both pictures of a
+ * comparison are rounded, so an unchanged page still matches exactly.
+ */
+function reduceColours(png) {
+	const { data } = png;
+	for (let i = 0; i < data.length; i++) {
+		if (i % 4 !== 3) data[i] = Math.round(data[i] / LEVEL) * LEVEL;
+	}
+	return png;
+}
+
+/** Turns a PNG buffer into the small lossless WebP kept in the baseline. */
+export async function toBaseline(buffer) {
+	const { data, width, height } = reduceColours(PNG.sync.read(buffer));
+	return sharp(data, { raw: { width, height, channels: 4 } })
+		.removeAlpha()
+		.webp({ lossless: true, effort: 6 })
+		.toBuffer();
+}
+
+async function fromBaseline(buffer) {
+	const { data, info } = await sharp(buffer)
+		.ensureAlpha()
+		.raw()
+		.toBuffer({ resolveWithObject: true });
+	const png = new PNG({ width: info.width, height: info.height });
+	data.copy(png.data);
+	return png;
+}
 
 function pad(png, width, height) {
 	if (png.width === width && png.height === height) return png;
@@ -10,8 +46,18 @@ function pad(png, width, height) {
 
 /** Compares two PNG buffers. A size change always counts as a difference. */
 export function compare(before, after) {
-	const a = PNG.sync.read(before);
-	const b = PNG.sync.read(after);
+	return difference(PNG.sync.read(before), PNG.sync.read(after));
+}
+
+/** Compares a picture kept in the baseline with a new PNG buffer. */
+export async function compareToBaseline(kept, after) {
+	return difference(
+		await fromBaseline(kept),
+		reduceColours(PNG.sync.read(after)),
+	);
+}
+
+function difference(a, b) {
 	const width = Math.max(a.width, b.width);
 	const height = Math.max(a.height, b.height);
 	const diff = new PNG({ width, height });

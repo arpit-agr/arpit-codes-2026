@@ -1,0 +1,152 @@
+---
+description: How I turned a cleaning supplier’s print catalogue into one structured data file, and a fast, searchable site generated from it.
+titleLines: [Ambco, Hygiene Care]
+stem: { line: 1, at: 1.027 }
+lede: Ambco sells professional cleaning tools, and had a print catalogue but no website. I turned that catalogue into one data file, and a searchable site generated from it.
+role: Solo, from information architecture to launch
+year: 2023
+tools: Eleventy, Nunjucks, CSS, Tailwind for utilities, and Pagefind
+---
+
+{% from "components/section-content.njk" import sectionContent %}
+
+<section class="region">
+	{% call sectionContent("problem", "The problem", "flow text-box-trim-both") %}
+		<p>
+			Ambco Hygiene Care is a Mumbai business that makes and trades cleaning
+			tools. Its range covers 12 manufacturers, including 3M, Kimberly-Clark and
+			Origami, and it had no website.
+		</p>
+		<p>
+			That range lived in a print catalogue and a spreadsheet. Both were laid
+			out for people to read. A website needed the structure underneath.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("data", "One file, five levels", "flow text-box-trim-both") %}
+		<p>
+			I worked out the structure in FigJam before writing any code. The whole
+			catalogue sits in one JSON file, five levels deep.
+		</p>
+		<figure class="flow">
+			<ol class="levels" role="list">
+				<li><b>Category</b> Housekeeping <span>1 of 8</span></li>
+				<li><b>Subcategory</b> Mops <span>1 of 21</span></li>
+				<li><b>Manufacturer</b> Kleenal <span>1 of 12</span></li>
+				<li><b>Product type</b> Dry mops <span>1 of 52</span></li>
+				<li><b>Variant</b> FS-40/FS-60 <span>1 of 169</span></li>
+			</ol>
+			<figcaption>
+				The path to one product, and how many there are at each level.
+			</figcaption>
+		</figure>
+		<p>
+			The structure didn’t survive contact with the products unchanged. Details
+			such as where to use something began as plain text, and had to become a
+			label with content. That file changed in 22 commits, more than any other
+			in the project.
+		</p>
+		<p>
+			In the client’s spreadsheet, some product codes were used for more than
+			one product, so a code alone couldn’t identify anything. On the site, no
+			two of the 169 variants share a code.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("templates", "One template, eight pages", "flow text-box-trim-both") %}
+		<p>
+			A single template turns the data into all 8 category pages. To add a
+			product, you edit the data and leave the HTML alone.
+		</p>
+		<figure class="screens flow">
+			<div>
+				<picture>
+					<img
+						src="/assets/img/case-studies/ambco-card-metal.webp"
+						alt="Product card headed FS-40/FS-60, by Kleenal. A photo shows a flat mop with a cream fringe and a black fitting. The description reads: Metal frame 40 cm/60 cm with cotton refill/acrylic blue refill."
+						loading="lazy"
+						decoding="async"
+						eleventy:widths="400,700,1016"
+						sizes="auto, (min-width: 80rem) 19rem, (min-width: 38rem) calc(50vw - 2rem), calc(100vw - 3rem)"
+					/> </picture
+				><picture>
+					<img
+						src="/assets/img/case-studies/ambco-card-plastic.webp"
+						alt="Product card headed PFS-40/PFS-60, by Kleenal. A photo shows a flat mop with a dark blue fringe and a bright blue fitting. The description reads: Plastic frame 40 cm/60 cm with cotton refill/acrylic blue refill."
+						loading="lazy"
+						decoding="async"
+						eleventy:widths="400,700,1016"
+						sizes="auto, (min-width: 80rem) 19rem, (min-width: 38rem) calc(50vw - 2rem), calc(100vw - 3rem)"
+					/>
+				</picture>
+			</div>
+			<figcaption>Two of the 169 cards, from the Housekeeping page.</figcaption>
+		</figure>
+		<p>
+			The template also looks after the headings. Some categories have only one
+			subcategory, so a heading for it would say nothing new. There, the
+			template skips it and moves the product types up a level, so no page has a
+			gap in its outline.
+		</p>
+		<p>
+			The project started from the Eleventy Excellent template. I took out the
+			pages, posts, fonts and icons it didn’t need, and replaced its design
+			tokens, reset and styles.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("search", "Search that has a plan B", "flow text-box-trim-both") %}
+		<p>
+			Search runs in the browser with Pagefind, and keeps the query in the
+			address, so a search can be bookmarked or sent to a colleague.
+		</p>
+		<p>
+			If JavaScript doesn’t run, the same form sends the search to DuckDuckGo
+			instead of doing nothing.
+		</p>
+		<figure class="screens flow">
+			<div>
+				<picture>
+					<img
+						src="/assets/img/case-studies/ambco-search.webp"
+						alt="Search results on the Ambco site. The search box contains FS-40, and below it is the heading: 1 result for FS-40. The result is titled Housekeeping, with the matching code, FS-40/FS-60, highlighted in yellow in an excerpt from that page."
+						loading="lazy"
+						decoding="async"
+						eleventy:widths="480,800,1200"
+						sizes="auto, (min-width: 33rem) 30rem, calc(100vw - 3rem)"
+					/>
+				</picture>
+			</div>
+			<figcaption>
+				A search for a product code finds the page that has it.
+			</figcaption>
+		</figure>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("result", "How it holds up", "flow text-box-trim-both") %}
+		<p>
+			Lighthouse scores it 98 to 100 on the pages tested, on mobile and desktop.
+			It’s still live, and in August 2026 I updated it, upgraded its search and
+			made the home page load its pictures only when they’re needed.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("next", "What I’d fix next", "flow text-box-trim-both") %}
+		<p>
+			Search finds categories, not products. Look for a product code and you get
+			the right page, but you still have to find the product on it. The data
+			already knows where everything is, so I’d give each product type its own
+			search result that links straight to it.
+		</p>
+	{% endcall %}
+</section>

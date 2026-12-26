@@ -1,0 +1,188 @@
+@layer components {
+	/*
+		FIGURES
+		The case studies explain things with HTML and CSS instead of pictures, so
+		they stay readable, zoomable and nearly free to download. Pictures are for
+		what only a picture can show: the finished work.
+	*/
+
+	figure {
+		--measure: none;
+		container-type: inline-size;
+
+		> * + * {
+			--flow-space: var(--space-s);
+		}
+	}
+
+	figcaption {
+		color: var(--secondary-text-color);
+		font-family: inherit;
+		font-size: var(--step-0);
+		text-wrap: balance;
+	}
+
+	/*
+		Crops of the finished sites, taken at phone width so their text is still
+		readable on a phone. One fills up to 30rem; two sit side by side if they fit.
+	*/
+	.screens {
+		> div {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+			gap: var(--space-s);
+
+			&:not(:has(picture + picture)) {
+				max-inline-size: 30rem;
+			}
+		}
+
+		img {
+			inline-size: 100%;
+			border: var(--border-width-hairline) var(--border-style)
+				var(--border-color);
+		}
+	}
+
+	/*
+		The cascade as steps. In a narrow column each step starts further in and
+		runs to the edge. With room, it's the layout of cascade.arpit.codes.
+	*/
+	.staircase {
+		display: grid;
+		grid-template-columns: repeat(6, 0.625rem) 1fr;
+		grid-template-areas:
+			"step-1 step-1 step-1 step-1 step-1 step-1 step-1"
+			". step-2 step-2 step-2 step-2 step-2 step-2"
+			". . step-3 step-3 step-3 step-3 step-3"
+			". . . step-4 step-4 step-4 step-4"
+			". . . . step-5 step-5 step-5"
+			". . . . . step-6 step-6"
+			". . . . . . step-7";
+		gap: var(--space-3xs);
+		counter-reset: step;
+
+		li {
+			padding: var(--space-2xs);
+			border: var(--border-width-thin) var(--border-style) currentColor;
+			font-size: var(--step-0);
+			font-weight: var(--font-weight-semibold);
+			line-height: var(--leading-tight);
+			counter-increment: step;
+
+			&::before {
+				content: counter(step) " ";
+				font-family: var(--font-display);
+			}
+
+			&:nth-child(1) {
+				grid-area: step-1;
+			}
+			&:nth-child(2) {
+				grid-area: step-2;
+			}
+			&:nth-child(3) {
+				grid-area: step-3;
+			}
+			&:nth-child(4) {
+				grid-area: step-4;
+			}
+			&:nth-child(5) {
+				grid-area: step-5;
+			}
+			&:nth-child(6) {
+				grid-area: step-6;
+			}
+			&:nth-child(7) {
+				grid-area: step-7;
+			}
+		}
+
+		@container (width >= 36rem) {
+			grid-template-columns: repeat(7, 1fr);
+			grid-template-rows: repeat(9, 1.75rem);
+			grid-template-areas:
+				"step-1 . . . . . ."
+				"step-1 step-2 . . . . ."
+				"step-1 step-2 step-3 . . . ."
+				"step-1 step-2 step-3 step-4 . . ."
+				". step-2 step-3 step-4 step-5 . ."
+				". . step-3 step-4 step-5 step-6 ."
+				". . . step-4 step-5 step-6 step-7"
+				". . . . step-5 step-6 step-7"
+				". . . . . step-6 step-7";
+
+			li {
+				font-size: 0.8125rem;
+
+				&::before {
+					display: block;
+					margin-block-end: var(--space-3xs);
+					font-size: var(--step-2);
+					line-height: var(--leading-none);
+				}
+			}
+		}
+	}
+
+	/* Big numbers with a date under each */
+	.tally {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-s) var(--space-l);
+
+		> div {
+			display: flex;
+			flex-direction: column-reverse;
+			gap: var(--space-xs);
+		}
+
+		dt {
+			font-size: var(--step-0);
+			font-weight: inherit;
+		}
+
+		dd {
+			margin: 0;
+			font-family: var(--font-display);
+			font-size: var(--step-5-4);
+			line-height: var(--leading-none);
+		}
+	}
+
+	/* One path through nested data, each level further in */
+	.levels {
+		li {
+			display: flex;
+			flex-wrap: wrap;
+			column-gap: var(--space-2xs);
+			align-items: baseline;
+			padding-block: var(--space-2xs);
+			padding-inline-start: var(--space-xs);
+			border-inline-start: var(--border-width-thick) var(--border-style)
+				currentColor;
+			border-block-end: var(--border-width-hairline) var(--border-style)
+				var(--border-color);
+			line-height: var(--leading-snug);
+
+			&:nth-child(2) {
+				margin-inline-start: var(--space-s);
+			}
+			&:nth-child(3) {
+				margin-inline-start: calc(2 * var(--space-s));
+			}
+			&:nth-child(4) {
+				margin-inline-start: calc(3 * var(--space-s));
+			}
+			&:nth-child(5) {
+				margin-inline-start: calc(4 * var(--space-s));
+			}
+		}
+
+		span {
+			margin-inline-start: auto;
+			color: var(--secondary-text-color);
+			font-size: var(--step-0);
+		}
+	}
+}

@@ -1,0 +1,72 @@
+@layer components {
+	.page-header {
+		h1 {
+			display: grid;
+			row-gap: var(--page-title-gap);
+			font-size: var(--page-title-size);
+
+			> span {
+				text-box: trim-both cap alphabetic;
+			}
+		}
+
+		> .flow {
+			--flow-space: var(--space-l);
+
+			@media (width >= 80rem) {
+				--flow-space: var(--space-xl);
+			}
+
+			.section-body {
+				--flow-space: 1lh;
+			}
+		}
+	}
+
+	.page-lede {
+		font-size: var(--step-2);
+		line-height: var(--leading-snug);
+		text-wrap: pretty;
+	}
+
+	.facts {
+		display: grid;
+		gap: var(--space-2xs);
+		font-size: var(--step-0);
+
+		> div {
+			display: grid;
+			grid-template-columns: 6rem 1fr;
+			gap: var(--space-s);
+		}
+
+		dd {
+			margin: 0;
+		}
+	}
+
+	.case-study {
+		:not(pre) > code {
+			white-space: nowrap;
+		}
+
+		pre {
+			max-inline-size: none;
+			border: none;
+			border-inline-start: var(--border-width-thick) var(--border-style)
+				currentColor;
+			background: color-mix(in oklch, currentColor 5%, transparent);
+		}
+
+		pre code {
+			font-size: clamp(0.6875rem, 3.2vw, 0.9375rem);
+			line-height: var(--leading-normal);
+		}
+
+		.section-body {
+			ul:not([role]) {
+				padding-inline-start: 1.25em;
+			}
+		}
+	}
+}

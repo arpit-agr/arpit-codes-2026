@@ -1,15 +1,24 @@
 {% from "components/section-content.njk" import sectionContent %}
 
-<section class="flow region">
-	{% call sectionContent("projects", "Projects") %}
+<section class="region">
+	{% call sectionContent("projects", "Projects", "flow") %}
 		<p class="text-box-trim-both text-balance">
-			A selection of websites I designed and built. Each one shaped by its
-			purpose and the people it serves.
+			Three projects in detail: the problem, the decisions I made and how the
+			result holds up. Then two more client sites.
 		</p>
+		<ul class="project-list" role="list">
+			{%- for project in projects %}
+				{%- if project.featured %}
+					<li>{% include 'components/project-card.njk' %}</li>
+				{%- endif %}
+			{%- endfor %}
+		</ul>
+		<ul class="project-list" data-size="small" role="list">
+			{%- for project in projects %}
+				{%- if not project.featured %}
+					<li>{% include 'components/project-card.njk' %}</li>
+				{%- endif %}
+			{%- endfor %}
+		</ul>
 	{% endcall %}
-	<div class="project-list-container wrapper">
-		<div class="project-list-scrollport with-ghost-sidebar">
-			<div>{% include 'components/project-list.njk' %}</div>
-		</div>
-	</div>
 </section>

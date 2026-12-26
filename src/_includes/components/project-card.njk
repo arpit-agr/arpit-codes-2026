@@ -1,24 +1,45 @@
-<div
-	class="project-card-container"
-	{% if project.type %}data-project-type={{ project.type }}{% endif %}
->
-	<article class="project-card">
-		<div class="project-card-content">
-			<h3>{{ project.title }}</h3>
-			<p class="text-balance text-box-trim-both">{{ project.description }}</p>
-			<a href="{{ project.url }}">
-				View Project
-				<span class="visually-hidden">: {{ project.title }}</span>
-			</a>
-		</div>
-		<picture class="project-card-thumbnail">
-			<img
-				src="{{ project.thumbnail }}"
-				alt=""
-				loading="lazy"
-				decoding="async"
-				eleventy:widths="300,600,900,auto"
-			/>
-		</picture>
-	</article>
-</div>
+<article class="project-card">
+	<div class="project-card-content">
+		<h3>{{ project.title }}</h3>
+		{%- if project.personal %}
+			<p class="project-badge">Personal project</p>
+		{%- endif %}
+		<p>{{ project.summary }}</p>
+		{%- if project.proof %}
+			<ul class="project-proof">
+				{%- for point in project.proof %}
+					<li>{{ point }}</li>
+				{%- endfor %}
+			</ul>
+		{%- endif %}
+		<p class="project-links cluster">
+			{%- if project.featured %}
+				<a class="project-card-link" href="/projects/{{ project.slug }}/"
+					>Read the case study<span class="visually-hidden"
+						>: {{ project.title }}</span
+					></a
+				>
+			{%- endif %}
+			<a href="{{ project.url }}"
+				>Visit the site<span class="visually-hidden"
+					>: {{ project.title }}</span
+				></a
+			>
+		</p>
+	</div>
+	{#
+		`auto` lets the browser use the real width of a lazy image. Browsers that
+		don't know it skip it and use the widths after it, which match
+		components/_project-list.css.
+	#}
+	<picture class="project-card-thumbnail">
+		<img
+			src="{{ project.thumbnail }}"
+			alt=""
+			loading="lazy"
+			decoding="async"
+			eleventy:widths="300,600,900"
+			sizes="auto, (min-width: 40rem) 18rem, calc(100vw - 6rem)"
+		/>
+	</picture>
+</article>

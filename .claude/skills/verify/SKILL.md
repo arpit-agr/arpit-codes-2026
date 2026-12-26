@@ -18,8 +18,8 @@ npm run -s --prefix .claude/skills/verify verify
 ```
 
 `setup.sh` installs the tools and gets both browsers starting. It is quick when
-they already do. A run takes about a minute and a half, so give the command a
-timeout of at least five minutes.
+they already do. A run takes about a minute a page, so give the command a timeout
+of at least ten minutes.
 
 The script builds the site from clean, serves `_site/` and writes to
 `.claude/skills/verify/output/`, which git ignores:
@@ -49,8 +49,10 @@ looks right.
 2. For every picture listed as different, read its file in `diffs/` and the same
    name in `baseline/<platform>/screenshots/` and `output/screenshots/`. Decide
    whether you meant that change. A difference you can't explain is a bug.
-3. Check that the spine lines up with the T of "Arpit" from 80rem, that no text
-   is cut off or overlapping, and that both colour schemes are readable.
+3. Check that from 80rem the spine lines up with the I of "Arpit", on a case
+   study with the stem of the D or B in the project's name, and on the 404 page
+   with the I of "Nothing". Check that no text is cut off or overlapping, and
+   that both colour schemes are readable.
 4. If you changed something people operate, use it yourself with a short
    Playwright script: click it, tab to it, press Enter and Escape.
 
@@ -82,6 +84,12 @@ change that caused it:
 npm run -s --prefix .claude/skills/verify verify -- --save-baseline
 ```
 
+To keep the repository small, its pictures are WebP files with few colours, and
+dark mode is kept at laptop size only. New pictures get the same rounding before
+they are compared, so a layout change still shows to the pixel, but a slight
+change of colour may not. The full pictures are in `output/screenshots/`. Never
+commit those.
+
 Never save a new baseline to turn a CHANGED run into a PASS before you have
 looked at each difference. In the pull request, say what changed in it.
 
@@ -111,7 +119,8 @@ from an unchanged `main` first, on its own.
   second, larger set of thumbnails; the summary lists those visits.
 - **Links:** every file and anchor on the site, and external links. Only a 404 or
   410 counts as broken. Blocked or refused requests are "Not checked".
-- **Visual:** full-page pictures, and the far end of every sideways scroller
+- **Visual:** full-page pictures, and the far end of every sideways scroller. Dark
+  mode is compared at laptop size only, so look at the others in `look/`.
 
 ## What it can't check
 

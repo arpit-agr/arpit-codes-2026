@@ -1,0 +1,155 @@
+---
+description: How I saved 15,094 answers from a Q&A platform before it shut down, and turned them into a searchable archive their author owns.
+titleLines: [Innuendo, Studios]
+stem: { line: 1, at: 2.471 }
+lede: CuriousCat was about to shut down and take more than six years of a video essayist’s answers with it. I collected 15,094 of them and built an archive he now owns.
+role: Data collection, design and build
+year: 2024
+tools: Astro, TypeScript, CSS, Python and Pagefind
+---
+
+{% from "components/section-content.njk" import sectionContent %}
+
+<section class="region">
+	{% call sectionContent("deadline", "The deadline", "flow text-box-trim-both") %}
+		<p>
+			Ian Danskin makes video essays as Innuendo Studios, and I was a fan. From
+			January 2018 he also answered questions on CuriousCat. CuriousCat was due
+			to close on 7 October 2024, and his answers would have gone with it.
+			Nobody commissioned an archive, so I started one myself.
+		</p>
+		<p>
+			The date couldn’t move, and Ian kept answering. I ran the collection again
+			and again to catch the last ones.
+		</p>
+		<figure class="flow">
+			<dl class="tally">
+				<div>
+					<dt>30 September</dt>
+					<dd>15,062</dd>
+				</div>
+				<div>
+					<dt>3 October</dt>
+					<dd>15,077</dd>
+				</div>
+				<div>
+					<dt>7 October</dt>
+					<dd>15,094</dd>
+				</div>
+			</dl>
+			<figcaption>
+				Answers saved, up to the day CuriousCat was due to close.
+			</figcaption>
+		</figure>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("collecting", "Getting the answers out", "flow text-box-trim-both") %}
+		<p>
+			I didn’t start from nothing. An open-source Python script,
+			<a href="https://github.com/elmoiv/ccapi">ccapi</a>, could already read
+			CuriousCat’s undocumented API, 100 posts at a time, working backwards
+			through the dates. With ChatGPT’s help I adapted it to save JSON and keep
+			only the six fields the site needed.
+		</p>
+		<p>
+			Some answers had pictures, so I wrote a second script to download them. It
+			saved 125 of 126. The last had already been deleted from its host, and the
+			archive shows a stand-in there.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("building", "From raw text to a readable site", "flow text-box-trim-both") %}
+		<p>
+			I began with Frank Stallone’s public Astro boilerplate for CUBE CSS, then
+			built the archive on top of it: the pages, pagination, search, header and
+			footer.
+		</p>
+		<figure class="screens flow">
+			<div>
+				<picture>
+					<img
+						src="/assets/img/case-studies/innuendo-archive.webp"
+						alt="The CuriousCat Archive, page 130 of 202, with two dated cards from 12 May 2020. The first asks “What is something you would be happy doing everyday for the rest of your life?” and Ian answers “eating pizza”. The second says “I’d say that KZ is equal to them in quality”, links to the question it responds to, “Have you played Katana ZERO?”, and Ian answers “bold”."
+						loading="lazy"
+						decoding="async"
+						eleventy:widths="480,800,1200"
+						sizes="auto, (min-width: 33rem) 30rem, calc(100vw - 3rem)"
+					/>
+				</picture>
+			</div>
+			<figcaption>
+				One card per question. The second links back to the question it follows.
+			</figcaption>
+		</figure>
+		<ul class="flow">
+			<li>
+				<b>Every answer is checked.</b> A schema validates all 15,094 when the
+				site is built, so a malformed one stops the build instead of reaching a
+				reader.
+			</li>
+			<li>
+				<b>Pages stay light.</b> Astro generates 202 static pages of up to 75
+				answers. Pictures further down a page load only when they’re needed.
+			</li>
+			<li>
+				<b>Plain text becomes HTML.</b> Small functions turn line breaks into
+				paragraphs and bare addresses into links.
+			</li>
+			<li>
+				<b>Conversations stay together.</b> 5,934 answers follow on from an
+				earlier one, and each links back to it.
+			</li>
+			<li>
+				<b>Search needs no server.</b> Pagefind builds its index with the site,
+				so the whole archive is searchable from static files.
+			</li>
+		</ul>
+		<figure class="screens flow">
+			<div>
+				<picture>
+					<img
+						src="/assets/img/case-studies/innuendo-search.webp"
+						alt="Search in the archive for “pineapple pizza”, with 5 results. The first three are on pages 103, 112 and 158 of 202, each with a short excerpt and the words pineapple and pizza highlighted."
+						loading="lazy"
+						decoding="async"
+						eleventy:widths="480,800,1200"
+						sizes="auto, (min-width: 33rem) 30rem, calc(100vw - 3rem)"
+					/>
+				</picture>
+			</div>
+			<figcaption>
+				A search across all 202 pages, with no server behind it.
+			</figcaption>
+		</figure>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("result", "His archive, not mine", "flow text-box-trim-both") %}
+		<p>
+			The answers no longer depend on the platform. I handed the project over,
+			and the repository now sits in Ian’s own GitHub account. It’s a static
+			site, so he can keep it online for free without needing me.
+		</p>
+		<p>Lighthouse gives the home page 100 in all four categories.</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("next", "What I’d fix next", "flow text-box-trim-both") %}
+		<p>
+			63 of those 5,934 conversation links go to the wrong page. The code
+			assumes that the earlier answer is on the same page or the next one.
+			That’s nearly always true, but the worst case is 172 pages away. I’d look
+			up each answer’s real page when the site is built.
+		</p>
+		<p>
+			The small links above each answer also need larger tap targets on phones,
+			which is why the archive pages score 96 for accessibility there.
+		</p>
+	{% endcall %}
+</section>

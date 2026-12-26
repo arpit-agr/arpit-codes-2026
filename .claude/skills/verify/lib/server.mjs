@@ -44,7 +44,11 @@ export async function serve(root) {
 		const file = resolveFile(root, pathname);
 		if (!file) {
 			log.push({ path: pathname, status: 404, type: "missing", bytes: 0 });
-			res.writeHead(404, { "content-type": "text/plain" }).end("Not found");
+			const page = path.join(root, "404.html");
+			const found = fs.existsSync(page);
+			res
+				.writeHead(404, { "content-type": TYPES[found ? ".html" : ".txt"] })
+				.end(found ? fs.readFileSync(page) : "Not found");
 			return;
 		}
 		const type = TYPES[path.extname(file)] ?? "application/octet-stream";

@@ -16,16 +16,25 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
 
 ## Layout
 
-- `src/index.njk` — the only page; just includes the sections in order
-- `src/_includes/base.njk` — page shell, fonts, meta
-- `src/_includes/sections/` — the homepage sections (hero, about, projects, contact),
-  each used once; edit the page copy here
+- `src/index.njk` — the homepage; just includes the sections in order
+- `src/projects/` — the case studies, one file each. The file name is the project's
+  `slug` in `projects.js`; `projects.11tydata.js` joins the two
+- `src/404.njk` — the page Netlify shows for an address it can't find
+- `src/_includes/base.njk` — page shell and meta
+- `src/_includes/case-study.njk` — the shell of a case study: title, facts, picture,
+  links to the others
+- `src/_includes/sections/` — the homepage sections; edit the page copy here. The
+  contact section also closes every case study
 - `src/_includes/components/` — reusable Nunjucks partials, plus the `sectionContent`
   macro (`section-content.njk`) that renders a section's sidebar heading and content
-- `src/_data/` — content (`projects.js`, `socials.js`); edit here to update the site.
-  `css.js` is not content — it's the stylesheet build, see Cache-busting below
+- `src/_data/` — content (`projects.js`, `writing.js`, `socials.js`, `site.js`); edit
+  here to update the site. `css.js` is not content — it's the stylesheet build, see
+  Cache-busting below
+- `design/share-image.html` — the source of the share image, see below
 - `src/assets/styles/` — see CSS section below
 - `src/assets/img/projects/` — project thumbnails (referenced by `projects.js`)
+- `src/assets/img/case-studies/` — crops of the finished sites, captured at phone width
+  and three times the size, so they stay sharp
 
 ## CSS
 
@@ -42,7 +51,7 @@ reset → theme → compositions → components → utilities → exceptions
 - **theme/** — design tokens (type scale, space scale, colors, semantic vars)
 - **compositions/** — layout primitives à la Every Layout (`.sidebar`, `.cluster`, `.flow`, etc.)
 - **components/** — page-specific styles (`.site-header`, `.project-list`, etc.)
-- **utilities/** — single-purpose helpers (`.region`, `.text-balance`, font features)
+- **utilities/** — single-purpose helpers (`.region`, `.text-balance`, type steps)
 - **exceptions/** — page- or context-scoped overrides (currently homepage-only)
 
 ## Cache-busting
@@ -142,6 +151,30 @@ each deploy, so only paths that can safely outlive a deploy are overridden:
 Rules must not overlap: Netlify combines the headers of every matching rule, so a
 path matched twice gets two `Cache-Control` values.
 
+## Security headers
+
+`netlify.toml` also sends a Content Security Policy that allows only this site's own
+styles, fonts and pictures, and no scripts. Adding a script, an embed or an analytics
+snippet means changing that policy. Netlify's own toolbar on deploy previews is
+blocked by it too.
+
+## The spine
+
+From 80rem, a bar runs down the page from the stem of a letter in the `h1`: the I of
+ARPIT on the homepage, the D or B of the project's name on a case study. To place a
+new case study's title, set `stem` in its front matter: `line` is the line of
+`titleLines` with the letter, and `at` is how far into that line its stem starts, in
+em. The letter needs a straight left side (B, D, E, F, H, I, K, L, N, P, R). For `at`,
+measure the text before it in the display font and add 0.038, the space to the left of
+the stem. `components/_spine.css` has the rest.
+
+## Share image
+
+`src/assets/img/share-image.png` is a 1200 × 630 screenshot of
+`design/share-image.html`. After changing the page, open it in a browser at that size,
+save a new screenshot over the old one, and update `og:image:alt` in `base.njk` if the
+words changed.
+
 ## Formatting
 
 Prettier is the only formatter. `.prettierrc.json` configures it; `.editorconfig` keeps non-Prettier-aware tools aligned. `.njk` is handled via `prettier-plugin-jinja-template`.
@@ -150,8 +183,11 @@ Zed format-on-save is configured in `.zed/settings.json` for CSS, JS, and JSON. 
 
 ## Conventions
 
-- Add a project: append to `src/_data/projects.js` and drop a thumbnail in `src/assets/img/projects/`
-- Add a social link: append to `src/_data/socials.js` with an `icon` slug matching a file in `src/_includes/icons/`
-- Add an icon: drop an SVG in `src/_includes/icons/<slug>.svg`; reference by slug from data, or `{% include 'icons/<slug>.svg' %}` directly from a template
+- Add a project: append to `src/_data/projects.js` and drop a thumbnail in
+  `src/assets/img/projects/`. For a case study, add `featured: true`, a `slug` and
+  `src/projects/<slug>.njk`
+- Add a post to the Writing section: append to `src/_data/writing.js`
+- Add a social link: append to `src/_data/socials.js`
+- Add an icon: drop an SVG in `src/_includes/icons/<slug>.svg` and `{% include 'icons/<slug>.svg' %}`
 - New layout pattern → `compositions/`. New page-specific styling → `components/`. One-off → `exceptions/`
 - Workarounds get a dated comment naming the bug and the version that fixed it (see `_exceptions.css` for the pattern)

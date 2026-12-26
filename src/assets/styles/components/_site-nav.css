@@ -1,7 +1,5 @@
 @layer components {
 	.site-nav {
-		/*--cluster-gap: var(--space-m);*/
-
 		li {
 			position: relative;
 			padding-block: var(--site-header-padding-block);
@@ -14,7 +12,8 @@
 			font-size: var(--site-header-link-font-size);
 			font-weight: var(--site-header-link-font-weight);
 
-			&:hover {
+			&:hover,
+			&[aria-current] {
 				--link-decoration-line: underline;
 			}
 
@@ -24,15 +23,5 @@
 				inset: 0 calc(-1 / 2 * var(--cluster-gap));
 			}
 		}
-
-		/*[aria-current]::before,
-		[data-state="active"]::before {
-			content: "";
-			position: absolute;
-			inset-block-end: 0;
-			inset-inline: 0;
-			background: var(--text-color);
-			block-size: var(--border-width-thick);
-		}*/
 	}
 }

@@ -1,0 +1,7 @@
+<h1>
+	{%- for line in titleLines %}
+		<span class="{{ 'page-title-beside' if loop.index > stem.line }}"
+			>{{ line }}</span
+		>
+	{%- endfor %}
+</h1>
