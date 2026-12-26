@@ -3,12 +3,12 @@
 <section class="region">
 	{% call sectionContent("contact", "Get in touch", "flow text-box-trim-both") %}
 		<p class="text-balance">
-			If you're hiring, have a question, or just want to say hello, I'd like to
-			hear from you.
+			If you’re hiring for a frontend role, or have a question about anything
+			here, I’d like to hear from you.
 		</p>
-		<a class="heading-3 text-box-trim-both" href="mailto:hello@arpit.codes">
-			<span>hello@arpit.codes</span>
-		</a>
+		<a class="email-link heading-3" href="mailto:{{ site.email }}"
+			>{{ site.email }}</a
+		>
 		{% include 'components/socials.njk' %}
 	{% endcall %}
 </section>
