@@ -1,0 +1,141 @@
+---
+description: How I built a visual explainer of the CSS cascade with subgrid, headings that screen readers can find, and no dependencies.
+lede: A visual explainer of how the browser picks a winner when CSS declarations compete. I built it to understand the cascade properly myself.
+type: Personal project
+role: Design, content and code
+year: 2026
+stack: HTML, CSS and JavaScript, with no framework or build step
+lighthouse: { scores: [98, 100, 100, 100], pages: page }
+---
+
+{% from "components/section-content.njk" import sectionContent %}
+
+<section class="region">
+	{% call sectionContent("why", "Why I made it", "flow text-box-trim-both") %}
+		<p>
+			I came across a stylesheet that wrapped all its rules in an anonymous
+			cascade layer, and realised I didn’t understand how anonymous layers
+			worked. So I went back to Miriam Suzanne’s guide to cascade layers, and
+			liked how it sets out what beats what within each step. Around the same
+			time, a diagram by Bramus had made the cascade as a whole click for me.
+		</p>
+		<p>
+			I wondered if I could combine the two: the shape of his diagram, and her
+			order of precedence inside every step. An early CodePen prototype turned
+			out well enough that I decided to polish and publish it.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("layout", "A staircase made of grid", "flow text-box-trim-both") %}
+		<p>
+			The cascade is a series of tie-breakers. You only go down a step when the
+			one above can’t decide, so the page is a staircase.
+		</p>
+		<p>
+			My first version placed each step with anchor positioning, every card
+			anchored to the one before. It worked, except that Safari 26.4 and earlier
+			had a bug with chained anchors, so I’d had to shut Safari out with an
+			<code>@supports</code> hack. I wasn’t happy with that.
+		</p>
+		<p>
+			So I rebuilt it a week later. Subgrid had just become widely available,
+			and named grid areas can overlap in steps without any positioning. The
+			layout is now a drawing of itself:
+		</p>
+		<figure class="flow">
+			<ol class="staircase" role="list">
+				<li>Origin and importance</li>
+				<li>Context</li>
+				<li>Style attribute</li>
+				<li>Layers</li>
+				<li>Specificity</li>
+				<li>Scope proximity</li>
+				<li>Order of appearance</li>
+			</ol>
+			<pre><code>grid-template-areas:
+  "step-1 . . . . . ."
+  "step-1 step-2 . . . . ."
+  "step-1 step-2 step-3 . . . ."
+  "step-1 step-2 step-3 step-4 . . ."
+  ". step-2 step-3 step-4 step-5 . ."
+  ". . step-3 step-4 step-5 step-6 ."
+  ". . . step-4 step-5 step-6 step-7"
+  ". . . . step-5 step-6 step-7"
+  ". . . . . step-6 step-7";</code></pre>
+			<figcaption>
+				The real grid from the site. The staircase above it is drawn with the
+				same areas when there’s room.
+			</figcaption>
+		</figure>
+		<p>
+			The rebuild also let me put the steps in an ordered list, so the sequence
+			is in the HTML and not only in the picture.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("headings", "Headings you can still find", "flow text-box-trim-both") %}
+		<p>
+			Each step opens to show its order of precedence.
+			<code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> are the
+			obvious way to build that. But a heading inside a
+			<code>&lt;summary&gt;</code> can lose its meaning as a heading, and
+			headings are how many screen reader users move around a page. On this one,
+			they are the seven steps.
+		</p>
+		<p>
+			I wrote a small disclosure widget instead, where the heading wraps the
+			button:
+		</p>
+		<pre><code>&lt;h2&gt;
+  &lt;button aria-expanded="false"
+          aria-controls="panel-4"&gt;
+    Layers
+  &lt;/button&gt;
+&lt;/h2&gt;
+&lt;div id="panel-4" hidden&gt;…&lt;/div&gt;</code></pre>
+		<p>
+			The HTML has plain headings and visible panels. JavaScript adds the
+			buttons and closes the panels, so if the script never arrives, everything
+			is still there to read.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("result", "How it was received", "flow text-box-trim-both") %}
+		<p>
+			It was shared by Bramus and Miriam Suzanne, whose work it’s based on. It’s
+			also linked in
+			<a
+				href="https://modern-html-and-css-for-artists.netlify.app/css/how-css-works/"
+				>Modern HTML &amp; CSS Guide for Artists</a
+			>
+			by Dania Rifki.
+		</p>
+		<p>
+			The page scores 98 to 100 for performance in Lighthouse, and 100 for
+			accessibility, best practices and SEO.
+		</p>
+	{% endcall %}
+</section>
+
+<section class="region">
+	{% call sectionContent("next", "What I’d fix next", "flow text-box-trim-both") %}
+		<p>
+			The text doesn’t always double when you zoom to 200%, which
+			<a href="https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"
+				>WCAG asks for</a
+			>. On a very wide screen, I measured the step headings growing to about
+			184%. Part of their size comes from the width of the card, and zooming
+			makes the card narrower. I
+			<a href="https://arpit.blog/notes/2026/03/cascade/"
+				>said so when I published it</a
+			>. The likely fix is to depend less on the card and more on
+			<code>rem</code>, but the text still has to fit its step.
+		</p>
+	{% endcall %}
+</section>

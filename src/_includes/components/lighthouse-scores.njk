@@ -1,0 +1,91 @@
+{#
+	Lighthouse scores as rings, after speedlify (https://www.speedlify.dev/)
+	and its speedlify2-score component: a track, an arc whose length is the
+	score, and the score with a short category label inside. Rendered at build
+	time from the front matter instead of fetched from a Speedlify instance, so it
+	needs no JavaScript.
+
+	Each ring is an SVG with role="img" and a full aria-label, so screen
+	readers hear "Performance: 98 out of 100", not "98 PERF".
+
+	Expects `lighthouse`: { scores: [p, a, bp, seo], pages }, the lowest score
+	per category across every run, from the case study's front matter. Record
+	the lowest score as tested, and name the pages in `pages`.
+	Ratings follow Lighthouse's own bands: 90 to 100 good, 50 to 89 average,
+	0 to 49 poor.
+#}
+
+{%-
+	set categories = [
+		{ name: "Performance", short: "PERF" },
+		{ name: "Accessibility", short: "A11Y" },
+		{ name: "Best Practices", short: "BEST" },
+		{ name: "SEO", short: "SEO" }
+	]
+%}
+{#- circumference of the r=17 circle: 2 * pi * 17 #}
+{%- set circumference = 106.81 %}
+
+<div class="lighthouse-scores">
+	<p class="lighthouse-rings cluster">
+		{%- for category in categories %}
+			{%- set score = lighthouse.scores[loop.index0] %}
+			{%- if score >= 90 %}
+				{%- set rating = "good" %}
+			{%- elif score >= 50 %}
+				{%- set rating = "average" %}
+			{%- else %}
+				{%- set rating = "poor" %}
+			{%- endif %}
+			{%- set arc = (score / 100 * circumference) | round(2) %}
+			<svg
+				class="lighthouse-ring"
+				data-rating="{{ rating }}"
+				viewBox="0 0 37 37"
+				role="img"
+				aria-label="{{ category.name }}: {{ score }} out of 100"
+			>
+				<circle
+					class="lighthouse-ring-track"
+					cx="18.5"
+					cy="18.5"
+					r="17"
+					fill="none"
+					stroke-width="3"
+				/>
+				<circle
+					class="lighthouse-ring-arc"
+					cx="18.5"
+					cy="18.5"
+					r="17"
+					fill="none"
+					stroke-width="3"
+					stroke-dasharray="{{ arc }} {{ circumference }}"
+					stroke-linecap="round"
+					transform="rotate(-90 18.5 18.5)"
+				/>
+				<text
+					class="lighthouse-ring-score"
+					x="18.5"
+					y="15"
+					text-anchor="middle"
+					dominant-baseline="central"
+				>
+					{{- score -}}
+				</text>
+				<text
+					class="lighthouse-ring-label"
+					x="18.5"
+					y="25.5"
+					text-anchor="middle"
+					dominant-baseline="central"
+				>
+					{{- category.short -}}
+				</text>
+			</svg>
+		{%- endfor %}
+	</p>
+	<p class="lighthouse-note">
+		Lowest of the mobile and desktop scores on the {{ lighthouse.pages }}
+	</p>
+</div>
