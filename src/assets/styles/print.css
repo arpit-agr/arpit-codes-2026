@@ -190,26 +190,11 @@ abbr[title]::after {
 }
 
 /* Contact: keep the email as a plain underlined link, not a chunky display block */
-a[href^="mailto"] {
+.email-link {
 	--link-decoration-line: underline;
 	padding: unset;
 	font-family: inherit;
 	font-size: inherit;
 	font-weight: inherit;
 	text-transform: none;
-}
-
-/* Footer: keep it understated */
-.site-footer {
-	border-block-start: 1px solid #000;
-	font-size: 0.9em;
-}
-
-.copyright {
-	display: none;
-}
-
-/* Icons inside link-with-icon: keep them, they're tiny and render cleanly */
-.link-with-icon svg {
-	color: inherit;
 }

@@ -1,12 +1,12 @@
 @layer components {
-	[href^="mailto"] {
+	.email-link {
 		--flow-space: var(--space-m);
 		display: inline-flex;
 		font-family: var(--font-display);
 		text-transform: uppercase;
 	}
 
-	[href^="mailto"] ~ ul {
-		--flow-space: var(--space-s);
+	.email-link + ul {
+		--flow-space: var(--space-m);
 	}
 }
