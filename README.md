@@ -21,8 +21,8 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
   `slug` in `projects.js`; `projects.11tydata.js` joins the two
 - `src/404.njk` — the page Netlify shows for an address it can't find
 - `src/_includes/base.njk` — page shell and meta
-- `src/_includes/case-study.njk` — the shell of a case study: title, facts, picture,
-  links to the others
+- `src/_includes/case-study.njk` — the shell of a case study: title, facts, Lighthouse
+  scores, picture, links to the others
 - `src/_includes/sections/` — the homepage sections; edit the page copy here. The
   contact section also closes every case study
 - `src/_includes/components/` — reusable Nunjucks partials, plus the `sectionContent`
@@ -160,13 +160,11 @@ blocked by it too.
 
 ## The spine
 
-From 80rem, a bar runs down the page from the stem of a letter in the `h1`: the I of
-ARPIT on the homepage, the D or B of the project's name on a case study. To place a
-new case study's title, set `stem` in its front matter: `line` is the line of
-`titleLines` with the letter, and `at` is how far into that line its stem starts, in
-em. The letter needs a straight left side (B, D, E, F, H, I, K, L, N, P, R). For `at`,
-measure the text before it in the display font and add 0.038, the space to the left of
-the stem. `components/_spine.css` has the rest.
+From 80rem, a bar runs down the page. On the homepage it's the stem of the I of
+ARPIT, and on the 404 page of the I in NOTHING, set by `stem` in that page's front
+matter: `line` is the line of `titleLines` with the letter, and `at` is how far into
+that line its stem starts, in em. On a case study the bar starts under the picture and
+runs beside the story. `components/_spine.css` has the rest.
 
 ## Share image
 

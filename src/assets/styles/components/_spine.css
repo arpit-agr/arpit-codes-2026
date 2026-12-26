@@ -7,10 +7,10 @@
 		  sidebar gutter as a bar, with a dot where each section's body starts
 		  and a break just before its foot
 
-		On the homepage the letter is the I of "Arpit". On a case study it's in
-		the project's name: CASCA|D|E, INNUEN|D|O, AM|B|CO. On the 404
-		page it's in NOTH|I|NG. Every one of these
-		stems is 0.13em wide in the display font, so the bar is too.
+		On the homepage the letter is the I of "Arpit", and on the 404 page it's
+		in NOTH|I|NG. Both stems are 0.13em wide in the display font, so the bar
+		is too. A case study has no letter: its bar starts under the picture and
+		runs beside the story (see _case-study.css).
 
 		Hooks: .section-heading (the sidebar h2, set flush against the spine)
 		and .section-body (the content column, which gets the dot), both

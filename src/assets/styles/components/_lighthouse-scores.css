@@ -1,0 +1,85 @@
+@layer components {
+	/*
+		LIGHTHOUSE SCORES
+		Score rings after speedlify (https://www.speedlify.dev/), as static SVG
+		(src/_includes/components/lighthouse-scores.njk). One row of four rings,
+		the lowest score per category, with a note on what was tested.
+
+		The arc and the text both take the rating color via currentColor; the
+		light values hold at least 4.5:1 on white, the dark values on the dark
+		background. The score is always printed, so the rating never depends
+		on color alone.
+
+		CUSTOM PROPERTIES AND CONFIGURATION
+		--score-good, --score-average, --score-poor: colors per Lighthouse band
+		--score-track: the unfilled part of the ring
+		--ring-size: the diameter of each ring
+	*/
+
+	.lighthouse-scores {
+		--score-good: light-dark(#0a7c42, #0cce6b);
+		--score-average: light-dark(#9a6200, #ffa400);
+		--score-poor: light-dark(#c02026, #ff4e42);
+		--score-track: light-dark(rgb(0 0 0 / 0.12), rgb(255 255 255 / 0.16));
+		--ring-size: 3.25em;
+
+		font-size: var(--step--1);
+	}
+
+	.lighthouse-rings {
+		--cluster-gap: var(--space-2xs);
+	}
+
+	.lighthouse-note {
+		margin-block-start: var(--space-2xs);
+		color: var(--secondary-text-color);
+	}
+
+	.lighthouse-ring {
+		flex: none;
+		inline-size: var(--ring-size);
+		block-size: var(--ring-size);
+		overflow: visible;
+		color: var(--score-good);
+
+		&[data-rating="average"] {
+			color: var(--score-average);
+		}
+
+		&[data-rating="poor"] {
+			color: var(--score-poor);
+		}
+	}
+
+	.lighthouse-ring-track {
+		stroke: var(--score-track);
+	}
+
+	.lighthouse-ring-arc {
+		stroke: currentColor;
+	}
+
+	.lighthouse-ring-score,
+	.lighthouse-ring-label {
+		font-family: var(--font-body);
+		fill: currentColor;
+	}
+
+	.lighthouse-ring-score {
+		font-size: 12px;
+		font-weight: var(--font-weight-bold);
+		font-variant-numeric: tabular-nums;
+	}
+
+	.lighthouse-ring-label {
+		font-size: 6px;
+		font-weight: var(--font-weight-bold);
+		letter-spacing: 0.04em;
+	}
+
+	@media (forced-colors: active) {
+		.lighthouse-ring-track {
+			stroke: GrayText;
+		}
+	}
+}

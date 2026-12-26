@@ -49,9 +49,9 @@ looks right.
 2. For every picture listed as different, read its file in `diffs/` and the same
    name in `baseline/<platform>/screenshots/` and `output/screenshots/`. Decide
    whether you meant that change. A difference you can't explain is a bug.
-3. Check that from 80rem the spine lines up with the I of "Arpit", on a case
-   study with the stem of the D or B in the project's name, and on the 404 page
-   with the I of "Nothing". Check that no text is cut off or overlapping, and
+3. Check that from 80rem the spine lines up with the I of "Arpit", and on the
+   404 page with the I of "Nothing". On a case study it starts under the picture,
+   with no gap between them. Check that no text is cut off or overlapping, and
    that both colour schemes are readable.
 4. If you changed something people operate, use it yourself with a short
    Playwright script: click it, tab to it, press Enter and Escape.

@@ -52,7 +52,7 @@
 
 # The site is HTML, CSS, fonts and pictures from its own origin, so the browser
 # is told to refuse everything else, scripts included. Inline styles are allowed
-# because each case study sets where its title meets the spine in a style
+# because the 404 page sets where its title meets the spine in a style
 # attribute. This rule sets no Cache-Control, so it doesn't clash with the ones
 # above.
 [[headers]]
