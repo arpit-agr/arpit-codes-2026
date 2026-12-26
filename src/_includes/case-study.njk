@@ -67,7 +67,7 @@ layout: base.njk
 			{% call sectionContent("more", "More projects", "text-box-trim-both") %}
 				<ul class="case-study-more" role="list">
 					{%- for other in projects %}
-						{%- if other.slug and other.slug != project.slug %}
+						{%- if other.featured and other.slug != project.slug %}
 							<li>
 								<a href="/projects/{{ other.slug }}/">{{ other.title }}</a>
 								<p>{{ other.summary }}</p>
