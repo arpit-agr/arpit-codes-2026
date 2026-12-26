@@ -33,6 +33,8 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
 - `design/share-image.html` — the source of the share image, see below
 - `src/assets/styles/` — see CSS section below
 - `src/assets/img/projects/` — project thumbnails (referenced by `projects.js`)
+- `src/assets/img/case-studies/` — crops of the finished sites, captured at phone width
+  and three times the size, so they stay sharp
 
 ## CSS
 
