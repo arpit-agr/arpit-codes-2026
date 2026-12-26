@@ -1,9 +1,10 @@
 @layer components {
 	/*
-		Following the skip link closes it, which moves the page up by its height.
-		WebKit works out where to scroll before that and would leave the start of
-		the page under the header. Asking for more room than there is above #main
-		always ends at the very top.
+		Makes the skip link scroll to the very top, where #main starts just below
+		the header. The link's bar closes when it loses focus, which moves #main
+		up. A browser that scrolls before that stops too far down, with the start
+		of #main behind the header. 100vb asks for a full screen of space above
+		#main. The page has less than that, so the browser stops at the top.
 	*/
 	#main {
 		scroll-margin-block-start: 100vb;
