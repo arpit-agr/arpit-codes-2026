@@ -1,4 +1,9 @@
 @layer components {
+	/* keep what the keyboard reaches clear of the sticky header */
+	:focus-visible {
+		scroll-margin-block: calc(var(--site-header-height) + var(--space-s));
+	}
+
 	html {
 		container-type: scroll-state;
 		container-name: root-scroller;
@@ -11,6 +16,9 @@
 			var(--border-color);
 		background: var(--body-bg-color);
 		z-index: 1;
+
+		/* stays above the spine while one page changes into the next */
+		view-transition-name: site-header;
 
 		translate: 0 0;
 		transition: translate var(--transition-slow);

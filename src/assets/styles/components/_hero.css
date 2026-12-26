@@ -60,7 +60,7 @@
 				display: none;
 			}
 
-			/* line the T's stem up with the spine, which continues it down the page */
+			/* line the I up with the spine, which continues it down the page */
 			> span {
 				translate: calc(-1 * var(--spine-optical-offset, 0px)) 0;
 			}

@@ -16,7 +16,8 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
 
 ## Layout
 
-- `src/index.njk` — the only page; just includes the sections in order
+- `src/index.njk` — the homepage; just includes the sections in order
+- `src/404.njk` — the page Netlify shows for an address it can't find
 - `src/_includes/base.njk` — page shell and meta
 - `src/_includes/sections/` — the homepage sections (hero, about, projects, contact),
   each used once; edit the page copy here
@@ -150,6 +151,13 @@ path matched twice gets two `Cache-Control` values.
 styles, fonts and pictures, and no scripts. Adding a script, an embed or an analytics
 snippet means changing that policy. Netlify's own toolbar on deploy previews is
 blocked by it too.
+
+## The spine
+
+From 80rem, a bar runs down the page. On the homepage it's the stem of the I of
+ARPIT, and on the 404 page of the I in NOTHING, set by `stem` in that page's front
+matter: `line` is the line of `titleLines` with the letter, and `at` is how far into
+that line its stem starts, in em. `components/_spine.css` has the rest.
 
 ## Share image
 
