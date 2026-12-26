@@ -22,8 +22,10 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
   each used once; edit the page copy here
 - `src/_includes/components/` — reusable Nunjucks partials, plus the `sectionContent`
   macro (`section-content.njk`) that renders a section's sidebar heading and content
-- `src/_data/` — content (`projects.js`, `socials.js`); edit here to update the site.
-  `css.js` is not content — it's the stylesheet build, see Cache-busting below
+- `src/_data/` — content (`projects.js`, `socials.js`, `site.js`); edit
+  here to update the site. `css.js` is not content — it's the stylesheet build, see
+  Cache-busting below
+- `design/share-image.html` — the source of the share image, see below
 - `src/assets/styles/` — see CSS section below
 - `src/assets/img/projects/` — project thumbnails (referenced by `projects.js`)
 
@@ -141,6 +143,20 @@ each deploy, so only paths that can safely outlive a deploy are overridden:
 
 Rules must not overlap: Netlify combines the headers of every matching rule, so a
 path matched twice gets two `Cache-Control` values.
+
+## Security headers
+
+`netlify.toml` also sends a Content Security Policy that allows only this site's own
+styles, fonts and pictures, and no scripts. Adding a script, an embed or an analytics
+snippet means changing that policy. Netlify's own toolbar on deploy previews is
+blocked by it too.
+
+## Share image
+
+`src/assets/img/share-image.png` is a 1200 × 630 screenshot of
+`design/share-image.html`. After changing the page, open it in a browser at that size,
+save a new screenshot over the old one, and update `og:image:alt` in `base.njk` if the
+words changed.
 
 ## Formatting
 
