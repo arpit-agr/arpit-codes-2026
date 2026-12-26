@@ -22,7 +22,7 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
   each used once; edit the page copy here
 - `src/_includes/components/` — reusable Nunjucks partials, plus the `sectionContent`
   macro (`section-content.njk`) that renders a section's sidebar heading and content
-- `src/_data/` — content (`projects.js`, `socials.js`, `site.js`); edit
+- `src/_data/` — content (`projects.js`, `writing.js`, `socials.js`, `site.js`); edit
   here to update the site. `css.js` is not content — it's the stylesheet build, see
   Cache-busting below
 - `design/share-image.html` — the source of the share image, see below
@@ -167,6 +167,7 @@ Zed format-on-save is configured in `.zed/settings.json` for CSS, JS, and JSON. 
 ## Conventions
 
 - Add a project: append to `src/_data/projects.js` and drop a thumbnail in `src/assets/img/projects/`
+- Add a post to the Writing section: append to `src/_data/writing.js`
 - Add a social link: append to `src/_data/socials.js`
 - Add an icon: drop an SVG in `src/_includes/icons/<slug>.svg` and `{% include 'icons/<slug>.svg' %}`
 - New layout pattern → `compositions/`. New page-specific styling → `components/`. One-off → `exceptions/`
