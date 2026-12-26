@@ -1,0 +1,37 @@
+---
+layout: base.njk
+permalink: /404.html
+title: Page not found
+description: There’s no page at this address.
+noindex: true
+titleLines: [Nothing, here]
+stem: { line: 1, at: 1.726 }
+---
+
+{# Netlify shows this page, with a 404 status, for any address it can't find. #}
+<main
+	id="main"
+	class="spine spine-from-title"
+	style="--stem-line: {{ stem.line }}; --stem-at: {{ stem.at }}"
+>
+	<header class="page-header region">
+		<div class="flow wrapper">
+			{% include "components/page-title.njk" %}
+			<div class="with-ghost-sidebar">
+				<div class="section-body flow text-box-trim-both">
+					<p class="page-lede">
+						There’s no page at this address. It may have moved, or the link may
+						have a typo.
+					</p>
+					<ul class="cluster" role="list">
+						<li><a href="/">Go to the homepage</a></li>
+						<li><a href="/#projects">See my projects</a></li>
+						<li><a href="https://arpit.blog/">Read my blog</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	{% include "sections/contact.njk" %}
+</main>

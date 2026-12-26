@@ -31,15 +31,18 @@ function describeFocus() {
 	const right = Math.min(document.documentElement.clientWidth, box.right);
 	const bottom = Math.min(window.innerHeight, box.bottom);
 	const onScreen = right - left >= 1 && bottom - top >= 1;
-	// Sample a grid: focus is hidden only when something covers every point.
+	// Sample a grid: focus is hidden only when something covers every point. A link
+	// that wraps has a box for each line, and the space between them isn't its own.
 	const seen =
 		onScreen &&
-		[0.1, 0.3, 0.5, 0.7, 0.9].some((x) =>
-			[0.2, 0.5, 0.8].some((y) =>
-				el.contains(
-					document.elementFromPoint(
-						left + (right - left) * x,
-						top + (bottom - top) * y,
+		[...el.getClientRects()].some((line) =>
+			[0.1, 0.3, 0.5, 0.7, 0.9].some((x) =>
+				[0.2, 0.5, 0.8].some((y) =>
+					el.contains(
+						document.elementFromPoint(
+							line.left + line.width * x,
+							line.top + line.height * y,
+						),
 					),
 				),
 			),

@@ -3,17 +3,30 @@
 		SPINE
 		What separates the page's sections, in two forms:
 		- below 80rem: a hairline between each section
-		- from 80rem: the stem of the T in the hero's "Arpit", carried on down
-		  the sidebar gutter as a thick bar, with a dot where each section's
-		  body starts and a break just before its foot
+		- from 80rem: the stem of a letter in the page's h1, carried on down the
+		  sidebar gutter as a bar, with a dot where each section's body starts
+		  and a break just before its foot
+
+		On the homepage the letter is the I of "Arpit". On a case study it's in
+		the project's name: CASCA|D|E, INNUEN|D|O, AM|B|CO. On the 404
+		page it's in NOTH|I|NG. Every one of these
+		stems is 0.13em wide in the display font, so the bar is too.
 
 		Hooks: .section-heading (the sidebar h2, set flush against the spine)
 		and .section-body (the content column, which gets the dot), both
 		rendered by the sectionContent macro.
 
 		CUSTOM PROPERTIES AND CONFIGURATION
-		--spine-optical-offset: nudge that lines the bar up with the T's stem;
+		--spine-width: the width of the bar
+
+		--spine-start: where the bar starts, from the top of the page's content
+
+		--spine-optical-offset: nudge that lines the bar up with the I;
 		.hero-first-name reads it to shift the name by the same amount
+
+		--stem-line, --stem-at (.spine-from-title, from the front matter): the line of
+		the title that has the letter, and how far into that line its stem
+		starts, in em. The line is moved so that the stem sits on the bar.
 	*/
 
 	.spine {
@@ -23,29 +36,38 @@
 		}
 
 		@media (width >= 80rem) {
-			--_spine-width: 1.875rem;
+			--spine-width: 1.875rem;
+			--spine-start: var(--region-space);
 			--spine-optical-offset: 3px;
+			--_spine-centre: calc(
+				50% - 8.5 * var(--step-1) - var(--spine-optical-offset)
+			);
 			position: relative;
 			isolation: isolate;
 
+			/* without text-box, the h1 keeps the space above its letters */
+			@supports not (text-box: trim-both cap alphabetic) {
+				--spine-start: calc(var(--region-space) + 0.08 * var(--step-9));
+			}
+
 			&::before,
 			&::after {
-				--_offset: -8.5em;
-
 				content: "";
 				position: absolute;
-				inset-inline-start: 50%;
-				translate: calc(-50% + var(--_offset) - var(--spine-optical-offset)) 0;
+				inset-inline-start: var(--_spine-centre);
+				translate: -50% 0;
 				pointer-events: none;
 			}
 
 			/* the bar */
 			&::before {
-				inset-block-start: var(--region-space);
-				block-size: calc(100% - (2 * var(--region-space)));
-				inline-size: var(--_spine-width);
+				inset-block: var(--spine-start) var(--region-space);
+				inline-size: var(--spine-width);
 				background: var(--text-color);
 				z-index: 1;
+
+				/* it grows or shrinks into the next page's bar */
+				view-transition-name: spine;
 
 				@media (forced-colors: active) {
 					background: canvasText;
@@ -54,9 +76,9 @@
 
 			/* the break above the bar's foot */
 			&::after {
-				inset-block-end: calc(var(--region-space) + var(--_spine-width));
-				block-size: calc(2.5 * var(--border-width-thick));
-				inline-size: calc(var(--_spine-width) + 1px);
+				inset-block-end: calc(var(--region-space) + var(--spine-width));
+				block-size: calc(0.4 * var(--spine-width));
+				inline-size: calc(var(--spine-width) + 1px);
 				background: var(--body-bg-color);
 				z-index: 2;
 			}
@@ -65,16 +87,20 @@
 				border-color: #0000;
 			}
 
-			/* the dot */
+			/* the dot, which keeps its centre when the bar is narrower */
 			.section-body {
 				position: relative;
 
 				&::before {
+					--_nudge: calc((1.875rem - var(--spine-width)) / 2);
+
 					content: "";
 					position: absolute;
-					inset-block-start: 0;
-					inset-inline-end: calc(100% + var(--sidebar-column-gap));
-					inline-size: var(--_spine-width);
+					inset-block-start: var(--_nudge);
+					inset-inline-end: calc(
+						100% + var(--sidebar-column-gap) + var(--_nudge)
+					);
+					inline-size: var(--spine-width);
 					aspect-ratio: 1;
 					border-radius: 100vmax;
 					background-color: var(--body-bg-color);
@@ -86,10 +112,45 @@
 			}
 
 			.section-heading {
-				padding-inline-end: calc(
-					var(--sidebar-column-gap) + var(--_spine-width)
-				);
+				padding-inline-end: calc(var(--sidebar-column-gap) + 1.875rem);
 				text-align: end;
+			}
+		}
+	}
+
+	.spine-from-title {
+		--page-title-size: var(--step-7);
+		--page-title-gap: var(--space-s);
+
+		@media (width >= 80rem) {
+			--spine-width: calc(0.13 * var(--page-title-size));
+			--spine-start: calc(
+				var(--region-space) + (var(--stem-line) - 1) *
+					(0.7 * var(--page-title-size) + var(--page-title-gap))
+			);
+
+			/* put the letter's stem on the bar */
+			h1 > span {
+				margin-inline-start: calc(
+					var(--_spine-centre) - var(--spine-width) / 2 - var(--stem-at) * 1em
+				);
+				white-space: nowrap;
+			}
+
+			/* lines after it start with the text, like the surname on the homepage */
+			h1 > .page-title-beside {
+				margin-inline-start: calc(
+					var(--sidebar-content-min-width) + var(--sidebar-column-gap) - 0.038em
+				);
+			}
+
+			/* the same, for a title whose stem can be on its second line */
+			@supports not (text-box: trim-both cap alphabetic) {
+				--spine-start: calc(
+					var(--region-space) + 0.08 * var(--page-title-size) +
+						(var(--stem-line) - 1) *
+						(var(--page-title-size) + var(--page-title-gap))
+				);
 			}
 		}
 	}

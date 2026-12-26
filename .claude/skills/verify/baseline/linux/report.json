@@ -1,5 +1,5 @@
 {
-	"commit": "aaca5cf",
+	"commit": "33fb472",
 	"date": "2026-12-26",
 	"platform": "linux",
 	"tools": {
@@ -11,25 +11,23 @@
 		"webkit": "26.6"
 	},
 	"visits": {
-		"chromium-home-phone-light": {
+		"chromium-404-phone-light": {
 			"firstView": {
-				"requests": 11,
-				"bytes": 210458,
+				"requests": 5,
+				"bytes": 68743,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 1338,
 					"font": 60504,
-					"image": 138236
+					"css": 6901
 				}
 			},
 			"wholePage": {
-				"requests": 11,
-				"bytes": 210458,
+				"requests": 5,
+				"bytes": 68743,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 1338,
 					"font": 60504,
-					"image": 138236
+					"css": 6901
 				}
 			},
 			"otherWeights": [],
@@ -43,17 +41,381 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"(browser control on div.project-list-scrollport with-ghost-sidebar)",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-404-phone-dark": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-404-laptop-light": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-404-laptop-dark": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-404-wide-light": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-404-wide-dark": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-home-phone-light": {
+			"firstView": {
+				"requests": 11,
+				"bytes": 209281,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 138236
+				}
+			},
+			"wholePage": {
+				"requests": 11,
+				"bytes": 209281,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 138236
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
 			"inPageLinksFollowed": 4
@@ -61,28 +423,39 @@
 		"chromium-home-phone-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 210458,
+				"bytes": 209281,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 138236
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 210458,
+				"bytes": 209281,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 138236
 				}
 			},
 			"otherWeights": [],
 			"accessibility": {
 				"violations": [],
-				"needsReview": []
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
 			},
 			"tabOrder": [
 				"Skip to main",
@@ -90,17 +463,26 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"(browser control on div.project-list-scrollport with-ghost-sidebar)",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
 			"inPageLinksFollowed": 4
@@ -108,21 +490,21 @@
 		"chromium-home-laptop-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 155298,
+				"bytes": 154121,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 83076
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 155298,
+				"bytes": 154121,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 83076
 				}
 			},
@@ -142,12 +524,22 @@
 					},
 					{
 						"rule": "color-contrast",
-						"target": "a[href$=\"arpit.blog/\"]",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
 						"help": "Elements must meet minimum color contrast ratio thresholds"
 					},
 					{
 						"rule": "color-contrast",
 						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
 						"help": "Elements must meet minimum color contrast ratio thresholds"
 					}
 				]
@@ -158,16 +550,26 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
 			"inPageLinksFollowed": 4
@@ -175,21 +577,21 @@
 		"chromium-home-laptop-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 155298,
+				"bytes": 154121,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 83076
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 155298,
+				"bytes": 154121,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 83076
 				}
 			},
@@ -209,12 +611,22 @@
 					},
 					{
 						"rule": "color-contrast",
-						"target": "a[href$=\"arpit.blog/\"]",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
 						"help": "Elements must meet minimum color contrast ratio thresholds"
 					},
 					{
 						"rule": "color-contrast",
 						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
 						"help": "Elements must meet minimum color contrast ratio thresholds"
 					}
 				]
@@ -225,16 +637,26 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
 			"inPageLinksFollowed": 4
@@ -242,27 +664,25 @@
 		"chromium-home-wide-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 105937,
+				"bytes": 104760,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 33715
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 105937,
+				"bytes": 104760,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 33715
 				}
 			},
-			"otherWeights": [
-				182018
-			],
+			"otherWeights": [],
 			"accessibility": {
 				"violations": [],
 				"needsReview": [
@@ -278,12 +698,22 @@
 					},
 					{
 						"rule": "color-contrast",
-						"target": "a[href$=\"arpit.blog/\"]",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
 						"help": "Elements must meet minimum color contrast ratio thresholds"
 					},
 					{
 						"rule": "color-contrast",
 						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
 						"help": "Elements must meet minimum color contrast ratio thresholds"
 					}
 				]
@@ -294,16 +724,26 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
 			"inPageLinksFollowed": 4
@@ -311,27 +751,204 @@
 		"chromium-home-wide-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 105937,
+				"bytes": 104760,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 33715
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 105937,
+				"bytes": 104760,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 33715
 				}
 			},
-			"otherWeights": [
-				182018
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
 			],
+			"inPageLinksFollowed": 4
+		},
+		"chromium-projects-ambco-phone-light": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 189137,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 118235
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 189137,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 118235
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-ambco-phone-dark": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 189137,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 118235
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 189137,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 118235
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-ambco-laptop-light": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 168581,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 97679
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 168581,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 97679
+				}
+			},
+			"otherWeights": [],
 			"accessibility": {
 				"violations": [],
 				"needsReview": [
@@ -363,39 +980,240 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
-			"inPageLinksFollowed": 4
+			"inPageLinksFollowed": 3
 		},
-		"webkit-home-phone-light": {
+		"chromium-projects-ambco-laptop-dark": {
 			"firstView": {
-				"requests": 6,
-				"bytes": 79217,
+				"requests": 9,
+				"bytes": 168581,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 6995
+					"css": 6901,
+					"image": 97679
 				}
 			},
 			"wholePage": {
-				"requests": 11,
-				"bytes": 210458,
+				"requests": 9,
+				"bytes": 168581,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 138236
+					"css": 6901,
+					"image": 97679
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-ambco-wide-light": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 120099,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 49197
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 120099,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 49197
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-ambco-wide-dark": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 120099,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 49197
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 120099,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 49197
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-css-cascade-phone-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
 				}
 			},
 			"otherWeights": [],
@@ -409,39 +1227,1531 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-css-cascade-phone-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-css-cascade-laptop-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-css-cascade-laptop-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-css-cascade-wide-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 24194
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 24194
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-css-cascade-wide-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 24194
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 24194
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-innuendo-studios-phone-light": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-innuendo-studios-phone-dark": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-innuendo-studios-laptop-light": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-innuendo-studios-laptop-dark": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-innuendo-studios-wide-light": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 119648,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"image": 48708,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 119648,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"image": 48708,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"chromium-projects-innuendo-studios-wide-dark": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 119648,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 48708
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 119648,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 48708
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-404-phone-light": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-404-phone-dark": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-404-laptop-light": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-404-laptop-dark": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"font": 60504,
+					"css": 6901
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-404-wide-light": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-404-wide-dark": {
+			"firstView": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"wholePage": {
+				"requests": 5,
+				"bytes": 68743,
+				"byType": {
+					"html": 1338,
+					"css": 6901,
+					"font": 60504
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(1) > a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(2) > a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Go to the homepage",
+				"See my projects",
+				"Read my blog",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-home-phone-light": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 124639,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 53594
+				}
+			},
+			"wholePage": {
+				"requests": 11,
+				"bytes": 209281,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 138236
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
 			"inPageLinksFollowed": 4
 		},
 		"webkit-home-phone-dark": {
 			"firstView": {
-				"requests": 6,
-				"bytes": 79217,
+				"requests": 8,
+				"bytes": 124639,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
-					"image": 6995
+					"css": 6901,
+					"image": 53594
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 210458,
+				"bytes": 209281,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3640,
 					"font": 60504,
+					"css": 6901,
 					"image": 138236
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(2) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 4
+		},
+		"webkit-home-laptop-light": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 116906,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 45861
+				}
+			},
+			"wholePage": {
+				"requests": 11,
+				"bytes": 154121,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 83076
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 4
+		},
+		"webkit-home-laptop-dark": {
+			"firstView": {
+				"requests": 9,
+				"bytes": 116906,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 45861
+				}
+			},
+			"wholePage": {
+				"requests": 11,
+				"bytes": 154121,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 83076
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 4
+		},
+		"webkit-home-wide-light": {
+			"firstView": {
+				"requests": 11,
+				"bytes": 104760,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 33715
+				}
+			},
+			"wholePage": {
+				"requests": 11,
+				"bytes": 104760,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 33715
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 4
+		},
+		"webkit-home-wide-dark": {
+			"firstView": {
+				"requests": 11,
+				"bytes": 104760,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 33715
+				}
+			},
+			"wholePage": {
+				"requests": 11,
+				"bytes": 104760,
+				"byType": {
+					"html": 3640,
+					"font": 60504,
+					"css": 6901,
+					"image": 33715
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(3) > a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "li:nth-child(1) > article > .project-card-content > .project-badge",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"hello@arpit.codes",
+				"Read the case study: CSS Cascade",
+				"Visit the site: CSS Cascade",
+				"Read the case study: Innuendo Studios",
+				"Visit the site: Innuendo Studios",
+				"Read the case study: Ambco Hygiene Care",
+				"Visit the site: Ambco Hygiene Care",
+				"Visit the site: SustEarn",
+				"Visit the site: CG21 EXIM",
+				"arpit.blog",
+				"@scope isolates selectors, not inheritance",
+				"Pseudo-elements are not valid selectors inside :is(), :where",
+				"Why is grid-row: 1/-1 not working?",
+				"Transparent borders",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 4
+		},
+		"webkit-projects-ambco-phone-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 99768,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 28866
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 189137,
+				"byType": {
+					"html": 3497,
+					"font": 60504,
+					"css": 6901,
+					"image": 118235
 				}
 			},
 			"otherWeights": [],
@@ -455,66 +2765,45 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
-			"inPageLinksFollowed": 4
+			"inPageLinksFollowed": 3
 		},
-		"webkit-home-laptop-light": {
+		"webkit-projects-ambco-phone-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 79217,
+				"bytes": 99768,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 6995
+					"css": 6901,
+					"image": 28866
 				}
 			},
 			"wholePage": {
-				"requests": 11,
-				"bytes": 155298,
+				"requests": 9,
+				"bytes": 189137,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 83076
+					"css": 6901,
+					"image": 118235
 				}
 			},
 			"otherWeights": [],
 			"accessibility": {
 				"violations": [],
-				"needsReview": [
-					{
-						"rule": "color-contrast",
-						"target": "a[href=\"/\"]",
-						"help": "Elements must meet minimum color contrast ratio thresholds"
-					},
-					{
-						"rule": "color-contrast",
-						"target": "a[href$=\"/#projects\"]",
-						"help": "Elements must meet minimum color contrast ratio thresholds"
-					},
-					{
-						"rule": "color-contrast",
-						"target": "a[href$=\"arpit.blog/\"]",
-						"help": "Elements must meet minimum color contrast ratio thresholds"
-					},
-					{
-						"rule": "color-contrast",
-						"target": "a[href$=\"#contact\"]",
-						"help": "Elements must meet minimum color contrast ratio thresholds"
-					}
-				]
+				"needsReview": []
 			},
 			"tabOrder": [
 				"Skip to main",
@@ -522,39 +2811,39 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
-			"inPageLinksFollowed": 4
+			"inPageLinksFollowed": 3
 		},
-		"webkit-home-laptop-dark": {
+		"webkit-projects-ambco-laptop-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 79217,
+				"bytes": 99768,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 6995
+					"css": 6901,
+					"image": 28866
 				}
 			},
 			"wholePage": {
-				"requests": 11,
-				"bytes": 155298,
+				"requests": 9,
+				"bytes": 168581,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 83076
+					"css": 6901,
+					"image": 97679
 				}
 			},
 			"otherWeights": [],
@@ -589,39 +2878,39 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
-			"inPageLinksFollowed": 4
+			"inPageLinksFollowed": 3
 		},
-		"webkit-home-wide-light": {
+		"webkit-projects-ambco-laptop-dark": {
 			"firstView": {
-				"requests": 10,
-				"bytes": 100278,
+				"requests": 6,
+				"bytes": 99768,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 28056
+					"css": 6901,
+					"image": 28866
 				}
 			},
 			"wholePage": {
-				"requests": 11,
-				"bytes": 105937,
+				"requests": 9,
+				"bytes": 168581,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
 					"font": 60504,
-					"image": 33715
+					"css": 6901,
+					"image": 97679
 				}
 			},
 			"otherWeights": [],
@@ -656,39 +2945,39 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
-			"inPageLinksFollowed": 4
+			"inPageLinksFollowed": 3
 		},
-		"webkit-home-wide-dark": {
+		"webkit-projects-ambco-wide-light": {
 			"firstView": {
-				"requests": 10,
-				"bytes": 100278,
+				"requests": 8,
+				"bytes": 111435,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
+					"css": 6901,
 					"font": 60504,
-					"image": 28056
+					"image": 40533
 				}
 			},
 			"wholePage": {
-				"requests": 11,
-				"bytes": 105937,
+				"requests": 9,
+				"bytes": 120099,
 				"byType": {
-					"html": 3239,
-					"css": 8479,
+					"html": 3497,
+					"css": 6901,
 					"font": 60504,
-					"image": 33715
+					"image": 49197
 				}
 			},
 			"otherWeights": [],
@@ -723,32 +3012,853 @@
 				"Projects",
 				"Blog",
 				"Contact",
-				"View Project : CSS Cascade",
-				"View Project : Innuendo Studios",
-				"View Project : SustEarn",
-				"View Project : Ambco Hygiene Care",
-				"View Project : CG21 EXIM",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
 				"hello@arpit.codes",
-				"Bluesky",
-				"Mastodon",
 				"LinkedIn",
 				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
 				"Top"
 			],
-			"inPageLinksFollowed": 4
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-ambco-wide-dark": {
+			"firstView": {
+				"requests": 8,
+				"bytes": 111435,
+				"byType": {
+					"html": 3497,
+					"css": 6901,
+					"font": 60504,
+					"image": 40533
+				}
+			},
+			"wholePage": {
+				"requests": 9,
+				"bytes": 120099,
+				"byType": {
+					"html": 3497,
+					"css": 6901,
+					"font": 60504,
+					"image": 49197
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"CSS Cascade",
+				"Innuendo Studios",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-css-cascade-phone-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-css-cascade-phone-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-css-cascade-laptop-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"css": 6901,
+					"font": 60504,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"css": 6901,
+					"font": 60504,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-css-cascade-laptop-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 109061,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 38303
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-css-cascade-wide-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 24194
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"font": 60504,
+					"css": 6901,
+					"image": 24194
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-css-cascade-wide-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"css": 6901,
+					"font": 60504,
+					"image": 24194
+				}
+			},
+			"wholePage": {
+				"requests": 6,
+				"bytes": 94952,
+				"byType": {
+					"html": 3353,
+					"css": 6901,
+					"font": 60504,
+					"image": 24194
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"Modern HTML & CSS Guide for Artists",
+				"WCAG asks for",
+				"said so when I published it",
+				"Innuendo Studios",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-innuendo-studios-phone-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 107241,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 36301
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-innuendo-studios-phone-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 107241,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 36301
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": []
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-innuendo-studios-laptop-light": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 107241,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 36301
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-innuendo-studios-laptop-dark": {
+			"firstView": {
+				"requests": 6,
+				"bytes": 107241,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 36301
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 171399,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 100459
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-innuendo-studios-wide-light": {
+			"firstView": {
+				"requests": 7,
+				"bytes": 105228,
+				"byType": {
+					"html": 3535,
+					"css": 6901,
+					"font": 60504,
+					"image": 34288
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 119648,
+				"byType": {
+					"html": 3535,
+					"css": 6901,
+					"font": 60504,
+					"image": 48708
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
+		},
+		"webkit-projects-innuendo-studios-wide-dark": {
+			"firstView": {
+				"requests": 7,
+				"bytes": 105228,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 34288
+				}
+			},
+			"wholePage": {
+				"requests": 8,
+				"bytes": 119648,
+				"byType": {
+					"html": 3535,
+					"font": 60504,
+					"css": 6901,
+					"image": 48708
+				}
+			},
+			"otherWeights": [],
+			"accessibility": {
+				"violations": [],
+				"needsReview": [
+					{
+						"rule": "color-contrast",
+						"target": "a[href=\"/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"/#projects\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"arpit.blog/\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					},
+					{
+						"rule": "color-contrast",
+						"target": "a[href$=\"#contact\"]",
+						"help": "Elements must meet minimum color contrast ratio thresholds"
+					}
+				]
+			},
+			"tabOrder": [
+				"Skip to main",
+				"Home",
+				"Projects",
+				"Blog",
+				"Contact",
+				"Visit the site",
+				"Read the code",
+				"ccapi",
+				"CSS Cascade",
+				"Ambco Hygiene Care",
+				"hello@arpit.codes",
+				"LinkedIn",
+				"GitHub",
+				"Bluesky",
+				"Mastodon",
+				"Read the code",
+				"Top"
+			],
+			"inPageLinksFollowed": 3
 		}
 	},
 	"links": {
-		"local": 81,
-		"externalOk": 6,
-		"externalUnchecked": 4,
+		"local": 198,
+		"externalOk": 12,
+		"externalUnchecked": 10,
 		"broken": 0
 	},
 	"findings": [
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://bsky.app/profile/arpit.codes (no answer: Request was cancelled.)"
+			"text": "https://modern-html-and-css-for-artists.netlify.app/css/how-css-works/ (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "unchecked",
@@ -758,12 +3868,132 @@
 		{
 			"level": "unchecked",
 			"area": "Links",
+			"text": "https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/elmoiv/ccapi (HTTP 403, from the site or a proxy on the way)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://bsky.app/profile/arpit.codes (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
 			"text": "https://www.linkedin.com/in/arpit-codes/ (no answer: Request was cancelled.)"
 		},
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)"
+			"text": "https://github.com/AMBCOHYGIENE/ambco (HTTP 403, from the site or a proxy on the way)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-light: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-light: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-light: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-dark: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-dark: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-dark: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-light: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-light: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-light: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-dark: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-dark: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-dark: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-404-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-phone-light: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-phone-light: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-phone-dark: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-phone-dark: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -778,12 +4008,22 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "chromium-home-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "chromium-home-laptop-light: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "chromium-home-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-laptop-light: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-laptop-light: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -798,12 +4038,22 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "chromium-home-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "chromium-home-laptop-dark: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "chromium-home-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-laptop-dark: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-laptop-dark: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -818,12 +4068,22 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "chromium-home-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "chromium-home-wide-light: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "chromium-home-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-wide-light: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-wide-light: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -838,12 +4098,352 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "chromium-home-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "chromium-home-wide-dark: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "chromium-home-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-wide-dark: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-home-wide-dark: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-ambco-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-css-cascade-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "chromium-projects-innuendo-studios-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-light: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-light: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-light: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-dark: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-dark: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-dark: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-light: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-light: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-light: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-dark: color-contrast on nav > ul > li:nth-child(1) > a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-dark: color-contrast on nav > ul > li:nth-child(2) > a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-dark: color-contrast on nav > ul > li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-404-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-home-phone-light: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-home-phone-dark: color-contrast on li:nth-child(2) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -858,12 +4458,17 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "webkit-home-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "webkit-home-laptop-light: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "webkit-home-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-home-laptop-light: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -878,12 +4483,17 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "webkit-home-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "webkit-home-laptop-dark: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "webkit-home-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-home-laptop-dark: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -898,12 +4508,17 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "webkit-home-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "webkit-home-wide-light: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "webkit-home-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-home-wide-light: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
@@ -918,12 +4533,257 @@
 		{
 			"level": "known",
 			"area": "Accessibility",
-			"text": "webkit-home-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+			"text": "webkit-home-wide-dark: color-contrast on li:nth-child(3) > a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		},
 		{
 			"level": "known",
 			"area": "Accessibility",
 			"text": "webkit-home-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-home-wide-dark: color-contrast on li:nth-child(1) > article > .project-card-content > .project-badge (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-ambco-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-css-cascade-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-laptop-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-light: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-light: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-light: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-light: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-dark: color-contrast on a[href=\"/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-dark: color-contrast on a[href$=\"/#projects\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-dark: color-contrast on a[href$=\"arpit.blog/\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
+		},
+		{
+			"level": "known",
+			"area": "Accessibility",
+			"text": "webkit-projects-innuendo-studios-wide-dark: color-contrast on a[href$=\"#contact\"] (Elements must meet minimum color contrast ratio thresholds); axe can't decide, look yourself"
 		}
 	]
 }

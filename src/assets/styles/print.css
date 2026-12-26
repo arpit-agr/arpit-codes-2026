@@ -111,18 +111,8 @@ abbr[title]::after {
 /* Non-essential UI: hide it */
 .site-header,
 .site-footer,
-.skip-link {
+.skip-link-container {
 	display: none;
-}
-
-.site-footer .repel > a[href="#top"],
-.site-footer .repel > a[href^="#"] {
-	display: none;
-}
-
-/* Homepage layout */
-.spine > * {
-	break-inside: avoid-page;
 }
 
 /* Hero: keep the photo as a small portrait, drop the decorative trailing rule */
@@ -130,86 +120,58 @@ abbr[title]::after {
 	display: none;
 }
 
-/* Projects: turn the horizontal scrollport into a tidy vertical list */
-.project-list-container {
-	container-type: normal;
-}
-
-.project-list-scrollport {
-	overflow: visible;
-	padding: 0;
-}
-
-.project-list {
-	display: block;
-}
-
-.project-list > li {
-	break-inside: avoid;
-	page-break-inside: avoid;
-	margin-block-end: 0.375cm;
-}
-
-.project-list > li:last-child {
-	margin-block-end: 0;
-}
-
-/* Limit the printed portfolio so it doesn't sprawl past a second page */
-.project-list > li:nth-child(n + 5) {
-	display: none;
-}
-
-/* Project cards: replace ink-heavy decoration with a plain border */
-.project-card {
-	display: block;
-	padding: 0.5cm;
-	outline: none;
-	border: 1px solid #000;
-	overflow: visible;
-}
-
+/* Projects and writing: plain lists, without pictures or decoration */
+.project-list,
+.project-card,
 .project-card-content {
 	display: block;
 }
 
+.project-list > li {
+	container-type: normal;
+	break-inside: avoid;
+	margin-block-end: 0.5cm;
+}
+
+.project-card {
+	padding: 0;
+	outline: none;
+}
+
 .project-card-content > * + * {
-	margin-block-start: 0.35cm;
+	margin-block-start: 0.2cm;
 }
 
-.project-card-content > *:not(h3) {
-	font-size: 1em;
-}
-
-.project-card-content > a {
+.project-badge {
+	position: static;
 	display: block;
+	inline-size: auto;
+	aspect-ratio: auto;
+	padding: 0;
+	translate: none;
+	rotate: none;
+	clip-path: none;
+	border-shape: none;
+	outline: none;
+	background: none;
+	color: inherit;
+	font-family: inherit;
+	text-align: start;
+	text-transform: none;
 }
 
 .project-card-thumbnail,
-[data-project-type]::before {
+.case-picture,
+.screens {
 	display: none;
 }
 
 /* Contact: keep the email as a plain underlined link, not a chunky display block */
-a[href^="mailto"] {
+.email-link {
 	--link-decoration-line: underline;
 	padding: unset;
 	font-family: inherit;
 	font-size: inherit;
 	font-weight: inherit;
 	text-transform: none;
-}
-
-/* Footer: keep it understated */
-.site-footer {
-	border-block-start: 1px solid #000;
-	font-size: 0.9em;
-}
-
-.copyright {
-	display: none;
-}
-
-/* Icons inside link-with-icon: keep them, they're tiny and render cleanly */
-.link-with-icon svg {
-	color: inherit;
 }

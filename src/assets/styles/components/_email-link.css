@@ -1,0 +1,12 @@
+@layer components {
+	.email-link {
+		--flow-space: var(--space-m);
+		display: inline-flex;
+		font-family: var(--font-display);
+		text-transform: uppercase;
+	}
+
+	.email-link + ul {
+		--flow-space: var(--space-m);
+	}
+}
