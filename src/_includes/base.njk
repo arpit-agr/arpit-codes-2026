@@ -1,19 +1,12 @@
+{%- set pageTitle = (title + " — " + site.name) if title else site.title -%}
+{%- set pageDescription = description or site.description -%}
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 
-		<title>Arpit Agrawal — Frontend Developer</title>
-
-		<!-- Synchronous JS before CSS because CSS blocks execution of the JS -->
-		<script>
-			document.documentElement.classList.remove("no-js");
-			document.documentElement.classList.add("js");
-		</script>
-
-		<link rel="stylesheet" href="{{ css.index.url }}" />
-		<link rel="stylesheet" href="{{ css.print.url }}" media="print" />
+		<title>{{ pageTitle }}</title>
 
 		<link
 			rel="preload"
@@ -29,40 +22,39 @@
 			type="font/woff2"
 			crossorigin
 		/>
+		<link rel="stylesheet" href="{{ css.index.url }}" />
+		<link rel="stylesheet" href="{{ css.print.url }}" media="print" />
 
-		<meta
-			name="description"
-			content="Frontend developer based in Mumbai, India. I specialise in front of the front end work: semantic HTML, resilient CSS, and accessibility."
-		/>
-		<meta
-			property="og:title"
-			content="Arpit Agrawal — Frontend Developer in Mumbai, India"
-		/>
-		<meta
-			property="og:description"
-			content="Frontend developer based in Mumbai, India. I specialise in front of the front end work: semantic HTML, resilient CSS, and accessibility."
-		/>
+		<meta name="description" content="{{ pageDescription }}" />
+		{% if noindex %}
+			<meta name="robots" content="noindex" />
+		{% else %}
+			<link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+			<meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+		{% endif %}
 
-		<!--TODO: update opengraph image and add image alt-->
+		<meta property="og:title" content="{{ pageTitle }}" />
+		<meta property="og:description" content="{{ pageDescription }}" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="en_IN" />
 		<meta
 			property="og:image"
-			content="https://arpit.codes/assets/img/og.jpeg"
+			content="{{ site.url }}/assets/img/share-image.png"
 		/>
-		<!--<meta property="og:image:alt" content="Image description" />-->
-		<meta property="og:locale" content="en_IN" />
-		<meta property="og:type" content="website" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta
+			property="og:image:alt"
+			content="Arpit Agrawal, frontend developer. Semantic HTML, resilient CSS and accessibility. Looking for a full-time role."
+		/>
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta property="og:url" content="https://arpit.codes/" />
-		<link rel="canonical" href="https://arpit.codes/" />
 
 		<link rel="icon" href="/favicon.ico" />
 		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-		<!--TODO: add web manifest-->
-		<!--<link rel="manifest" href="/my.webmanifest" />-->
 		<meta name="generator" content="{{ eleventy.generator }}" />
 		<link rel="me" href="https://indieweb.social/@arpit" />
 	</head>
-	<body class="{{ pageClass or '' }}">
+	<body class="{{ pageClass }}">
 		{% include 'components/site-header.njk' %}
 
 		{{ content | safe }}
