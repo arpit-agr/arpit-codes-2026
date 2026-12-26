@@ -103,32 +103,11 @@
 		--black: #0b0c0c;
 		--black-tint-5: color-mix(in oklab, var(--black), var(--white) 5%);
 		--black-tint-25: color-mix(in oklab, var(--black), var(--white) 25%);
-		--black-tint-50: color-mix(in oklab, var(--black), var(--white) 50%);
 		--black-tint-80: color-mix(in oklab, var(--black), var(--white) 80%);
 		--black-tint-95: color-mix(in oklab, var(--black), var(--white) 95%);
 
 		--red: #ca3535;
-		--green: #0f7a52;
 		--fluorescent-green: #00ff19;
-
-		--orange: oklch(0.8 0.19 67.28);
-		--orange-tint-25: color-mix(in oklab, var(--orange), var(--white) 25%);
-		--orange-tint-50: color-mix(in oklab, var(--orange), var(--white) 50%);
-		--orange-tint-80: color-mix(in oklab, var(--orange), var(--white) 80%);
-		--orange-tint-95: color-mix(in oklab, var(--orange), var(--white) 95%);
-		--orange-shade-25: color-mix(in oklab, var(--orange), var(--black) 25%);
-		--orange-shade-50: color-mix(in oklab, var(--orange), var(--black) 50%);
-
-		--yellow: #ffdd00;
-		--yellow-shade-50: color-mix(in oklab, var(--yellow), var(--black) 50%);
-
-		--blue: #1d70b8;
-		--blue-tint-25: color-mix(in oklab, var(--blue), var(--white) 25%);
-		--blue-tint-50: color-mix(in oklab, var(--blue), var(--white) 50%);
-		--blue-tint-80: color-mix(in oklab, var(--blue), var(--white) 80%);
-		--blue-tint-95: color-mix(in oklab, var(--blue), var(--white) 95%);
-		--blue-shade-25: color-mix(in oklab, var(--blue), var(--black) 25%);
-		--blue-shade-50: color-mix(in oklab, var(--blue), var(--black) 50%);
 
 		/* font */
 		--font-display:
@@ -166,20 +145,10 @@
 		--border-width-thick: 5px;
 		--border-style: solid;
 		--radius-none: 0px;
-		--radius-s: 0.125rem;
-		--radius-m: 0.25rem;
-		--radius-l: 0.5rem;
-		--radius-full: 100vmax;
 
 		/* motion */
 		--transition-fast: 75ms;
 		--transition-normal: 150ms;
 		--transition-slow: 300ms;
-		--ease-in: cubic-bezier(0.4, 0, 1, 1);
-		--ease-out: cubic-bezier(0, 0, 0.2, 1);
-		--ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-
-		/* shadows */
-		/* bring your own shadow tokens */
 	}
 }

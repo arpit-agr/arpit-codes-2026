@@ -1,0 +1,32 @@
+/*
+	Both files are preloaded in base.njk. The fallbacks are adjusted so that the
+	text barely moves when the fonts arrive.
+*/
+@font-face {
+	font-family: "Jakob Semi-Condensed";
+	src: url("/assets/fonts/Jakob-Semi-Condensed.woff2") format("woff2");
+	font-weight: 400;
+	font-stretch: 87.5%;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Adjusted Impact Fallback";
+	src: local(Impact);
+	size-adjust: 81%;
+}
+
+@font-face {
+	font-family: "Source Sans 3";
+	src: url("/assets/fonts/SourceSans3-VariableFont_wght-subset.woff2")
+		format("woff2");
+	font-display: swap;
+	font-weight: 200 900;
+}
+
+@font-face {
+	font-family: "Adjusted Arial Fallback";
+	src: local(Arial);
+	ascent-override: 106%;
+	descent-override: 43%;
+}
