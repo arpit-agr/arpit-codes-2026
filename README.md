@@ -11,6 +11,9 @@ Personal portfolio. Eleventy 3 static site, Lightning CSS for bundling.
 - `npm run format` — run Prettier on all files
 - `npm run format:check` — check formatting without writing
 
+To check a change the way a visitor would meet it, in Chromium and WebKit, use the
+[verify skill](.claude/skills/verify/SKILL.md).
+
 ## Layout
 
 - `src/index.njk` — the only page; just includes the sections in order
