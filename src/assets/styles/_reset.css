@@ -360,8 +360,9 @@
 	/*
 		0s, not the usual 0.01ms. For visitors who ask for reduced motion, any
 		duration above zero turns every style change into a transition, even
-		during page load. That briefly gave the project cards the wrong width, so
-		Chromium downloaded some thumbnails twice.
+		during page load. That includes `order`, which briefly put the project
+		pictures in the wrong grid column, so Chromium downloaded some of them
+		twice, at two sizes.
 	*/
 	@media (prefers-reduced-motion: reduce) {
 		*,
