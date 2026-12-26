@@ -85,5 +85,9 @@
 		@supports not (text-box: trim-both cap alphabetic) {
 			--flow-space: 0px;
 		}
+
+		.section-body {
+			--flow-space: 1lh;
+		}
 	}
 }
