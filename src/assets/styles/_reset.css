@@ -358,12 +358,10 @@
 	}
 
 	/*
-		Durations are 0s, not the usual 0.01ms. A tiny duration still starts a
-		transition on every property of every element (transition-property is
-		`all` by default). When a container query settled during the first layout,
-		the cards were drawn mid-transition for a frame, their lazy pictures were
-		measured too wide, and Chromium downloaded a second set. 0.01ms only
-		matters to scripts that wait for transitionend, and there are none here.
+		0s, not the usual 0.01ms. For visitors who ask for reduced motion, any
+		duration above zero turns every style change into a transition, even
+		during page load. That briefly gave the project cards the wrong width, so
+		Chromium downloaded some thumbnails twice.
 	*/
 	@media (prefers-reduced-motion: reduce) {
 		*,
