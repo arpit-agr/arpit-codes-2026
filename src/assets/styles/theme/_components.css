@@ -3,14 +3,8 @@
 		--site-header-padding-block: var(--space-s);
 		--site-header-link-font-size: var(--step-1);
 		--site-header-link-font-weight: var(--font-weight-medium);
-		/* one line of links, the space around it and the border */
-		--site-header-height: calc(
-			var(--site-header-link-font-size) * var(--leading-normal) + 2 *
-				var(--site-header-padding-block) + var(--border-width-hairline)
-		);
-		--target-margin-block: calc(
-			var(--site-header-height) + var(--region-space)
-		);
+		/* a link to a heading shows the space above it, up to the section's edge */
+		--target-margin-block: var(--region-space);
 	}
 
 	a {

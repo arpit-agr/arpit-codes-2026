@@ -1,32 +1,11 @@
 @layer components {
-	/* keep what the keyboard reaches clear of the sticky header */
+	/* keep what the keyboard reaches off the very edge of the screen */
 	:focus-visible {
-		scroll-margin-block: calc(var(--site-header-height) + var(--space-s));
-	}
-
-	html {
-		container-type: scroll-state;
-		container-name: root-scroller;
+		scroll-margin-block: var(--space-s);
 	}
 
 	.site-header {
-		position: sticky;
-		inset-block-start: 0;
 		border-block-end: var(--border-width-hairline) var(--border-style)
 			var(--border-color);
-		background: var(--body-bg-color);
-		z-index: 1;
-
-		translate: 0 0;
-		transition: translate var(--transition-slow);
-
-		/* Slide up when having last scrolled towards the bottom */
-		@container root-scroller scroll-state(scrolled: block-end) {
-			translate: 0 -100%;
-		}
-
-		&:focus-within {
-			translate: 0 0;
-		}
 	}
 }
