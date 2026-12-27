@@ -109,6 +109,7 @@
 		}
 
 		pre {
+			container-type: inline-size;
 			max-inline-size: none;
 			border: none;
 			border-inline-start: var(--border-width-thick) var(--border-style)
@@ -117,7 +118,11 @@
 		}
 
 		pre code {
-			font-size: clamp(0.6875rem, 3.2vw, 0.9375rem);
+			/*
+				The longest line is 37 characters of about 0.6em each, so it fits in
+				23em. The text shrinks to keep it whole on a phone.
+			*/
+			font-size: clamp(0.6875rem, 100cqi / 23, 0.9375rem);
 			line-height: var(--leading-normal);
 		}
 
