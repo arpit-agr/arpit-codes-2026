@@ -1,8 +1,46 @@
 @layer components {
+	/*
+		HERO
+		From 80rem, the I of "Arpit" stretches down to the foot of the hero, with
+		the surname and the introduction beside it. Below that the line is
+		horizontal: it runs from the T to the edge of the page.
+
+		The stem of the I is 0.13em wide in the display font, and so is the bar.
+
+		CUSTOM PROPERTIES AND CONFIGURATION
+		--stem-nudge: moves the name and the bar by the same amount, so that the I
+		sits exactly on the bar
+	*/
 	.hero {
 		@media (width >= 80rem) {
+			--stem-nudge: 3px;
+			position: relative;
+			isolation: isolate;
+
 			> .wrapper {
 				position: relative;
+			}
+
+			/* the stretched I */
+			&::before {
+				content: "";
+				position: absolute;
+				inset-block: var(--region-space);
+				inset-inline-start: calc(50% - 8.5 * var(--step-1) - var(--stem-nudge));
+				inline-size: 1.875rem;
+				translate: -50% 0;
+				background: var(--text-color);
+				pointer-events: none;
+				z-index: 1;
+
+				/* without text-box, the h1 keeps the space above its letters */
+				@supports not (text-box: trim-both cap alphabetic) {
+					inset-block-start: calc(var(--region-space) + 0.08 * var(--step-9));
+				}
+
+				@media (forced-colors: active) {
+					background: canvasText;
+				}
 			}
 		}
 
@@ -60,9 +98,8 @@
 				display: none;
 			}
 
-			/* line the T's stem up with the spine, which continues it down the page */
 			> span {
-				translate: calc(-1 * var(--spine-optical-offset, 0px)) 0;
+				translate: calc(-1 * var(--stem-nudge)) 0;
 			}
 		}
 	}
