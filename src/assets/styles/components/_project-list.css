@@ -1,223 +1,71 @@
 @layer components {
-	.project-list-container {
-		/*--flow-space: var(--region-space);*/
-		container-type: inline-size;
-		isolation: isolate;
-	}
+	/*
+		One card, laid out by the width of its own column:
+		- narrow: an outlined card, the picture cropped at its foot
+		- wide: the picture beside the text, with no outline
 
+		Column widths are in rem, never ch. A ch changes when the web font
+		arrives, and a lazy picture that grows after its first download can fetch
+		a second, larger file.
+	*/
 	.project-list {
-		--grid-item-min: min(
-			19rem,
-			calc(100% - (1.5 * var(--wrapper-padding-inline)))
-		);
-		--grid-gap: var(--wrapper-padding-inline);
+		--flow-space: var(--region-space);
+		--measure: none;
+		display: grid;
+		gap: var(--region-space);
 
-		grid-auto-rows: 1fr;
-
-		/*
-			- grid on li + its child stretches .project-card to equal height without block-size
-			- block-size: 100% or stretch breaks when an ancestor lacks a definite block size.
-		*/
-		> li,
-		> li > * {
-			--measure: none;
+		> li {
+			container-type: inline-size;
 			display: grid;
+			grid-template-columns: minmax(0, 1fr);
 		}
-	}
 
-	.project-card-container {
-		container-type: inline-size;
-	}
-
-	[data-project-type="personal"] {
-		position: relative;
-
-		&::before {
-			content: attr(data-project-type) " project";
-			position: absolute;
-			inset-inline-end: 0;
-			inset-block-start: 0;
-			translate: calc(1 / 2 * var(--wrapper-padding-inline))
-				calc(-2 / 3 * var(--wrapper-padding-inline));
-
-			display: grid;
-			place-content: center;
-			text-align: center;
-
-			inline-size: 6em;
-			padding: var(--space-2xs);
-			aspect-ratio: 1;
-
-			rotate: 12deg;
-			clip-path: polygon(
-				100% 50%,
-				91.48% 56.57%,
-				97.55% 65.45%,
-				87.42% 69.07%,
-				90.45% 79.39%,
-				79.7% 79.7%,
-				79.39% 90.45%,
-				69.07% 87.42%,
-				65.45% 97.55%,
-				56.57% 91.48%,
-				50% 100%,
-				43.43% 91.48%,
-				34.55% 97.55%,
-				30.93% 87.42%,
-				20.61% 90.45%,
-				20.3% 79.7%,
-				9.55% 79.39%,
-				12.58% 69.07%,
-				2.45% 65.45%,
-				8.52% 56.57%,
-				0% 50%,
-				8.52% 43.43%,
-				2.45% 34.55%,
-				12.58% 30.93%,
-				9.55% 20.61%,
-				20.3% 20.3%,
-				20.61% 9.55%,
-				30.93% 12.58%,
-				34.55% 2.45%,
-				43.43% 8.52%,
-				50% 0%,
-				56.57% 8.52%,
-				65.45% 2.45%,
-				69.07% 12.58%,
-				79.39% 9.55%,
-				79.7% 20.3%,
-				90.45% 20.61%,
-				87.42% 30.93%,
-				97.55% 34.55%,
-				91.48% 43.43%
-			);
-
-			@supports (border-shape: shape(from 100% 50%, close)) {
-				clip-path: none;
-				border-shape: shape(
-					from 100% 50%,
-					line to 91.48% 56.57%,
-					line to 97.55% 65.45%,
-					line to 87.42% 69.07%,
-					line to 90.45% 79.39%,
-					line to 79.7% 79.7%,
-					line to 79.39% 90.45%,
-					line to 69.07% 87.42%,
-					line to 65.45% 97.55%,
-					line to 56.57% 91.48%,
-					line to 50% 100%,
-					line to 43.43% 91.48%,
-					line to 34.55% 97.55%,
-					line to 30.93% 87.42%,
-					line to 20.61% 90.45%,
-					line to 20.3% 79.7%,
-					line to 9.55% 79.39%,
-					line to 12.58% 69.07%,
-					line to 2.45% 65.45%,
-					line to 8.52% 56.57%,
-					line to 0% 50%,
-					line to 8.52% 43.43%,
-					line to 2.45% 34.55%,
-					line to 12.58% 30.93%,
-					line to 9.55% 20.61%,
-					line to 20.3% 20.3%,
-					line to 20.61% 9.55%,
-					line to 30.93% 12.58%,
-					line to 34.55% 2.45%,
-					line to 43.43% 8.52%,
-					line to 50% 0%,
-					line to 56.57% 8.52%,
-					line to 65.45% 2.45%,
-					line to 69.07% 12.58%,
-					line to 79.39% 9.55%,
-					line to 79.7% 20.3%,
-					line to 90.45% 20.61%,
-					line to 87.42% 30.93%,
-					line to 97.55% 34.55%,
-					line to 91.48% 43.43%,
-					close
-				);
-
-				@media (prefers-color-scheme: dark) {
-					outline: var(--border-width-thin) var(--border-style)
-						var(--border-color);
-				}
-			}
-
-			background: var(--text-color);
-			color: var(--body-bg-color);
-			font-family: var(--font-display);
-			font-size: var(--step--1);
-			font-weight: var(--font-weight-semibold);
-			letter-spacing: var(--tracking-wide);
-			text-transform: uppercase;
-			-webkit-font-smoothing: antialiased;
-
-			z-index: 1;
-			pointer-events: none;
-
-			@media (prefers-color-scheme: dark) {
-				-webkit-font-smoothing: auto;
-			}
-
-			@media (forced-colors: active) {
-				background: canvasText;
-			}
+		&[data-size="small"] {
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+			gap: var(--space-m);
 		}
 	}
 
 	.project-card {
 		position: relative;
+		isolation: isolate;
 		display: grid;
-		grid-template-rows: 1fr;
+		grid-template: 1fr auto / minmax(0, 1fr);
 		row-gap: var(--space-m);
 		padding: var(--space-m);
 		outline: var(--border-width-hairline) var(--border-style)
 			var(--border-color);
 		outline-offset: calc(-1 * var(--border-width-hairline));
-		overflow: clip;
-		/*transition: var(--transition-normal);
-		transition-property: outline-width, outline-offset;*/
-
-		@supports not (text-box: trim-both cap alphabetic) {
-			row-gap: var(--space-xs);
-		}
-
-		/*@media (hover: hover) {
-			&:has(a:hover) {
-				outline-width: var(--border-width-medium);
-				outline-color: currentColor;
-				outline-offset: calc(-1 * var(--border-width-medium));
-			}
-		}*/
 	}
 
 	.project-card-content {
 		display: grid;
-		grid-template-rows: auto auto 1fr;
-		row-gap: var(--space-s-m);
+		align-content: start;
+		row-gap: var(--space-s);
 
 		> *:not(h3) {
-			font-size: 0.8333em;
+			font-size: max(1rem, 0.8333em);
 		}
+	}
 
-		/*
-			considered Heydon Pickering's inclusive card pattern (h3/p at z-index: 2
-			above the stretched link) to keep card text selectable, but with a
-			stretched link the whole card is the hover target, so raising the text
-			above it makes the card's hover outline drop the instant the cursor
-			crosses into text and pick back up in the gaps -- looks janky. text
-			selection isn't an a11y requirement here, so left the text unraised.
+	.project-proof {
+		display: grid;
+		row-gap: var(--space-3xs);
+		padding-inline-start: 1.1em;
+		color: var(--secondary-text-color);
 
-			h3,
-			p {
-				position: relative;
-				z-index: 2;
-			}
-		*/
+		li::marker {
+			content: "– ";
+		}
+	}
 
-		a {
-			inline-size: fit-content;
+	.project-links a {
+		position: relative;
+		z-index: 2;
+
+		/* the first link covers the card */
+		&:first-child {
+			position: static;
 
 			&::before {
 				content: "";
@@ -227,24 +75,20 @@
 			}
 
 			&:hover::before {
-				background: rgba(18, 18, 18, 0.05);
 				background: oklch(from currentColor l c h / 0.05);
 			}
 		}
 	}
 
 	.project-card-thumbnail {
-		position: relative;
 		aspect-ratio: 1.67;
-		min-block-size: 5.4lh;
-		z-index: -1;
+		/* or Chromium grows the box to fit the whole picture */
+		min-block-size: 0;
+		overflow: clip;
+		margin-block-end: calc(-1 * var(--space-m));
 
 		img {
-			position: absolute;
-			inset: 0;
 			inline-size: 100%;
-			object-fit: cover;
-			object-position: top;
 			filter: drop-shadow(
 				0rem 1ex 1ex
 					light-dark(oklch(from var(--text-color) l c h / 0.25), var(--black))
@@ -252,171 +96,161 @@
 		}
 	}
 
-	@container (width > 30rem) {
+	@container (width >= 34rem) {
 		.project-card {
-			grid-template-columns: 25ch minmax(0, 1fr);
-			column-gap: var(--space-s);
-
-			> * {
-				grid-row: 1/-1;
-			}
-		}
-
-		.project-card-content a {
-			align-self: end;
-		}
-
-		.project-card-thumbnail {
-			align-self: stretch;
-		}
-	}
-
-	@media screen and (width < 54rem) {
-		.project-list-container {
-			--flow-space: 0px;
-
-			/* undo wrapper padding */
-			padding-inline: unset;
-		}
-
-		.project-list-scrollport {
-			padding-block-start: var(--space-l);
-
-			display: grid;
-			grid-template-columns:
-				var(--wrapper-padding-inline)
-				1fr
-				var(--wrapper-padding-inline);
-			gap: 0px;
-			padding-block-end: var(--border-width-hairline);
-			overflow-x: auto;
-			scroll-padding-inline: var(--wrapper-padding-inline);
-			scroll-snap-type: x mandatory;
-			scrollbar-width: none;
-			overscroll-behavior-inline: contain;
-
-			@media (prefers-reduced-motion: no-preference) {
-				scroll-behavior: smooth;
-			}
-
-			&::before {
-				display: none;
-			}
-
-			> * {
-				grid-column: 2/3;
-			}
-
-			&::scroll-button(*) {
-				--focus-ring-width: var(--border-width-thick);
-
-				inline-size: 2.75rem;
-				block-size: 2.75rem;
-
-				padding: unset;
-				margin-block-start: var(--grid-gap);
-				border: none;
-				outline: var(--border-width-hairline) var(--border-style)
-					var(--border-color);
-				outline-offset: calc(-1 * var(--border-width-hairline));
-				background: none;
-
-				font-family: var(--font-body);
-				font-size: var(--step-3);
-				cursor: pointer;
-
-				transition-property: opacity, scale, border-color;
-				transition-duration: var(--transition-fast);
-			}
-
-			&::scroll-button(*):hover,
-			&::scroll-button(*):focus-visible {
-				outline-width: var(--border-width-medium);
-				outline-color: currentColor;
-				outline-offset: calc(-1 * var(--border-width-medium));
-			}
-
-			&::scroll-button(*):active {
-				scale: 0.98;
-			}
-
-			&::scroll-button(*):focus-visible {
-				background: var(--focus-bg-color);
-				color: var(--focus-color);
-			}
-
-			&::scroll-button(*):disabled {
-				opacity: 0.67;
-				cursor: not-allowed;
-			}
-
-			&::scroll-button(left) {
-				content: "‹" / "Scroll Left";
-				margin-inline-start: var(--wrapper-padding-inline);
-				margin-inline-end: var(--grid-gap);
-			}
-
-			&::scroll-button(right) {
-				content: "›" / "Scroll Right";
-			}
-		}
-
-		.project-list {
-			grid-template-columns: unset;
-			grid-auto-flow: column;
-			grid-auto-columns: var(--grid-item-min);
-
-			> li {
-				scroll-snap-align: start;
-
-				&:last-child {
-					scroll-snap-align: end;
-				}
-			}
-
-			&::after {
-				content: "";
-				block-size: 1px;
-			}
-		}
-	}
-
-	@media (width >= 80rem) {
-		.project-list-container {
-			--flow-space: var(--region-space);
-		}
-
-		.project-list {
-			grid-auto-rows: max-content;
-		}
-
-		[data-project-type="personal"]::before {
-			inset-inline-end: unset;
-			inset-inline-start: 0;
-			translate: calc(-1 / 2 * var(--wrapper-padding-inline))
-				calc(-2 / 3 * var(--wrapper-padding-inline));
-			rotate: -12deg;
-		}
-
-		.project-card {
-			grid-template-columns: minmax(0, 1fr) 30ch;
-			padding: unset;
+			grid-template: auto / 18rem minmax(0, 1fr);
+			column-gap: var(--space-m);
+			align-items: center;
+			padding: 0;
 			outline: none;
 		}
 
 		.project-card-content {
-			align-self: center;
 			order: 2;
 		}
 
 		.project-card-thumbnail {
-			aspect-ratio: unset;
-			min-block-size: unset;
+			aspect-ratio: auto;
+			overflow: visible;
+			margin: 0;
 
 			img {
-				position: static;
-				inset: unset;
-				filter: unset;
+				filter: none;
+			}
+		}
+	}
+
+	.project-badge {
+		position: absolute;
+		inset-inline-end: 0;
+		inset-block-start: 0;
+		z-index: 1;
+		translate: 18% -40%;
+		rotate: 12deg;
+
+		display: grid;
+		place-content: center;
+		inline-size: 6em;
+		aspect-ratio: 1;
+		padding: var(--space-2xs);
+
+		background: var(--text-color);
+		color: var(--body-bg-color);
+		font-family: var(--font-display);
+		letter-spacing: var(--tracking-wide);
+		line-height: var(--leading-snug);
+		text-align: center;
+		text-transform: uppercase;
+		pointer-events: none;
+
+		.project-card-content > & {
+			font-size: var(--step--1);
+		}
+
+		@container (width >= 34rem) {
+			inset-inline: 0 auto;
+			translate: -33% -40%;
+			rotate: -12deg;
+		}
+
+		@media (forced-colors: active) {
+			background: canvasText;
+			color: canvas;
+			forced-color-adjust: none;
+		}
+
+		clip-path: polygon(
+			100% 50%,
+			91.48% 56.57%,
+			97.55% 65.45%,
+			87.42% 69.07%,
+			90.45% 79.39%,
+			79.7% 79.7%,
+			79.39% 90.45%,
+			69.07% 87.42%,
+			65.45% 97.55%,
+			56.57% 91.48%,
+			50% 100%,
+			43.43% 91.48%,
+			34.55% 97.55%,
+			30.93% 87.42%,
+			20.61% 90.45%,
+			20.3% 79.7%,
+			9.55% 79.39%,
+			12.58% 69.07%,
+			2.45% 65.45%,
+			8.52% 56.57%,
+			0% 50%,
+			8.52% 43.43%,
+			2.45% 34.55%,
+			12.58% 30.93%,
+			9.55% 20.61%,
+			20.3% 20.3%,
+			20.61% 9.55%,
+			30.93% 12.58%,
+			34.55% 2.45%,
+			43.43% 8.52%,
+			50% 0%,
+			56.57% 8.52%,
+			65.45% 2.45%,
+			69.07% 12.58%,
+			79.39% 9.55%,
+			79.7% 20.3%,
+			90.45% 20.61%,
+			87.42% 30.93%,
+			97.55% 34.55%,
+			91.48% 43.43%
+		);
+
+		@supports (border-shape: shape(from 100% 50%, close)) {
+			clip-path: none;
+			border-shape: shape(
+				from 100% 50%,
+				line to 91.48% 56.57%,
+				line to 97.55% 65.45%,
+				line to 87.42% 69.07%,
+				line to 90.45% 79.39%,
+				line to 79.7% 79.7%,
+				line to 79.39% 90.45%,
+				line to 69.07% 87.42%,
+				line to 65.45% 97.55%,
+				line to 56.57% 91.48%,
+				line to 50% 100%,
+				line to 43.43% 91.48%,
+				line to 34.55% 97.55%,
+				line to 30.93% 87.42%,
+				line to 20.61% 90.45%,
+				line to 20.3% 79.7%,
+				line to 9.55% 79.39%,
+				line to 12.58% 69.07%,
+				line to 2.45% 65.45%,
+				line to 8.52% 56.57%,
+				line to 0% 50%,
+				line to 8.52% 43.43%,
+				line to 2.45% 34.55%,
+				line to 12.58% 30.93%,
+				line to 9.55% 20.61%,
+				line to 20.3% 20.3%,
+				line to 20.61% 9.55%,
+				line to 30.93% 12.58%,
+				line to 34.55% 2.45%,
+				line to 43.43% 8.52%,
+				line to 50% 0%,
+				line to 56.57% 8.52%,
+				line to 65.45% 2.45%,
+				line to 69.07% 12.58%,
+				line to 79.39% 9.55%,
+				line to 79.7% 20.3%,
+				line to 90.45% 20.61%,
+				line to 87.42% 30.93%,
+				line to 97.55% 34.55%,
+				line to 91.48% 43.43%,
+				close
+			);
+
+			@media (prefers-color-scheme: dark) {
+				outline: var(--border-width-thin) var(--border-style)
+					var(--border-color);
 			}
 		}
 	}
