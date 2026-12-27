@@ -1,44 +1,11 @@
 @layer components {
-	.page-header {
-		h1 {
-			display: grid;
-			row-gap: var(--page-title-gap);
-			font-size: var(--page-title-size);
-
-			> span {
-				text-box: trim-both cap alphabetic;
-			}
-		}
-
-		> .flow {
-			--flow-space: var(--space-l);
-
-			@media (width >= 80rem) {
-				--flow-space: var(--space-xl);
-			}
-
-			.section-body {
-				--flow-space: 1lh;
-			}
-		}
-	}
-
 	.page-lede {
 		font-size: var(--step-2);
 		line-height: var(--leading-snug);
 		text-wrap: pretty;
 	}
 
-	/*
-		The top of a case study runs the full width of the wrapper. The spine
-		starts below it, from under the picture, and only runs beside the story.
-	*/
 	.case-study-header {
-		@media (width < 80rem) {
-			border-block-end: var(--border-width-hairline) var(--border-style)
-				var(--border-color);
-		}
-
 		> .flow {
 			--flow-space: var(--space-l);
 		}
@@ -108,24 +75,11 @@
 		}
 	}
 
-	/*
-		The picture sits on top of the spine, which starts behind it. The tablet
-		in every picture ends a little above the picture's foot, so without the
-		overlap there would be a gap.
-	*/
 	.case-study-header .case-picture {
 		display: block;
-		position: relative;
-		z-index: 1;
 
 		img {
 			inline-size: 100%;
-		}
-	}
-
-	.case-study .spine {
-		@media (width >= 80rem) {
-			--spine-start: calc(-1 * (var(--region-space) + 3rem));
 		}
 	}
 

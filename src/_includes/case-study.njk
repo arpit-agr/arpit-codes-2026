@@ -11,7 +11,7 @@ layout: base.njk
 	lede, type, role, year, stack
 	lighthouse  { scores, pages }: see components/lighthouse-scores.njk
 #}
-<main id="main">
+<main id="main" class="sections">
 	<header class="case-study-header region">
 		<div class="flow wrapper">
 			<p class="case-study-kicker text-box-trim-both">
@@ -60,9 +60,6 @@ layout: base.njk
 		</div>
 	</header>
 
-	<div class="spine">
-		{{ content | safe }}
-
-		{% include "sections/contact.njk" %}
-	</div>
+	{{ content | safe }}
+	{% include "sections/contact.njk" %}
 </main>

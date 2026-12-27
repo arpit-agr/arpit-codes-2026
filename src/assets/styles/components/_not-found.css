@@ -1,0 +1,92 @@
+@layer components {
+	/*
+		NOT FOUND
+		The stems of both 4s stretch down and hold the message between them. On
+		small screens there's no room between them, so only the first one does.
+
+		The bars are drawn over the stems. Their positions come from the display
+		font: a 4 is 0.422em wide, a 0 is 0.455em, and the stem of a 4 starts
+		0.219em in and is 0.13em wide.
+
+		CUSTOM PROPERTIES AND CONFIGURATION
+		--size: the font size of the 404. It's as wide as its container allows
+		(1.3em), but leaves room for the message in a short window.
+
+		--gutter: the space between a stem and the message
+	*/
+	.not-found {
+		container-type: inline-size;
+	}
+
+	.not-found-sign {
+		--size: min(100cqi / 1.3, max(18rem, 56svb), 44rem);
+		--gutter: var(--space-s);
+		--stem: calc(0.13 * var(--size));
+		--first-stem: calc(0.219 * var(--size));
+		--second-stem: calc(1.096 * var(--size));
+
+		position: relative;
+		display: grid;
+		grid-template-rows: auto 1fr;
+		row-gap: var(--space-xl);
+		/* fills the window, less about what the header and footer take */
+		min-block-size: calc(100svb - 14rem);
+		/* the empty space before the first 4, so that its edge meets the wrapper's */
+		margin-inline-start: calc(-0.018 * var(--size));
+
+		h1 {
+			font-size: var(--size);
+			font-kerning: none;
+			letter-spacing: 0;
+			line-height: 1;
+			text-box: trim-both cap alphabetic;
+		}
+
+		/* from the crossbar of the 4, which hides where the bar begins */
+		&::before,
+		&::after {
+			content: "";
+			position: absolute;
+			inset-block: calc(0.46 * var(--size)) 0;
+			inset-inline-start: var(--first-stem);
+			inline-size: var(--stem);
+			background: var(--text-color);
+			pointer-events: none;
+
+			@media (forced-colors: active) {
+				background: canvasText;
+			}
+		}
+
+		&::after {
+			display: none;
+		}
+
+		@media (width >= 48rem) and (height >= 40rem) {
+			--gutter: var(--space-m);
+
+			&::after {
+				display: block;
+				inset-inline-start: var(--second-stem);
+			}
+
+			.not-found-message {
+				max-inline-size: calc(
+					var(--second-stem) - var(--first-stem) - var(--stem) - 2 *
+						var(--gutter)
+				);
+			}
+		}
+	}
+
+	.not-found-message {
+		align-self: end;
+		margin-inline-start: calc(var(--first-stem) + var(--stem) + var(--gutter));
+
+		ul {
+			display: grid;
+			gap: var(--space-2xs);
+			justify-items: start;
+		}
+	}
+}

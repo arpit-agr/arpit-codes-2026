@@ -156,13 +156,12 @@ styles, fonts and pictures, and no scripts. Adding a script, an embed or an anal
 snippet means changing that policy. Netlify's own toolbar on deploy previews is
 blocked by it too.
 
-## The spine
+## Stretched letters
 
-From 80rem, a bar runs down the page. On the homepage it's the stem of the I of
-ARPIT, and on the 404 page of the I in NOTHING, set by `stem` in that page's front
-matter: `line` is the line of `titleLines` with the letter, and `at` is how far into
-that line its stem starts, in em. On a case study the bar starts under the picture and
-runs beside the story. `components/_spine.css` has the rest.
+Two letters stretch across empty space to hold the text beside them, and nothing else
+does: the I of ARPIT in the hero (`components/_hero.css`) and the 4s on the 404 page
+(`components/_not-found.css`). Each is a bar drawn over the letter's stem, placed with
+measurements from the display font, so a new font means measuring again.
 
 ## Share image
 
