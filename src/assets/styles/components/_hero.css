@@ -7,7 +7,6 @@
 	*/
 	.hero {
 		@media (width >= 80rem) {
-			--region-space: calc(1.25 * var(--space-2xl-3xl));
 			isolation: isolate;
 
 			> .wrapper {
@@ -51,30 +50,10 @@
 				position: absolute;
 				inset-block-start: calc(-1 * var(--wrapper-padding-inline));
 				inset-inline-start: 0;
-				translate: 167% -60%;
-				border-radius: 100vmax;
-				scale: 0.44;
+				scale: 0.75;
+				rotate: -10deg;
+				translate: -50% 0;
 				z-index: -1;
-			}
-		}
-
-		@supports (position-anchor: --i) {
-			@media (width >= 80rem) {
-				.stretched-letter {
-					anchor-name: --i;
-				}
-
-				img {
-					translate: none;
-					scale: none;
-
-					position: absolute;
-					position-anchor: --i;
-					inset: auto auto anchor(top);
-					justify-self: anchor-center;
-					block-size: 0.31em;
-					border-radius: 50%;
-				}
 			}
 		}
 	}
@@ -106,7 +85,7 @@
 		--sidebar-gap: 0 var(--sidebar-column-gap);
 
 		@media (width >= 80rem) {
-			--flow-space: initial;
+			--flow-space: var(--region-space);
 		}
 
 		@supports not (text-box: trim-both cap alphabetic) {
