@@ -22,6 +22,7 @@
 		> .wrapper {
 			container-type: inline-size;
 			display: grid;
+			justify-content: center;
 			inline-size: 100%;
 		}
 	}
@@ -72,12 +73,14 @@
 	}
 
 	.not-found-message {
+		--measure: 35ch;
 		align-self: end;
 		margin-inline-start: calc(
 			(var(--stem-start) + var(--display-stem)) * var(--size) + var(--gutter)
 		);
 
 		ul {
+			--flow-space: var(--space-s);
 			display: grid;
 			gap: var(--space-2xs);
 			justify-items: start;
