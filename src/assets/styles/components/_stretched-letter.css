@@ -17,9 +17,9 @@
 	.stretched-letter::before {
 		content: "";
 		position: absolute;
-		inset-block: var(--stem-top, 0) 0;
+		inset-block: var(--stem-top, 0) calc(-1 * var(--region-space));
 		inline-size: calc(var(--display-stem) * 1em);
-		margin-inline-start: calc(var(--stem-start, 0.038) * 1em);
+		margin-inline-start: calc(var(--stem-start, 0.037) * 1em);
 		background: currentColor;
 		pointer-events: none;
 

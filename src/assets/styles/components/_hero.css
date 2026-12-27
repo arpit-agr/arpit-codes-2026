@@ -37,7 +37,7 @@
 
 		picture,
 		img {
-			display: inline-block;
+			display: inline;
 		}
 
 		img {
@@ -79,12 +79,6 @@
 		}
 	}
 
-	.hero-last-name {
-		@media (width >= 80rem) {
-			text-align: end;
-		}
-	}
-
 	/* no row gap: when the ghost sidebar wraps, the empty slot shouldn't add space */
 	.hero-intro {
 		--flow-space: var(--space-l);
@@ -99,7 +93,7 @@
 		}
 
 		.section-body {
-			--flow-space: 1lh;
+			--flow-space: initial;
 		}
 	}
 }
