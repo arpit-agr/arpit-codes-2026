@@ -2,17 +2,17 @@
 	/*
 		One card, laid out by the width of its own column:
 		- narrow: an outlined card, the picture cropped at its foot
-		- wide: the picture beside the text, with no outline
+		- wide: the picture beside the text
 
-		Column widths are in rem, never ch. A ch changes when the web font
-		arrives, and a lazy picture that grows after its first download can fetch
-		a second, larger file.
+		Column widths come from rem and shares of the card (fr), never ch. A ch
+		changes when the web font arrives, and a lazy picture that grows after its
+		first download can fetch a second, larger file.
 	*/
 	.project-list {
 		--flow-space: var(--region-space);
 		--measure: none;
 		display: grid;
-		gap: var(--region-space);
+		gap: var(--space-l);
 
 		> li {
 			container-type: inline-size;
@@ -21,8 +21,9 @@
 		}
 
 		&[data-size="small"] {
+			--flow-space: var(--space-l);
 			grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-			gap: var(--space-m);
+			gap: var(--space-l);
 		}
 	}
 
@@ -35,7 +36,7 @@
 		padding: var(--space-m);
 		outline: var(--border-width-hairline) var(--border-style)
 			var(--border-color);
-		outline-offset: calc(-1 * var(--border-width-hairline));
+		outline-offset: calc(0.5 * var(--border-width-hairline));
 	}
 
 	.project-card-content {
@@ -60,27 +61,6 @@
 		}
 	}
 
-	.project-links a {
-		position: relative;
-		z-index: 2;
-
-		/* the first link covers the card */
-		&:first-child {
-			position: static;
-
-			&::before {
-				content: "";
-				position: absolute;
-				inset: 0;
-				z-index: 1;
-			}
-
-			&:hover::before {
-				background: oklch(from currentColor l c h / 0.05);
-			}
-		}
-	}
-
 	.project-card-thumbnail {
 		aspect-ratio: 5 / 3;
 		/* or Chromium grows the box to fit the whole picture */
@@ -97,26 +77,41 @@
 		}
 	}
 
-	@container (width >= 34rem) {
+	@container (width >= 36rem) {
 		.project-card {
-			grid-template: auto / 18rem minmax(0, 1fr);
-			column-gap: var(--space-m);
-			align-items: center;
+			grid-template: auto / minmax(0, 1.125fr) minmax(0, 2fr);
+			align-items: stretch;
 			padding: 0;
-			outline: none;
 		}
 
 		.project-card-content {
 			order: 2;
+			padding: var(--space-m);
 		}
 
 		.project-card-thumbnail {
 			aspect-ratio: auto;
-			overflow: visible;
 			margin: 0;
+			padding-block: var(--space-m);
 
 			img {
+				block-size: 100%;
+				object-fit: cover;
+				object-position: right;
 				filter: none;
+			}
+		}
+	}
+
+	/*
+		Wide enough to show the whole picture, so it no longer runs off the edge.
+	*/
+	@container (width >= 45rem) {
+		.project-card {
+			padding-inline-start: var(--space-m);
+
+			img {
+				block-size: auto;
 			}
 		}
 	}
@@ -128,6 +123,7 @@
 		z-index: 1;
 		translate: 18% -40%;
 		rotate: 12deg;
+		scale: 0.85;
 
 		display: grid;
 		place-content: center;
@@ -146,12 +142,6 @@
 
 		.project-card-content > & {
 			font-size: var(--step--1);
-		}
-
-		@container (width >= 34rem) {
-			inset-inline: 0 auto;
-			translate: -33% -40%;
-			rotate: -12deg;
 		}
 
 		@media (forced-colors: active) {

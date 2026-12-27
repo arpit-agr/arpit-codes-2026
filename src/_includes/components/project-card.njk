@@ -28,9 +28,10 @@
 		</p>
 	</div>
 	{#
-		`auto` lets the browser use the real width of a lazy image. Browsers that
-		don't know it skip it and use the widths after it, which match
-		components/_project-list.css.
+		The featured cards crop the picture to the height of their text when it sits
+		beside it, so it's drawn wider than its box, up to about 23rem. `auto` only
+		knows the box and would fetch a file that's too small, so they leave it out.
+		The other cards never crop the width, so `auto` is right for them.
 	#}
 	<picture class="project-card-thumbnail">
 		<img
@@ -38,8 +39,8 @@
 			alt=""
 			loading="lazy"
 			decoding="async"
-			eleventy:widths="300,600,900"
-			sizes="auto, (min-width: 40rem) 18rem, calc(100vw - 6rem)"
+			eleventy:widths="400,750,900"
+			sizes="{% if not project.featured %}auto,{% endif %}(min-width: 40rem) 23rem, calc(100vw - 6rem)"
 		/>
 	</picture>
 </article>
