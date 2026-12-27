@@ -16,7 +16,8 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
 
 ## Layout
 
-- `src/index.njk` — the only page; just includes the sections in order
+- `src/index.njk` — the homepage; just includes the sections in order
+- `src/404.njk` — the page Netlify shows for an address it can't find
 - `src/_includes/base.njk` — page shell and meta
 - `src/_includes/sections/` — the homepage sections (hero, about, projects, contact),
   each used once; edit the page copy here
@@ -150,6 +151,13 @@ path matched twice gets two `Cache-Control` values.
 styles, fonts and pictures, and no scripts. Adding a script, an embed or an analytics
 snippet means changing that policy. Netlify's own toolbar on deploy previews is
 blocked by it too.
+
+## Stretched letters
+
+Two letters stretch across empty space to hold the text beside them, and nothing else
+does: the I of ARPIT in the hero (`components/_hero.css`) and the 4s on the 404 page
+(`components/_not-found.css`). Each is a bar drawn over the letter's stem, placed with
+measurements from the display font, so a new font means measuring again.
 
 ## Share image
 

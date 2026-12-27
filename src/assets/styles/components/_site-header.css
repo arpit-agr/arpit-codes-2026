@@ -1,4 +1,9 @@
 @layer components {
+	/* keep what the keyboard reaches clear of the sticky header */
+	:focus-visible {
+		scroll-margin-block: calc(var(--site-header-height) + var(--space-s));
+	}
+
 	html {
 		container-type: scroll-state;
 		container-name: root-scroller;

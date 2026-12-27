@@ -49,8 +49,9 @@ looks right.
 2. For every picture listed as different, read its file in `diffs/` and the same
    name in `baseline/<platform>/screenshots/` and `output/screenshots/`. Decide
    whether you meant that change. A difference you can't explain is a bug.
-3. Check that from 80rem the spine lines up with the I of "Arpit", that no text
-   is cut off or overlapping, and that both colour schemes are readable.
+3. Check that from 80rem the bar in the hero lines up with the I of "Arpit", and on
+   the 404 page the bars line up with the stems of the 4s. Check that no text is cut
+   off or overlapping, and that both colour schemes are readable.
 4. If you changed something people operate, use it yourself with a short
    Playwright script: click it, tab to it, press Enter and Escape.
 
