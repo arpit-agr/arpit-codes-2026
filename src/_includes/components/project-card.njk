@@ -13,6 +13,13 @@
 			</ul>
 		{%- endif %}
 		<p class="project-links cluster">
+			{%- if project.slug %}
+				<a class="project-card-link" href="/projects/{{ project.slug }}/"
+					>Read the case study<span class="visually-hidden"
+						>: {{ project.title }}</span
+					></a
+				>
+			{%- endif %}
 			<a href="{{ project.url }}"
 				>Visit the site<span class="visually-hidden"
 					>: {{ project.title }}</span

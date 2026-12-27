@@ -1,5 +1,6 @@
 export default [
 	{
+		slug: "css-cascade",
 		title: "CSS Cascade",
 		summary:
 			"I turned the seven steps of the CSS cascade into a staircase you can open one step at a time, in plain HTML, CSS and JavaScript.",
