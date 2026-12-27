@@ -17,6 +17,7 @@ export default [
 		featured: true,
 	},
 	{
+		slug: "innuendo-studios",
 		title: "Innuendo Studios",
 		summary:
 			"A Q&A platform was closing and taking a video essayist’s answers with it. I saved 15,094 of them and built the searchable archive he now owns.",

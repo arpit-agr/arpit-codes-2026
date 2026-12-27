@@ -61,5 +61,20 @@ layout: base.njk
 	</header>
 
 	{{ content | safe }}
+
+	<section class="region">
+		{% call sectionContent("more", "More projects", "text-box-trim-both") %}
+			<ul class="case-study-more" role="list">
+				{%- for other in projects %}
+					{%- if other.slug and other.slug != project.slug %}
+						<li>
+							<a href="/projects/{{ other.slug }}/">{{ other.title }}</a>
+							<p>{{ other.summary }}</p>
+						</li>
+					{%- endif %}
+				{%- endfor %}
+			</ul>
+		{% endcall %}
+	</section>
 	{% include "sections/contact.njk" %}
 </main>
