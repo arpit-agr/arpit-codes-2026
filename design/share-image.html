@@ -21,15 +21,15 @@
 			body {
 				position: relative;
 				display: flex;
-				align-items: end;
+				align-items: center;
 				box-sizing: border-box;
 				inline-size: 1200px;
 				block-size: 630px;
 				margin: 0;
 				padding: 54px;
 				overflow: hidden;
-				background: #171818;
-				color: #f3f3f3;
+				background: #fff;
+				color: #171818;
 				white-space: nowrap;
 			}
 			p {
@@ -37,21 +37,23 @@
 				line-height: 1;
 				text-box: trim-both cap alphabetic;
 			}
-			/* level with the top margin, beside the I */
+			/* below the name, beside the I */
 			.role {
 				position: absolute;
-				inset-block-start: 54px;
+				inset-block-start: anchor(--name end);
 				inset-inline-start: anchor(--i end);
-				margin-inline-start: 0.4em;
+				margin-block-start: 0.6em;
+				margin-inline-start: 0.3em;
 				font-family: "Source Sans 3";
-				font-size: 48px;
+				font-size: 64px;
 			}
 			.name {
+				anchor-name: --name;
 				font-family: "Jakob Semi-Condensed";
 				font-size: 220px;
 				letter-spacing: -0.008em;
 			}
-			/* the I, stretched to the top edge: one bar replaces the whole letter */
+			/* the I, stretched to the bottom edge: one bar replaces the whole letter */
 			.i {
 				position: relative;
 				anchor-name: --i;
@@ -63,11 +65,11 @@
 				&::before {
 					content: "";
 					position: absolute;
-					inset-block-end: 0;
+					inset-block-start: 0;
 					inset-inline-start: calc(50% - 0.5 * 0.13em + 0.004em);
 					inline-size: 0.13em;
 					block-size: 100vb;
-					background: #f3f3f3;
+					background: #171818;
 				}
 			}
 		</style>
