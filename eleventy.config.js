@@ -39,8 +39,6 @@ export default async function (eleventyConfig) {
 		widths: ["auto"],
 	});
 
-	eleventyConfig.addFilter("year", (date) => date.slice(0, 4));
-
 	eleventyConfig.addWatchTarget("./src/assets/styles");
 }
 

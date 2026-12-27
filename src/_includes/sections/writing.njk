@@ -3,20 +3,17 @@
 <section class="region">
 	{% call sectionContent("writing", "Writing", "flow text-box-trim-both") %}
 		<p>
-			On my blog, <a href="https://arpit.blog/">arpit.blog</a>, I keep notes on
-			what I read and learn, mostly about
+			On <a href="https://arpit.blog/">arpit.blog</a>, I keep notes on what I
+			read and learn, mostly about
 			<a href="https://arpit.blog/tags/css/">CSS</a>,
 			<a href="https://arpit.blog/tags/html/">HTML</a> and
 			<a href="https://arpit.blog/tags/ai/">AI</a>. A few to start with:
 		</p>
 		<ul class="writing-list" role="list">
 			{%- for post in writing %}
-				<li>
+				<li class="flow">
 					<a href="{{ post.url }}">{{ post.title }}</a>
-					<p>
-						{{ post.description }}
-						<time datetime="{{ post.date }}">{{ post.date | year }}</time>
-					</p>
+					<p>{{ post.description }}</p>
 				</li>
 			{%- endfor %}
 		</ul>
