@@ -64,10 +64,10 @@ layout: base.njk
 
 	<section class="region">
 		{% call sectionContent("more", "More projects", "text-box-trim-both") %}
-			<ul class="case-study-more" role="list">
+			<ul class="case-study-more flow" role="list">
 				{%- for other in projects %}
 					{%- if other.featured and other.slug != project.slug %}
-						<li>
+						<li class="flow">
 							<a href="/projects/{{ other.slug }}/">{{ other.title }}</a>
 							<p>{{ other.summary }}</p>
 						</li>
