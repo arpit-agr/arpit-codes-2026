@@ -162,8 +162,10 @@ blocked by it too.
 
 Two letters stretch across empty space to hold the text beside them, and nothing else
 does: the I of ARPIT in the hero (`components/_hero.css`) and the 4s on the 404 page
-(`components/_not-found.css`). Each is a bar drawn over the letter's stem, placed with
-measurements from the display font, so a new font means measuring again.
+(`components/_not-found.css`). Each is a letter wrapped in `.stretched-letter`
+(`components/_stretched-letter.css`): the browser places the bar where the text put the
+letter. Only the width of a stem and where it starts within its letter are measured from
+the display font, so a new font means measuring those again.
 
 ## Share image
 

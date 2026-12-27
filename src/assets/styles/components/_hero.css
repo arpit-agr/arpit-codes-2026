@@ -2,56 +2,36 @@
 	/*
 		HERO
 		From 80rem, the I of "Arpit" stretches down to the foot of the hero, with
-		the surname and the introduction beside it. Below that the line is
-		horizontal: it runs from the T to the edge of the page.
-
-		The stem of the I is 0.13em wide in the display font, and so is the bar.
-
-		CUSTOM PROPERTIES AND CONFIGURATION
-		--stem-nudge: moves the name and the bar by the same amount, so that the I
-		sits exactly on the bar
+		the surname and the introduction beside it (_stretched-letter.css). Below
+		that the line is horizontal: it runs from the T to the edge of the page.
 	*/
 	.hero {
 		@media (width >= 80rem) {
-			--stem-nudge: 3px;
-			position: relative;
 			isolation: isolate;
 
 			> .wrapper {
 				position: relative;
 			}
+		}
 
-			/* the stretched I */
-			&::before {
-				content: "";
-				position: absolute;
-				inset-block: var(--region-space);
-				inset-inline-start: calc(50% - 8.5 * var(--step-1) - var(--stem-nudge));
-				inline-size: 1.875rem;
-				translate: -50% 0;
-				background: var(--text-color);
-				pointer-events: none;
-				z-index: 1;
+		.stretched-letter::before {
+			@media (width < 80rem) {
+				content: none;
+			}
 
-				/* without text-box, the h1 keeps the space above its letters */
-				@supports not (text-box: trim-both cap alphabetic) {
-					inset-block-start: calc(var(--region-space) + 0.08 * var(--step-9));
-				}
-
-				@media (forced-colors: active) {
-					background: canvasText;
-				}
+			/* without text-box, the h1 keeps the space above its letters */
+			@supports not (text-box: trim-both cap alphabetic) {
+				--stem-top: 0.6cap;
 			}
 		}
 
 		h1 {
 			row-gap: var(--space-s);
 			font-size: var(--step-9-8);
-			letter-spacing: -0.00625em;
+			letter-spacing: -0.008em;
 
 			@media (width >= 80rem) {
 				font-size: var(--step-9);
-				letter-spacing: -0.008em;
 			}
 		}
 
@@ -79,16 +59,15 @@
 	}
 
 	.hero-first-name {
-		position: relative;
 		display: inline-flex;
 		align-items: center;
-		gap: calc(0.33 * var(--sidebar-column-gap));
+		gap: var(--space-2xs);
 		text-shadow: -1px 0px var(--body-bg-color);
 
 		&::after {
 			content: "";
-			flex-grow: 999;
-			block-size: 0.125em;
+			flex-grow: 1;
+			block-size: calc(var(--display-stem) * 1em);
 			background: currentColor;
 			pointer-events: none;
 		}
@@ -96,10 +75,6 @@
 		@media (width >= 80rem) {
 			&::after {
 				display: none;
-			}
-
-			> span {
-				translate: calc(-1 * var(--stem-nudge)) 0;
 			}
 		}
 	}

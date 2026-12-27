@@ -1,38 +1,48 @@
 @layer components {
 	/*
 		NOT FOUND
-		The stems of both 4s stretch down and hold the message between them. On
-		small screens there's no room between them, so only the first one does.
-
-		The bars are drawn over the stems. Their positions come from the display
-		font: a 4 is 0.422em wide, a 0 is 0.455em, and the stem of a 4 starts
-		0.219em in and is 0.13em wide.
+		The stems of both 4s stretch down and hold the message between them
+		(_stretched-letter.css). On small screens there's no room between them, so
+		only the first one does.
 
 		CUSTOM PROPERTIES AND CONFIGURATION
-		--size: the font size of the 404. It's as wide as its container allows
-		(1.3em), but leaves room for the message in a short window.
+		--size: the font size of the 404. It's as wide as its container allows, but
+		leaves room for the message in a short window.
 
 		--gutter: the space between a stem and the message
+
+		Measured from the display font, as fractions of the font size:
+		--four, --zero: how wide each digit is
+		--four-edge: the empty space before a 4
+		--stem-start: how far into a 4 its stem starts
 	*/
 	.not-found {
-		container-type: inline-size;
+		display: grid;
+
+		> .wrapper {
+			container-type: inline-size;
+			display: grid;
+			inline-size: 100%;
+		}
 	}
 
 	.not-found-sign {
-		--size: min(100cqi / 1.3, max(18rem, 56svb), 44rem);
+		--four: 0.422;
+		--zero: 0.455;
+		--four-edge: 0.018;
+		--stem-start: 0.219;
+		/* in the crossbar of the 4 */
+		--stem-top: 0.6cap;
+		--sign: calc(2 * var(--four) + var(--zero));
+		--size: min(100cqi / var(--sign), max(18rem, 56svb), 44rem);
 		--gutter: var(--space-s);
-		--stem: calc(0.13 * var(--size));
-		--first-stem: calc(0.219 * var(--size));
-		--second-stem: calc(1.096 * var(--size));
 
 		position: relative;
 		display: grid;
 		grid-template-rows: auto 1fr;
 		row-gap: var(--space-xl);
-		/* fills the window, less about what the header and footer take */
-		min-block-size: calc(100svb - 14rem);
-		/* the empty space before the first 4, so that its edge meets the wrapper's */
-		margin-inline-start: calc(-0.018 * var(--size));
+		/* the ink of the first 4, not its box, meets the edge of the wrapper */
+		margin-inline-start: calc(-1 * var(--four-edge) * var(--size));
 
 		h1 {
 			font-size: var(--size);
@@ -42,46 +52,30 @@
 			text-box: trim-both cap alphabetic;
 		}
 
-		/* from the crossbar of the 4, which hides where the bar begins */
-		&::before,
-		&::after {
-			content: "";
-			position: absolute;
-			inset-block: calc(0.46 * var(--size)) 0;
-			inset-inline-start: var(--first-stem);
-			inline-size: var(--stem);
-			background: var(--text-color);
-			pointer-events: none;
-
-			@media (forced-colors: active) {
-				background: canvasText;
-			}
-		}
-
-		&::after {
-			display: none;
-		}
-
 		@media (width >= 48rem) and (height >= 40rem) {
 			--gutter: var(--space-m);
 
-			&::after {
-				display: block;
-				inset-inline-start: var(--second-stem);
-			}
+			inline-size: calc(var(--sign) * var(--size));
 
 			.not-found-message {
-				max-inline-size: calc(
-					var(--second-stem) - var(--first-stem) - var(--stem) - 2 *
-						var(--gutter)
+				margin-inline-end: calc(
+					(var(--four) - var(--stem-start)) * var(--size) + var(--gutter)
 				);
+			}
+		}
+
+		@media (width < 48rem) or (height < 40rem) {
+			.stretched-letter + .stretched-letter::before {
+				content: none;
 			}
 		}
 	}
 
 	.not-found-message {
 		align-self: end;
-		margin-inline-start: calc(var(--first-stem) + var(--stem) + var(--gutter));
+		margin-inline-start: calc(
+			(var(--stem-start) + var(--display-stem)) * var(--size) + var(--gutter)
+		);
 
 		ul {
 			display: grid;

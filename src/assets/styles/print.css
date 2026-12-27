@@ -26,6 +26,7 @@ html {
 }
 
 body {
+	display: block;
 	background: #fff;
 	color: #000;
 	font-size: 12pt;

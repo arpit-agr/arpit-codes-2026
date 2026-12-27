@@ -44,7 +44,8 @@
 		row-gap: var(--space-s);
 
 		> *:not(h3) {
-			font-size: max(1rem, 0.8333em);
+			/* one step of the small type scale (1.2) down, but never under 1rem */
+			font-size: max(1rem, 1em / 1.2);
 		}
 	}
 
@@ -81,7 +82,7 @@
 	}
 
 	.project-card-thumbnail {
-		aspect-ratio: 1.67;
+		aspect-ratio: 5 / 3;
 		/* or Chromium grows the box to fit the whole picture */
 		min-block-size: 0;
 		overflow: clip;
@@ -159,7 +160,8 @@
 			forced-color-adjust: none;
 		}
 
-		clip-path: polygon(
+		/* 20 points on a circle, with the dips between them at 84% of its radius */
+		--star: polygon(
 			100% 50%,
 			91.48% 56.57%,
 			97.55% 65.45%,
@@ -201,52 +203,11 @@
 			97.55% 34.55%,
 			91.48% 43.43%
 		);
+		clip-path: var(--star);
 
-		@supports (border-shape: shape(from 100% 50%, close)) {
+		@supports (border-shape: polygon(0% 0%, 100% 0%, 50% 100%)) {
 			clip-path: none;
-			border-shape: shape(
-				from 100% 50%,
-				line to 91.48% 56.57%,
-				line to 97.55% 65.45%,
-				line to 87.42% 69.07%,
-				line to 90.45% 79.39%,
-				line to 79.7% 79.7%,
-				line to 79.39% 90.45%,
-				line to 69.07% 87.42%,
-				line to 65.45% 97.55%,
-				line to 56.57% 91.48%,
-				line to 50% 100%,
-				line to 43.43% 91.48%,
-				line to 34.55% 97.55%,
-				line to 30.93% 87.42%,
-				line to 20.61% 90.45%,
-				line to 20.3% 79.7%,
-				line to 9.55% 79.39%,
-				line to 12.58% 69.07%,
-				line to 2.45% 65.45%,
-				line to 8.52% 56.57%,
-				line to 0% 50%,
-				line to 8.52% 43.43%,
-				line to 2.45% 34.55%,
-				line to 12.58% 30.93%,
-				line to 9.55% 20.61%,
-				line to 20.3% 20.3%,
-				line to 20.61% 9.55%,
-				line to 30.93% 12.58%,
-				line to 34.55% 2.45%,
-				line to 43.43% 8.52%,
-				line to 50% 0%,
-				line to 56.57% 8.52%,
-				line to 65.45% 2.45%,
-				line to 69.07% 12.58%,
-				line to 79.39% 9.55%,
-				line to 79.7% 20.3%,
-				line to 90.45% 20.61%,
-				line to 87.42% 30.93%,
-				line to 97.55% 34.55%,
-				line to 91.48% 43.43%,
-				close
-			);
+			border-shape: var(--star);
 
 			@media (prefers-color-scheme: dark) {
 				outline: var(--border-width-thin) var(--border-style)

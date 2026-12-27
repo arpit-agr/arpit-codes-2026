@@ -50,7 +50,7 @@
 	*/
 	.staircase {
 		display: grid;
-		grid-template-columns: repeat(6, 0.625rem) 1fr;
+		grid-template-columns: repeat(6, var(--space-2xs)) 1fr;
 		grid-template-areas:
 			"step-1 step-1 step-1 step-1 step-1 step-1 step-1"
 			". step-2 step-2 step-2 step-2 step-2 step-2"
@@ -100,7 +100,7 @@
 
 		@container (width >= 36rem) {
 			grid-template-columns: repeat(7, 1fr);
-			grid-template-rows: repeat(9, 1.75rem);
+			grid-template-rows: repeat(9, 1fr);
 			grid-template-areas:
 				"step-1 . . . . . ."
 				"step-1 step-2 . . . . ."
@@ -113,7 +113,7 @@
 				". . . . . step-6 step-7";
 
 			li {
-				font-size: 0.8125rem;
+				font-size: var(--step--1);
 
 				&::before {
 					display: block;
