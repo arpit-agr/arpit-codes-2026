@@ -1,22 +1,22 @@
 # PASS, but parts were not checked
 
-Commit 64e4db3, 2026-12-27, linux.
+Commit 93575be with uncommitted changes, 2026-12-27, linux.
 
 - chromium 159.0.8154.112 ran
 - webkit 26.6 ran
 
 ## Not checked
 
+- **Links**: https://www.linkedin.com/in/arpit-codes/ (no answer: Request was cancelled.)
+- **Links**: https://bsky.app/profile/arpit.codes (no answer: Request was cancelled.)
+- **Links**: https://github.com/AMBCOHYGIENE/ambco (HTTP 403, from the site or a proxy on the way)
 - **Links**: https://modern-html-and-css-for-artists.netlify.app/css/how-css-works/ (no answer: Request was cancelled.)
 - **Links**: https://github.com/elmoiv/ccapi (HTTP 403, from the site or a proxy on the way)
-- **Links**: https://www.linkedin.com/in/arpit-codes/ (no answer: Request was cancelled.)
-- **Links**: https://github.com/AMBCOHYGIENE/ambco (HTTP 403, from the site or a proxy on the way)
-- **Links**: https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)
+- **Links**: https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)
+- **Links**: https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)
 - **Links**: https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html (no answer: Request was cancelled.)
 - **Links**: https://indieweb.social/@arpit (no answer: Request was cancelled.)
-- **Links**: https://bsky.app/profile/arpit.codes (no answer: Request was cancelled.)
-- **Links**: https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)
-- **Links**: https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)
+- **Links**: https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)
 
 ## Known since the baseline
 
@@ -52,8 +52,8 @@ Commit 64e4db3, 2026-12-27, linux.
 | chromium-404-laptop-light | 68.3 kB | 5 | 68.3 kB | 5 |
 | chromium-404-wide-light | 68.3 kB | 5 | 68.3 kB | 5 |
 | chromium-home-phone-light | 209.2 kB | 11 | 209.2 kB | 11 |
-| chromium-home-laptop-light | 179.8 kB | 11 | 179.8 kB | 11 |
-| chromium-home-wide-light | 118.3 kB | 11 | 118.3 kB | 11 |
+| chromium-home-laptop-light | 166.5 kB | 11 | 166.5 kB | 11 |
+| chromium-home-wide-light | 118.4 kB | 11 | 118.4 kB | 11 |
 | chromium-projects-ambco-phone-light | 166.2 kB | 8 | 189.3 kB | 9 |
 | chromium-projects-ambco-laptop-light | 200.2 kB | 9 | 200.2 kB | 9 |
 | chromium-projects-ambco-wide-light | 129.7 kB | 9 | 129.7 kB | 9 |
@@ -66,9 +66,9 @@ Commit 64e4db3, 2026-12-27, linux.
 | webkit-404-phone-light | 68.3 kB | 5 | 68.3 kB | 5 |
 | webkit-404-laptop-light | 68.3 kB | 5 | 68.3 kB | 5 |
 | webkit-404-wide-light | 68.3 kB | 5 | 68.3 kB | 5 |
-| webkit-home-phone-light | 124.5 kB | 8 | 209.2 kB | 11 |
-| webkit-home-laptop-light | 130.2 kB | 9 | 179.8 kB | 11 |
-| webkit-home-wide-light | 118.3 kB | 11 | 118.3 kB | 11 |
+| webkit-home-phone-light | 124.6 kB | 8 | 209.2 kB | 11 |
+| webkit-home-laptop-light | 116.8 kB | 9 | 166.5 kB | 11 |
+| webkit-home-wide-light | 118.4 kB | 11 | 118.4 kB | 11 |
 | webkit-projects-ambco-phone-light | 99.9 kB | 6 | 189.3 kB | 9 |
 | webkit-projects-ambco-laptop-light | 110.9 kB | 6 | 200.2 kB | 9 |
 | webkit-projects-ambco-wide-light | 121.0 kB | 8 | 129.7 kB | 9 |
@@ -83,4 +83,4 @@ Dark is listed only where it differs from light.
 
 ## Links
 
-212 on the site, 15 external that answered, 10 external not checked, 0 broken.
+227 on the site, 15 external that answered, 10 external not checked, 0 broken.

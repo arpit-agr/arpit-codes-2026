@@ -1,5 +1,5 @@
 {
-	"commit": "64e4db3",
+	"commit": "93575be with uncommitted changes",
 	"date": "2026-12-27",
 	"platform": "linux",
 	"tools": {
@@ -326,9 +326,9 @@
 		"chromium-home-phone-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 209152,
+				"bytes": 209194,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 138236
@@ -336,9 +336,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209152,
+				"bytes": 209194,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 138236
@@ -391,9 +391,9 @@
 		"chromium-home-phone-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 209152,
+				"bytes": 209194,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 138236
@@ -401,9 +401,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209152,
+				"bytes": 209194,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 138236
@@ -456,22 +456,22 @@
 		"chromium-home-laptop-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 179846,
+				"bytes": 166513,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
-					"image": 108930
+					"image": 95555
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 179846,
+				"bytes": 166513,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
-					"image": 108930
+					"image": 95555
 				}
 			},
 			"otherWeights": [],
@@ -536,22 +536,22 @@
 		"chromium-home-laptop-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 179846,
+				"bytes": 166513,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
-					"image": 108930
+					"image": 95555
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 179846,
+				"bytes": 166513,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
-					"image": 108930
+					"image": 95555
 				}
 			},
 			"otherWeights": [],
@@ -616,9 +616,9 @@
 		"chromium-home-wide-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -626,9 +626,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -696,9 +696,9 @@
 		"chromium-home-wide-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -706,9 +706,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -2833,8 +2833,8 @@
 				"bytes": 68272,
 				"byType": {
 					"html": 1031,
-					"css": 6737,
-					"font": 60504
+					"font": 60504,
+					"css": 6737
 				}
 			},
 			"wholePage": {
@@ -2842,8 +2842,8 @@
 				"bytes": 68272,
 				"byType": {
 					"html": 1031,
-					"css": 6737,
-					"font": 60504
+					"font": 60504,
+					"css": 6737
 				}
 			},
 			"otherWeights": [],
@@ -2948,9 +2948,9 @@
 		"webkit-home-phone-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 124510,
+				"bytes": 124552,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 53594
@@ -2958,9 +2958,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209152,
+				"bytes": 209194,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 138236
@@ -3013,9 +3013,9 @@
 		"webkit-home-phone-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 124510,
+				"bytes": 124552,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"css": 6737,
 					"font": 60504,
 					"image": 53594
@@ -3023,9 +3023,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209152,
+				"bytes": 209194,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"css": 6737,
 					"font": 60504,
 					"image": 138236
@@ -3078,22 +3078,22 @@
 		"webkit-home-laptop-light": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 130152,
+				"bytes": 116819,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"css": 6737,
 					"font": 60504,
-					"image": 59236
+					"image": 45861
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 179846,
+				"bytes": 166513,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"css": 6737,
 					"font": 60504,
-					"image": 108930
+					"image": 95555
 				}
 			},
 			"otherWeights": [],
@@ -3158,22 +3158,22 @@
 		"webkit-home-laptop-dark": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 130152,
+				"bytes": 116819,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"css": 6737,
 					"font": 60504,
-					"image": 59236
+					"image": 45861
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 179846,
+				"bytes": 166513,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"css": 6737,
 					"font": 60504,
-					"image": 108930
+					"image": 95555
 				}
 			},
 			"otherWeights": [],
@@ -3238,9 +3238,9 @@
 		"webkit-home-wide-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -3248,9 +3248,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -3318,9 +3318,9 @@
 		"webkit-home-wide-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -3328,9 +3328,9 @@
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118326,
+				"bytes": 118368,
 				"byType": {
-					"html": 3675,
+					"html": 3717,
 					"font": 60504,
 					"css": 6737,
 					"image": 47410
@@ -3489,8 +3489,8 @@
 				"bytes": 99889,
 				"byType": {
 					"html": 3782,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 28866
 				}
 			},
@@ -3499,8 +3499,8 @@
 				"bytes": 189258,
 				"byType": {
 					"html": 3782,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 118235
 				}
 			},
@@ -3577,8 +3577,8 @@
 				"bytes": 110863,
 				"byType": {
 					"html": 3782,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 39840
 				}
 			},
@@ -3587,8 +3587,8 @@
 				"bytes": 200232,
 				"byType": {
 					"html": 3782,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 129209
 				}
 			},
@@ -3685,8 +3685,8 @@
 				"bytes": 110863,
 				"byType": {
 					"html": 3782,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 39840
 				}
 			},
@@ -3695,8 +3695,8 @@
 				"bytes": 200232,
 				"byType": {
 					"html": 3782,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 129209
 				}
 			},
@@ -4102,8 +4102,8 @@
 				"bytes": 109154,
 				"byType": {
 					"html": 3610,
-					"font": 60504,
 					"css": 6737,
+					"font": 60504,
 					"image": 38303
 				}
 			},
@@ -4112,8 +4112,8 @@
 				"bytes": 109154,
 				"byType": {
 					"html": 3610,
-					"font": 60504,
 					"css": 6737,
+					"font": 60504,
 					"image": 38303
 				}
 			},
@@ -4534,8 +4534,8 @@
 				"bytes": 109154,
 				"byType": {
 					"html": 3610,
-					"font": 60504,
 					"css": 6737,
+					"font": 60504,
 					"image": 38303
 				}
 			},
@@ -4544,8 +4544,8 @@
 				"bytes": 109154,
 				"byType": {
 					"html": 3610,
-					"font": 60504,
 					"css": 6737,
+					"font": 60504,
 					"image": 38303
 				}
 			},
@@ -4647,8 +4647,8 @@
 				"bytes": 107393,
 				"byType": {
 					"html": 3851,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 36301
 				}
 			},
@@ -4657,8 +4657,8 @@
 				"bytes": 171551,
 				"byType": {
 					"html": 3851,
-					"css": 6737,
 					"font": 60504,
+					"css": 6737,
 					"image": 100459
 				}
 			},
@@ -5257,12 +5257,27 @@
 		}
 	},
 	"links": {
-		"local": 212,
+		"local": 227,
 		"externalOk": 15,
 		"externalUnchecked": 10,
 		"broken": 0
 	},
 	"findings": [
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://www.linkedin.com/in/arpit-codes/ (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://bsky.app/profile/arpit.codes (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/AMBCOHYGIENE/ambco (HTTP 403, from the site or a proxy on the way)"
+		},
 		{
 			"level": "unchecked",
 			"area": "Links",
@@ -5276,17 +5291,12 @@
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://www.linkedin.com/in/arpit-codes/ (no answer: Request was cancelled.)"
+			"text": "https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://github.com/AMBCOHYGIENE/ambco (HTTP 403, from the site or a proxy on the way)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
-			"text": "https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)"
+			"text": "https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "unchecked",
@@ -5301,17 +5311,7 @@
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://bsky.app/profile/arpit.codes (no answer: Request was cancelled.)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
-			"text": "https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
-			"text": "https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)"
+			"text": "https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "known",
