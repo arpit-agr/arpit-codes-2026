@@ -2,7 +2,6 @@
 	.page-lede {
 		font-size: var(--step-2);
 		line-height: var(--leading-snug);
-		text-wrap: pretty;
 	}
 
 	.case-study-header {
@@ -75,12 +74,8 @@
 		}
 	}
 
-	.case-study-header .case-picture {
-		display: block;
-
-		img {
-			inline-size: 100%;
-		}
+	.case-picture img {
+		inline-size: 100%;
 	}
 
 	.case-study-more {
