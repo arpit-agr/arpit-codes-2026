@@ -45,14 +45,13 @@ Only entrypoints are written to `_site/`, under a content-hashed name — see Ca
 Cascade layer order, defined in `_layers.css`:
 
 ```
-reset → theme → compositions → components → utilities → exceptions
+reset → theme → compositions → components → utilities
 ```
 
 - **theme/** — design tokens (type scale, space scale, colors, semantic vars)
 - **compositions/** — layout primitives à la Every Layout (`.sidebar`, `.cluster`, `.flow`, etc.)
 - **components/** — page-specific styles (`.site-header`, `.project-list`, etc.)
 - **utilities/** — single-purpose helpers (`.region`, `.text-balance`, type steps)
-- **exceptions/** — page- or context-scoped overrides (currently homepage-only)
 
 ## Cache-busting
 
@@ -188,5 +187,5 @@ Zed format-on-save is configured in `.zed/settings.json` for CSS, JS, and JSON. 
 - Add a post to the Writing section: append to `src/_data/writing.js`
 - Add a social link: append to `src/_data/socials.js`
 - Add an icon: drop an SVG in `src/_includes/icons/<slug>.svg` and `{% include 'icons/<slug>.svg' %}`
-- New layout pattern → `compositions/`. New page-specific styling → `components/`. One-off → `exceptions/`
-- Workarounds get a dated comment naming the bug and the version that fixed it (see `_exceptions.css` for the pattern)
+- New layout pattern → `compositions/`. New page-specific styling → `components/`
+- Workarounds get a dated comment naming the bug and the version that fixed it

@@ -125,7 +125,7 @@ from an unchanged `main` first, on its own.
 
 - **Safari itself.** This is Playwright's WebKit, the same engine without Apple's
   own parts. On Linux it doesn't match `@supports (font: -apple-system-body)`, so
-  the Safari workaround in `_exceptions.css` is off in these pictures.
+  any workaround behind that check is off in these pictures.
 - **Real phones, screen readers and slow connections.** Phone means a phone-sized
   touch screen. Sizes are measured but loading time is not.
 - **Animation.** Everything runs with reduced motion so pictures are repeatable.
