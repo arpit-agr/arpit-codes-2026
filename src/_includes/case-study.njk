@@ -1,0 +1,65 @@
+---
+layout: base.njk
+---
+
+{% from "components/section-content.njk" import sectionContent %}
+
+{#
+	The shell of a case study. The page itself holds the story, as sections made
+	with the sectionContent macro. Its front matter holds:
+
+	lede, type, role, year, stack
+	lighthouse  { scores, pages }: see components/lighthouse-scores.njk
+#}
+<main id="main" class="sections">
+	<header class="case-study-header region">
+		<div class="flow wrapper">
+			<p class="case-study-kicker text-box-trim-both">
+				<a href="/#projects">Projects</a>
+				<span aria-hidden="true">/</span>
+				Case study
+			</p>
+			<h1>{{ project.title }}</h1>
+			<p class="page-lede text-balance">{{ lede | safe }}</p>
+			<ul class="case-study-links cluster" role="list">
+				<li><a href="{{ project.url }}">Visit the site</a></li>
+				<li><a href="{{ project.repo }}">Read the code</a></li>
+			</ul>
+			<div class="case-study-facts">
+				<dl>
+					<div>
+						<dt>Type</dt>
+						<dd>{{ type }}</dd>
+					</div>
+					<div>
+						<dt>Role</dt>
+						<dd>{{ role }}</dd>
+					</div>
+					<div>
+						<dt>Year</dt>
+						<dd>{{ year }}</dd>
+					</div>
+					<div>
+						<dt>Stack</dt>
+						<dd>{{ stack }}</dd>
+					</div>
+					<div>
+						<dt>Lighthouse</dt>
+						<dd>{% include "components/lighthouse-scores.njk" %}</dd>
+					</div>
+				</dl>
+			</div>
+			<picture class="case-picture">
+				<img
+					src="{{ project.thumbnail }}"
+					alt="{{ project.thumbnailAlt }}"
+					eleventy:widths="600,900,1300,1800"
+					sizes="(min-width: 64rem) 60rem, calc(100vw - 3rem)"
+				/>
+			</picture>
+		</div>
+	</header>
+
+	{{ content | safe }}
+	{% include "sections/contact.njk" %}
+</main>

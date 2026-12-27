@@ -17,10 +17,14 @@ To check a change the way a visitor would meet it, in Chromium and WebKit, use t
 ## Layout
 
 - `src/index.njk` — the homepage; just includes the sections in order
+- `src/projects/` — the case studies, one file each. The file name is the project's
+  `slug` in `projects.js`; `projects.11tydata.js` joins the two
 - `src/404.njk` — the page Netlify shows for an address it can't find
 - `src/_includes/base.njk` — page shell and meta
-- `src/_includes/sections/` — the homepage sections (hero, about, projects, contact),
-  each used once; edit the page copy here
+- `src/_includes/case-study.njk` — the shell of a case study: title, facts, Lighthouse
+  scores, picture, links to the others
+- `src/_includes/sections/` — the homepage sections; edit the page copy here. The
+  contact section also closes every case study
 - `src/_includes/components/` — reusable Nunjucks partials, plus the `sectionContent`
   macro (`section-content.njk`) that renders a section's sidebar heading and content
 - `src/_data/` — content (`projects.js`, `writing.js`, `socials.js`, `site.js`); edit
@@ -174,7 +178,9 @@ Zed format-on-save is configured in `.zed/settings.json` for CSS, JS, and JSON. 
 
 ## Conventions
 
-- Add a project: append to `src/_data/projects.js` and drop a thumbnail in `src/assets/img/projects/`
+- Add a project: append to `src/_data/projects.js` and drop a thumbnail in
+  `src/assets/img/projects/`. For a case study, add `featured: true`, a `slug` and
+  `src/projects/<slug>.njk`
 - Add a post to the Writing section: append to `src/_data/writing.js`
 - Add a social link: append to `src/_data/socials.js`
 - Add an icon: drop an SVG in `src/_includes/icons/<slug>.svg` and `{% include 'icons/<slug>.svg' %}`

@@ -1,0 +1,105 @@
+@layer components {
+	/*
+		FIGURES
+		The case studies explain things with HTML and CSS instead of pictures, so
+		they stay readable, zoomable and nearly free to download. Pictures are for
+		what only a picture can show: the finished work.
+	*/
+
+	figure {
+		--measure: none;
+		container-type: inline-size;
+
+		> * + * {
+			--flow-space: var(--space-s);
+		}
+	}
+
+	figcaption {
+		color: var(--secondary-text-color);
+		font-family: inherit;
+		font-size: var(--step-0);
+		text-wrap: balance;
+	}
+
+	/*
+		The cascade as steps. In a narrow column each step starts further in and
+		runs to the edge. With room, it's the layout of cascade.arpit.codes.
+	*/
+	.staircase {
+		display: grid;
+		grid-template-columns: repeat(6, 0.625rem) 1fr;
+		grid-template-areas:
+			"step-1 step-1 step-1 step-1 step-1 step-1 step-1"
+			". step-2 step-2 step-2 step-2 step-2 step-2"
+			". . step-3 step-3 step-3 step-3 step-3"
+			". . . step-4 step-4 step-4 step-4"
+			". . . . step-5 step-5 step-5"
+			". . . . . step-6 step-6"
+			". . . . . . step-7";
+		gap: var(--space-3xs);
+		counter-reset: step;
+
+		li {
+			padding: var(--space-2xs);
+			border: var(--border-width-thin) var(--border-style) currentColor;
+			font-size: var(--step-0);
+			font-weight: var(--font-weight-semibold);
+			line-height: var(--leading-tight);
+			counter-increment: step;
+
+			&::before {
+				content: counter(step) " ";
+				font-family: var(--font-display);
+			}
+
+			&:nth-child(1) {
+				grid-area: step-1;
+			}
+			&:nth-child(2) {
+				grid-area: step-2;
+			}
+			&:nth-child(3) {
+				grid-area: step-3;
+			}
+			&:nth-child(4) {
+				grid-area: step-4;
+			}
+			&:nth-child(5) {
+				grid-area: step-5;
+			}
+			&:nth-child(6) {
+				grid-area: step-6;
+			}
+			&:nth-child(7) {
+				grid-area: step-7;
+			}
+		}
+
+		@container (width >= 36rem) {
+			grid-template-columns: repeat(7, 1fr);
+			grid-template-rows: repeat(9, 1.75rem);
+			grid-template-areas:
+				"step-1 . . . . . ."
+				"step-1 step-2 . . . . ."
+				"step-1 step-2 step-3 . . . ."
+				"step-1 step-2 step-3 step-4 . . ."
+				". step-2 step-3 step-4 step-5 . ."
+				". . step-3 step-4 step-5 step-6 ."
+				". . . step-4 step-5 step-6 step-7"
+				". . . . step-5 step-6 step-7"
+				". . . . . step-6 step-7";
+
+			li {
+				font-size: 0.8125rem;
+
+				&::before {
+					display: block;
+					margin-block-end: var(--space-3xs);
+					font-size: var(--step-2);
+					line-height: var(--leading-none);
+				}
+			}
+		}
+	}
+}
