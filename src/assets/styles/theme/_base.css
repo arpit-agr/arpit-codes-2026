@@ -112,6 +112,8 @@
 		/* font */
 		--font-display:
 			"Jakob Semi-Condensed", "Adjusted Impact Fallback", system-ui, sans-serif;
+		/* how wide the stems of its letters are, as a fraction of the font size */
+		--display-stem: 0.13;
 		--font-sans:
 			"Source Sans 3", "Adjusted Arial Fallback", ui-sans-serif, system-ui,
 			sans-serif;

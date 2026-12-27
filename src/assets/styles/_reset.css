@@ -35,6 +35,8 @@
 	}
 
 	body {
+		display: flex;
+		flex-direction: column;
 		min-block-size: 100%;
 		background: var(--body-bg-color, canvas);
 		color: var(--text-color, canvasText);
@@ -46,6 +48,11 @@
 		hanging-punctuation: first last;
 		-webkit-font-smoothing: var(--font-smoothing, antialiased);
 		overflow-wrap: break-word;
+	}
+
+	/* the main content takes the height the header and footer leave */
+	main {
+		flex-grow: 1;
 	}
 
 	h1,

@@ -1,0 +1,30 @@
+@layer components {
+	/*
+		STRETCHED LETTER
+		Wrap one letter of a heading in this, and its stem stretches down to the
+		foot of the nearest positioned ancestor.
+
+		The bar has no inset-inline, so the browser leaves it where the text put
+		the letter.
+
+		CUSTOM PROPERTIES AND CONFIGURATION
+		--stem-start: how far into the letter its stem starts, as a fraction of the
+		font size. The default is the I of the display font.
+
+		--stem-top: where the bar starts. By default it covers the whole letter. For
+		a letter that isn't a plain stem, start it inside the letter instead.
+	*/
+	.stretched-letter::before {
+		content: "";
+		position: absolute;
+		inset-block: var(--stem-top, 0) 0;
+		inline-size: calc(var(--display-stem) * 1em);
+		margin-inline-start: calc(var(--stem-start, 0.038) * 1em);
+		background: currentColor;
+		pointer-events: none;
+
+		@media (forced-colors: active) {
+			background: canvasText;
+		}
+	}
+}
