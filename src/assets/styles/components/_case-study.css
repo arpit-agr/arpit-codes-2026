@@ -100,7 +100,6 @@
 		pre {
 			container-type: inline-size;
 			max-inline-size: none;
-			border: none;
 			border-inline-start: var(--border-width-thick) var(--border-style)
 				currentColor;
 			background: color-mix(in oklch, currentColor 5%, transparent);

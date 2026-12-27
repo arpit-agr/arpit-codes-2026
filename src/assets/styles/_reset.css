@@ -275,7 +275,7 @@
 		border-radius: var(--pre-radius, 0.25em);
 		background: var(--pre-color-bg, #0000);
 		line-height: var(--pre-line-height, 1.3);
-		white-space: pre-wrap;
+		overflow: auto;
 	}
 
 	pre :where(code, samp, kbd) {

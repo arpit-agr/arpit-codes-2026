@@ -50,5 +50,13 @@
 		--pre-border-style: var(--border-style);
 		--pre-radius: var(--radius-none);
 		--pre-line-height: var(--leading-snug);
+		/* see-through until the block has focus, so nothing moves */
+		--pre-border-color: #0000;
+		--focus-ring-color: var(--focus-bg-color);
+
+		/* the dark line keeps the green ring visible on white */
+		&:focus-visible {
+			--pre-border-color: var(--focus-color);
+		}
 	}
 }

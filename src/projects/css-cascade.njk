@@ -81,9 +81,11 @@ lighthouse: { scores: [98, 100, 100, 100], pages: page }
 			I wrote a small disclosure widget instead, where the heading wraps the
 			button:
 		</p>
-		<pre><code>&lt;h2&gt;
-  &lt;button aria-expanded="false"
-          aria-controls="panel-4"&gt;
+		<pre tabindex="0"><code>&lt;h2&gt;
+  &lt;button
+    aria-expanded="false"
+    aria-controls="panel-4"
+  &gt;
     Layers
   &lt;/button&gt;
 &lt;/h2&gt;
