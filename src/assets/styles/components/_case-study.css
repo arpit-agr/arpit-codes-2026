@@ -78,6 +78,31 @@
 		inline-size: 100%;
 	}
 
+	.case-study-more {
+		display: grid;
+		gap: var(--space-m);
+
+		> li {
+			display: grid;
+			gap: var(--space-xs);
+		}
+
+		a {
+			inline-size: fit-content;
+			font-family: var(--font-display);
+			font-size: var(--step-3-2);
+			letter-spacing: var(--tracking-wide);
+			text-transform: uppercase;
+		}
+
+		p {
+			--measure: 55ch;
+			color: var(--secondary-text-color);
+			font-size: var(--step-0);
+			text-wrap: balance;
+		}
+	}
+
 	.case-study {
 		:not(pre) > code {
 			white-space: nowrap;
@@ -94,6 +119,12 @@
 		pre code {
 			font-size: clamp(0.6875rem, 3.2vw, 0.9375rem);
 			line-height: var(--leading-normal);
+		}
+
+		.section-body {
+			ul:not([role]) {
+				padding-inline-start: 1.25em;
+			}
 		}
 	}
 }
