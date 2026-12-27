@@ -295,7 +295,7 @@ async function visit(browser, server, sitePage, size, scheme, id) {
 			}),
 		AXE_TAGS,
 	);
-	// Decorative ::before and ::after boxes, like the spine and the stretched card
+	// Decorative ::before and ::after boxes, like the stretched letters and the stretched card
 	// links, stop axe from reading the background. Measure contrast without them.
 	await page.addStyleTag({
 		content: "*::before, *::after { display: none !important }",
