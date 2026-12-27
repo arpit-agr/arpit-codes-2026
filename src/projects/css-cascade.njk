@@ -45,16 +45,7 @@ lighthouse: { scores: [98, 100, 100, 100], pages: page }
 			layout is now a drawing of itself:
 		</p>
 		<figure class="flow">
-			<ol class="staircase" role="list">
-				<li>Origin and importance</li>
-				<li>Context</li>
-				<li>Style attribute</li>
-				<li>Layers</li>
-				<li>Specificity</li>
-				<li>Scope proximity</li>
-				<li>Order of appearance</li>
-			</ol>
-			<pre><code>grid-template-areas:
+			<pre tabindex="0"><code>grid-template-areas:
   "step-1 . . . . . ."
   "step-1 step-2 . . . . ."
   "step-1 step-2 step-3 . . . ."
@@ -65,8 +56,8 @@ lighthouse: { scores: [98, 100, 100, 100], pages: page }
   ". . . . step-5 step-6 step-7"
   ". . . . . step-6 step-7";</code></pre>
 			<figcaption>
-				The real grid from the site. The staircase above it is drawn with the
-				same areas when there’s room.
+				The grid from the site, on wide landscape screens. On smaller ones, the
+				steps stack.
 			</figcaption>
 		</figure>
 		<p>
