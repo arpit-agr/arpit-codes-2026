@@ -23,8 +23,6 @@
 		{ name: "SEO", short: "SEO" }
 	]
 %}
-{#- circumference of the r=17 circle: 2 * pi * 17 #}
-{%- set circumference = 106.81 %}
 
 <div class="lighthouse-scores">
 	<p class="lighthouse-rings cluster">
@@ -37,7 +35,6 @@
 			{%- else %}
 				{%- set rating = "poor" %}
 			{%- endif %}
-			{%- set arc = (score / 100 * circumference) | round(2) %}
 			<svg
 				class="lighthouse-ring"
 				data-rating="{{ rating }}"
@@ -60,7 +57,8 @@
 					r="17"
 					fill="none"
 					stroke-width="3"
-					stroke-dasharray="{{ arc }} {{ circumference }}"
+					pathLength="100"
+					stroke-dasharray="{{ score }} 100"
 					stroke-linecap="round"
 					transform="rotate(-90 18.5 18.5)"
 				/>
