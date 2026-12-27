@@ -1,3 +1,4 @@
+// `featured` projects have a case study at /projects/<slug>/ (src/projects/).
 export default [
 	{
 		slug: "css-cascade",
@@ -34,6 +35,7 @@ export default [
 		featured: true,
 	},
 	{
+		slug: "ambco",
 		title: "Ambco Hygiene Care",
 		summary:
 			"A cleaning supplier had a print catalogue and no website. I put 169 product variants into one data file and built the searchable site it generates.",
