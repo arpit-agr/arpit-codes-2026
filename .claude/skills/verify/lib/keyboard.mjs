@@ -1,5 +1,16 @@
 import { compare } from "./images.mjs";
 
+/**
+ * The key that moves to the next stop, links included. On a Mac, WebKit skips
+ * links on Tab, as Safari does by default, and Option+Tab reaches them.
+ */
+function tabKey(page) {
+	const engine = page.context().browser().browserType().name();
+	return engine === "webkit" && process.platform === "darwin"
+		? "Alt+Tab"
+		: "Tab";
+}
+
 /** Runs in the page. Lists what a keyboard user should be able to reach. */
 function listFocusable() {
 	const selector =
@@ -132,6 +143,7 @@ async function focusShows(page, box) {
 
 /** Tabs through the whole page and back. Returns the order and any problems. */
 export async function walk(page, url) {
+	const tab = tabKey(page);
 	const problems = [];
 	const drawnByBrowser = [];
 	await page.goto(url, { waitUntil: "networkidle" });
@@ -140,7 +152,7 @@ export async function walk(page, url) {
 	const limit = expected.length + 20;
 	let left = false;
 	for (let press = 0; press < limit; press++) {
-		await page.keyboard.press("Tab");
+		await page.keyboard.press(tab);
 		await painted(page);
 		const focus = await page.evaluate(describeFocus);
 		if (!focus) {
@@ -184,7 +196,7 @@ export async function walk(page, url) {
 	await page.evaluate(() => window.__focusable.at(-1)?.focus());
 	const back = [expected.length - 1];
 	for (let press = 0; press < limit && back.at(-1) !== 0; press++) {
-		await page.keyboard.press("Shift+Tab");
+		await page.keyboard.press(`Shift+${tab}`);
 		await painted(page);
 		const focus = await page.evaluate(describeFocus);
 		if (!focus) break;
@@ -215,6 +227,7 @@ export async function walk(page, url) {
 
 /** Presses Enter on the skip link and on every link to a place on the page. */
 export async function followInPageLinks(page, url) {
+	const tab = tabKey(page);
 	const problems = [];
 	await page.goto(url, { waitUntil: "load" });
 	const links = await page.evaluate(() =>
@@ -261,7 +274,7 @@ export async function followInPageLinks(page, url) {
 	}
 
 	await page.goto(url, { waitUntil: "load" });
-	await page.keyboard.press("Tab");
+	await page.keyboard.press(tab);
 	const skip = await page.evaluate(
 		() => document.activeElement?.getAttribute("href") ?? "",
 	);
@@ -269,7 +282,7 @@ export async function followInPageLinks(page, url) {
 		problems.push("the first Tab stop is not a skip link");
 	} else {
 		await page.keyboard.press("Enter");
-		await page.keyboard.press("Tab");
+		await page.keyboard.press(tab);
 		const inside = await page.evaluate(
 			(hash) =>
 				document.querySelector(hash)?.contains(document.activeElement) ?? false,
