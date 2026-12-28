@@ -1,4 +1,4 @@
-// Checks the built site the way a visitor meets it. See SKILL.md.
+// Checks the built site the way a visitor meets it.
 import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
@@ -12,6 +12,7 @@ import { compareToBaseline, contactSheets, toBaseline } from "./lib/images.mjs";
 import { followInPageLinks, walk } from "./lib/keyboard.mjs";
 import { checkExternal, checkLocal, collectUrls } from "./lib/links.mjs";
 import { serve } from "./lib/server.mjs";
+import { stretchedLetters } from "./lib/stretched.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(HERE, "../../..");
@@ -58,6 +59,9 @@ const inBaseline = (name) => !/-(phone|wide)-dark\b/.test(name);
 // Two runs of an unchanged site differ by 0 pixels; this only absorbs noise.
 const MAX_CHANGED_PIXELS = 10;
 const MAX_WEIGHT_GROWTH = 1.02;
+// WebKit sometimes stops answering when the computer is busy. A view normally
+// takes under half a minute.
+const MAX_VISIT = 3 * 60_000;
 
 // fail: broken. changed: differs from the baseline, so someone has to look.
 // unchecked: this run could not find out. known: already in the baseline.
@@ -286,6 +290,9 @@ async function visit(browser, server, sitePage, size, scheme, id) {
 	}
 
 	await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
+	for (const problem of await stretchedLetters(page)) {
+		add("fail", "Page", `${id}: ${problem}`);
+	}
 	await page.evaluate(axe.source);
 	const result = await page.evaluate(
 		(tags) =>
@@ -377,6 +384,18 @@ async function visit(browser, server, sitePage, size, scheme, id) {
 	};
 }
 
+/** Gives up on a promise that takes too long, instead of waiting for ever. */
+function within(ms, promise) {
+	let timer;
+	const late = new Promise((_, reject) => {
+		timer = setTimeout(
+			() => reject(new Error(`no answer in ${ms / 1000} seconds`)),
+			ms,
+		);
+	});
+	return Promise.race([promise, late]).finally(() => clearTimeout(timer));
+}
+
 /** WCAG 1.4.10: at 320px, the same as 400% zoom, nothing may scroll sideways. */
 async function checkReflow(browser, server, sitePage, engine) {
 	const page = await browser.newPage({ viewport: { width: 320, height: 640 } });
@@ -422,26 +441,42 @@ async function runEngine(engine, pages) {
 	const queue = [...visits];
 	// Each lane has its own server, so their page weights never mix.
 	const lane = async () => {
-		const server = await serve(SITE);
 		for (let next; (next = queue.shift()); ) {
 			const { sitePage, size, scheme, id } = next;
-			try {
-				const { shots, record } = await visit(
-					browser,
-					server,
-					sitePage,
-					size,
-					scheme,
-					id,
-				);
-				Object.assign(run.shots, shots);
-				run.records[id] = record;
-			} catch (error) {
-				const [reason] = error.message.split("\n");
-				add("fail", "Page", `${id}: the checks could not finish: ${reason}`);
+			// A second try gets its own browser, in case the first one hangs.
+			for (const lastTry of [false, true]) {
+				const server = await serve(SITE);
+				const own = lastTry ? await playwright[engine].launch() : browser;
+				const found = findings.length;
+				try {
+					const { shots, record } = await within(
+						MAX_VISIT,
+						visit(own, server, sitePage, size, scheme, id),
+					);
+					Object.assign(run.shots, shots);
+					run.records[id] = record;
+					break;
+				} catch (error) {
+					const [reason] = error.message.split("\n");
+					if (lastTry) {
+						add(
+							"fail",
+							"Page",
+							`${id}: the checks could not finish: ${reason}`,
+						);
+					} else {
+						console.error(`${id}: ${reason}. Trying again.`);
+						// Drop what the first try found, so nothing is listed twice.
+						for (let i = findings.length - 1; i >= found; i--) {
+							if (findings[i].text.startsWith(`${id}: `)) findings.splice(i, 1);
+						}
+					}
+				} finally {
+					server.close();
+					if (lastTry) await within(10_000, own.close()).catch(() => {});
+				}
 			}
 		}
-		await server.close();
 	};
 	await Promise.all(Array.from({ length: LANES }, lane));
 	run.records = Object.fromEntries(
@@ -450,6 +485,8 @@ async function runEngine(engine, pages) {
 			.map(({ id }) => [id, run.records[id]]),
 	);
 
+	await within(10_000, browser.close()).catch(() => {});
+	browser = await playwright[engine].launch();
 	const server = await serve(SITE);
 	for (const sitePage of pages) {
 		await checkReflow(browser, server, sitePage, engine);
@@ -523,7 +560,7 @@ async function compareWithBaseline(report, shots) {
 		add(
 			"unchecked",
 			"Baseline",
-			`there is no baseline in ${path.relative(REPO, BASELINE)}`,
+			`there is no baseline in ${path.relative(REPO, BASELINE)}. Text is drawn differently on each system, so save one of main on this machine with --save-baseline --baseline-dir <folder>, then compare with it using --baseline-dir <folder>`,
 		);
 		return;
 	}
@@ -641,6 +678,34 @@ function group(items) {
 	});
 }
 
+/** What is left for a person, or an agent, to do after this run. */
+function nextSteps(of) {
+	const folder = path.relative(REPO, OUTPUT);
+	const pictures = [
+		...new Set(
+			of("changed")
+				.map(({ text }) => text.match(/^(\S+): .*\(diffs\//)?.[1])
+				.filter(Boolean),
+		),
+	];
+	const steps = [
+		`Look at the pages you changed in ${folder}/look/, in both browsers, every size, light and dark. This run can't tell whether a page looks right.`,
+	];
+	if (of("fail").length) {
+		steps.unshift("Fix everything under Broken. Don't loosen a check to pass.");
+	}
+	if (pictures.length) {
+		steps.push(
+			`Open ${folder}/diffs/ for the ${pictures.length} pictures that changed. A difference you can't explain is a bug.`,
+			"If you meant every difference, run again with --save-baseline, commit the new baseline with the change, and say in the pull request what changed in it.",
+		);
+	}
+	steps.push(
+		"Report whether WebKit ran, what was not checked, and which differences you meant.",
+	);
+	return ["## Next", "", ...steps.map((step, i) => `${i + 1}. ${step}`), ""];
+}
+
 function summarise(report) {
 	const of = (level) => findings.filter((finding) => finding.level === level);
 	const verdict = of("fail").length
@@ -702,6 +767,13 @@ function summarise(report) {
 		"",
 		`${report.links.local} on the site, ${report.links.externalOk} external that answered, ${report.links.externalUnchecked} external not checked, ${report.links.broken} broken.`,
 		"",
+		"## Never checked here",
+		"",
+		"- Safari itself: this is Playwright's WebKit, and on Linux it skips `@supports (font: -apple-system-body)`",
+		"- Real phones, screen readers, loading time, and animation (everything runs with reduced motion)",
+		"- Print, forced colours and the live site's headers",
+		"",
+		...nextSteps(of),
 	);
 	return { verdict, text: lines.join("\n") };
 }
@@ -807,5 +879,7 @@ if (args["save-baseline"]) {
 	}
 	console.log(`Baseline saved in ${path.relative(REPO, BASELINE)}`);
 }
-process.exitCode =
-	verdict === "PASS" ? 0 : /^(PASS|INCOMPLETE)/.test(verdict) ? 2 : 1;
+// Not exitCode: a browser that hangs would keep the process alive.
+process.exit(
+	verdict === "PASS" ? 0 : /^(PASS|INCOMPLETE)/.test(verdict) ? 2 : 1,
+);

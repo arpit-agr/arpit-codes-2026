@@ -1,0 +1,214 @@
+// House rules for the source files. test/built.test.js checks the built site.
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+import { test } from "node:test";
+import projects from "../src/_data/projects.js";
+
+const ROOT = path.resolve(import.meta.dirname, "..");
+const STYLES = "src/assets/styles";
+const read = (file) => fs.readFileSync(path.join(ROOT, file), "utf8");
+const list = (dir, ext = "") =>
+	fs
+		.readdirSync(path.join(ROOT, dir), { recursive: true })
+		.map((file) => path.posix.join(dir, file.split(path.sep).join("/")))
+		.filter((file) => file.endsWith(ext) && path.extname(file));
+const withoutComments = (css) => css.replace(/\/\*[\s\S]*?\*\//g, "");
+
+/** What starts each top-level rule of a stylesheet, such as "@layer theme". */
+function topLevelRules(css) {
+	const rules = [];
+	let depth = 0;
+	let start = "";
+	for (const character of withoutComments(css)) {
+		if (character === "{" && depth++ === 0) rules.push(start.trim());
+		if (character === "}" && --depth === 0) start = "";
+		else if (character === ";" && depth === 0) start = "";
+		else if (depth === 0) start += character;
+	}
+	return rules;
+}
+
+test("css: every partial is imported", () => {
+	const imported = new Set();
+	const follow = (file) => {
+		for (const [, target] of withoutComments(read(file)).matchAll(
+			/@import\s+"([^"]+)"/g,
+		)) {
+			const next = path.posix.join(path.posix.dirname(file), target);
+			imported.add(next);
+			follow(next);
+		}
+	};
+	const files = list(STYLES, ".css");
+	files.filter((file) => !path.basename(file).startsWith("_")).forEach(follow);
+	assert.deepEqual(
+		files.filter(
+			(file) => path.basename(file).startsWith("_") && !imported.has(file),
+		),
+		[],
+		"These partials have no effect. Add an @import to index.css",
+	);
+});
+
+test("css: a partial's rules are in the cascade layer its folder is named after", () => {
+	const wrong = list(STYLES, ".css")
+		.filter((file) => path.basename(file).startsWith("_"))
+		.flatMap((file) => {
+			const folder = path.posix.relative(STYLES, path.posix.dirname(file));
+			const layer = folder || path.basename(file, ".css").slice(1);
+			return topLevelRules(read(file))
+				.filter(
+					(rule) =>
+						rule !== "@font-face" &&
+						!new RegExp(`^@layer ${layer}(\\.[\\w-]+)?$`).test(rule),
+				)
+				.map((rule) => `${file}: "${rule}" is not in @layer ${layer}`);
+		});
+	assert.deepEqual(wrong, []);
+});
+
+test("css: a workaround has a comment with the browser version and a date", () => {
+	const undated = list(STYLES, ".css").flatMap((file) =>
+		read(file)
+			.split(/(?=@supports \(font: -apple-system-body\)|@supports \(-moz-)/)
+			.slice(0, -1)
+			.filter((before) => {
+				const comment = before.match(/\/\*((?:(?!\*\/)[\s\S])*)\*\/\s*$/)?.[1];
+				return !(
+					/\b20\d\d\b/.test(comment) &&
+					/\b(Safari|WebKit|Firefox)\b[^\n]*\d/.test(comment)
+				);
+			})
+			.map(() => file),
+	);
+	assert.deepEqual(
+		undated,
+		[],
+		"Name the bug, the date and the version that fixes it right above the @supports that targets one browser, so it can be removed one day",
+	);
+});
+
+test("css: reduced motion turns transitions off with 0s", () => {
+	const block = withoutComments(read(`${STYLES}/_reset.css`)).match(
+		/prefers-reduced-motion: reduce\) \{([\s\S]*?)\}\s*\}/,
+	)?.[1];
+	assert.match(block ?? "", /transition-duration: 0s !important/);
+	assert.match(block ?? "", /animation-duration: 0s !important/);
+});
+
+test("design: letters only stretch in the hero and on the 404 page", () => {
+	assert.deepEqual(
+		list("src", ".njk").filter((file) =>
+			read(file).includes("stretched-letter"),
+		),
+		["src/404.njk", "src/_includes/sections/hero.njk"],
+	);
+});
+
+test("projects: a featured project has a case study, and the other way round", () => {
+	assert.deepEqual(
+		list("src/projects", ".njk").map((file) => path.basename(file, ".njk")),
+		projects
+			.filter(({ featured }) => featured)
+			.map(({ slug }) => slug)
+			.sort(),
+	);
+});
+
+test("projects: each one has what its card and case study show", () => {
+	const missing = projects.flatMap((project) =>
+		[
+			"title",
+			"summary",
+			"url",
+			"thumbnail",
+			...(project.featured ? ["proof", "repo", "thumbnailAlt"] : []),
+		]
+			.filter((field) => !project[field]?.length)
+			.map((field) => `${project.title}: ${field}`),
+	);
+	assert.deepEqual(missing, []);
+});
+
+test("netlify: no path gets the same header from two rules", () => {
+	const rules = read("netlify.toml")
+		.replace(/^\s*#.*$/gm, "")
+		.split("[[headers]]")
+		.slice(1)
+		.map((rule) => ({
+			path: rule.match(/for = "([^"]+)"/)[1],
+			headers: [...rule.matchAll(/^\s*([A-Z][\w-]+) =/gm)].map(([, n]) => n),
+		}));
+	const covers = (a, b) =>
+		a.path.endsWith("*")
+			? b.path.startsWith(a.path.slice(0, -1))
+			: a.path === b.path;
+	const clashes = rules.flatMap((a, i) =>
+		rules
+			.filter((b, j) => i !== j && covers(a, b))
+			.flatMap((b) =>
+				a.headers
+					.filter((header) => b.headers.includes(header))
+					.map((header) => `${header}: ${a.path} and ${b.path}`),
+			),
+	);
+	assert.deepEqual(clashes, [], "Netlify sends both values");
+});
+
+const sha = (file) =>
+	createHash("sha256")
+		.update(fs.readFileSync(path.join(ROOT, file)))
+		.digest("hex");
+const known = JSON.parse(read("test/fonts.json"));
+
+test("fonts: a changed font gets a new file name", () => {
+	const fonts = Object.fromEntries(
+		list("src/assets/fonts").map((file) => [path.basename(file), sha(file)]),
+	);
+	const edited = Object.keys(fonts).filter(
+		(name) => known[name] && known[name] !== fonts[name],
+	);
+	assert.deepEqual(
+		edited,
+		[],
+		"Browsers keep a font for a year without asking again, so rename the file instead of editing it",
+	);
+	assert.deepEqual(
+		fonts,
+		known,
+		"Update test/fonts.json. If the display font changed, measure --display-stem, --stem-start, --four and --zero again (_base.css, _stretched-letter.css, _not-found.css, design/share-image.html)",
+	);
+});
+
+test("share image: the picture is a current one of design/share-image.html", () => {
+	const png = fs.readFileSync(
+		path.join(ROOT, "src/assets/img/share-image.png"),
+	);
+	assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+	const [, page] =
+		png.toString("latin1").match(/tEXtpage\0([0-9a-f]{64})/) ?? [];
+	assert.equal(
+		page,
+		sha("design/share-image.html"),
+		"Run `npm run share-image`",
+	);
+});
+
+test("share image: its alt text has the words in the picture", () => {
+	const words = (text) =>
+		text
+			.toLowerCase()
+			.match(/[a-z]+/g)
+			.sort()
+			.join(" ");
+	const picture = read("design/share-image.html")
+		.match(/<body>([\s\S]*)<\/body>/)[1]
+		.replace(/<\/p>/g, " ")
+		.replace(/<[^>]+>/g, "");
+	const alt = read("src/_includes/base.njk").match(
+		/property="og:image:alt" content="([^"]+)"/,
+	)[1];
+	assert.equal(words(alt), words(picture));
+});
