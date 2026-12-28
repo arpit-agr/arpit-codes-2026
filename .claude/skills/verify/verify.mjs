@@ -554,6 +554,26 @@ async function checkLinks(run) {
 	return counts;
 }
 
+/** Without a baseline, every problem counts: there is no list of known ones. */
+function judgeAccessibility(report, baseline) {
+	const keyOf = ({ rule, target }) => `${rule} on ${target}`;
+	for (const [level, list] of [
+		["fail", "violations"],
+		[baseline ? "changed" : "unchecked", "needsReview"],
+	]) {
+		for (const [id, now] of Object.entries(report.visits)) {
+			const old = new Set(baseline?.visits[id]?.accessibility[list].map(keyOf));
+			for (const item of now.accessibility[list]) {
+				add(
+					old.has(keyOf(item)) ? "known" : level,
+					"Accessibility",
+					`${id}: ${describeItem(item)}${list === "needsReview" ? UNDECIDED : ""}`,
+				);
+			}
+		}
+	}
+}
+
 async function compareWithBaseline(report, shots) {
 	const file = path.join(BASELINE, "report.json");
 	if (!fs.existsSync(file)) {
@@ -562,10 +582,10 @@ async function compareWithBaseline(report, shots) {
 			"Baseline",
 			`there is no baseline in ${path.relative(REPO, BASELINE)}. Text is drawn differently on each system, so save one of main on this machine with --save-baseline --baseline-dir <folder>, then compare with it using --baseline-dir <folder>`,
 		);
+		judgeAccessibility(report);
 		return;
 	}
 	const baseline = JSON.parse(fs.readFileSync(file, "utf8"));
-	const keyOf = ({ rule, target }) => `${rule} on ${target}`;
 
 	for (const engine of Object.keys(report.browsers)) {
 		const [was, is] = [baseline.browsers[engine], report.browsers[engine]];
@@ -621,21 +641,7 @@ async function compareWithBaseline(report, shots) {
 		}
 	}
 
-	for (const [level, list] of [
-		["fail", "violations"],
-		["changed", "needsReview"],
-	]) {
-		for (const [id, now] of Object.entries(report.visits)) {
-			const old = new Set(baseline.visits[id]?.accessibility[list].map(keyOf));
-			for (const item of now.accessibility[list]) {
-				add(
-					old.has(keyOf(item)) ? "known" : level,
-					"Accessibility",
-					`${id}: ${describeItem(item)}${list === "needsReview" ? UNDECIDED : ""}`,
-				);
-			}
-		}
-	}
+	judgeAccessibility(report, baseline);
 
 	for (const [name, shot] of Object.entries(shots)) {
 		if (!inBaseline(name)) continue;
