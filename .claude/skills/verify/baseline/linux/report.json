@@ -1,6 +1,6 @@
 {
-	"commit": "93575be with uncommitted changes",
-	"date": "2026-12-27",
+	"commit": "84d86bf",
+	"date": "2026-12-28",
 	"platform": "linux",
 	"tools": {
 		"playwright": "1.63.0",
@@ -14,20 +14,20 @@
 		"chromium-404-phone-light": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -52,20 +52,20 @@
 		"chromium-404-phone-dark": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -90,20 +90,20 @@
 		"chromium-404-laptop-light": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -149,20 +149,20 @@
 		"chromium-404-laptop-dark": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -208,20 +208,20 @@
 		"chromium-404-wide-light": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -267,20 +267,20 @@
 		"chromium-404-wide-dark": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -326,22 +326,22 @@
 		"chromium-home-phone-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 209194,
+				"bytes": 197305,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 138236
+					"css": 6720,
+					"image": 126372
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209194,
+				"bytes": 197305,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 138236
+					"css": 6720,
+					"image": 126372
 				}
 			},
 			"otherWeights": [],
@@ -391,22 +391,22 @@
 		"chromium-home-phone-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 209194,
+				"bytes": 197305,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 138236
+					"css": 6720,
+					"image": 126372
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209194,
+				"bytes": 197305,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 138236
+					"css": 6720,
+					"image": 126372
 				}
 			},
 			"otherWeights": [],
@@ -456,22 +456,22 @@
 		"chromium-home-laptop-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 166513,
+				"bytes": 159803,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 95555
+					"css": 6720,
+					"image": 88870
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 166513,
+				"bytes": 159803,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 95555
+					"css": 6720,
+					"image": 88870
 				}
 			},
 			"otherWeights": [],
@@ -536,22 +536,22 @@
 		"chromium-home-laptop-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 166513,
+				"bytes": 159803,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 95555
+					"css": 6720,
+					"image": 88870
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 166513,
+				"bytes": 159803,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 95555
+					"css": 6720,
+					"image": 88870
 				}
 			},
 			"otherWeights": [],
@@ -616,22 +616,22 @@
 		"chromium-home-wide-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"css": 6720,
+					"image": 42250
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"css": 6720,
+					"image": 42250
 				}
 			},
 			"otherWeights": [],
@@ -696,22 +696,22 @@
 		"chromium-home-wide-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"css": 6720,
+					"image": 42250
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"css": 6720,
+					"image": 42250
 				}
 			},
 			"otherWeights": [],
@@ -776,22 +776,22 @@
 		"chromium-projects-ambco-phone-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 166247,
+				"bytes": 165277,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 95224
+					"css": 6720,
+					"image": 94269
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 189258,
+				"bytes": 189052,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 118235
+					"css": 6720,
+					"image": 118044
 				}
 			},
 			"otherWeights": [],
@@ -864,22 +864,22 @@
 		"chromium-projects-ambco-phone-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 166247,
+				"bytes": 165277,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 95224
+					"css": 6720,
+					"image": 94269
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 189258,
+				"bytes": 189052,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 118235
+					"css": 6720,
+					"image": 118044
 				}
 			},
 			"otherWeights": [],
@@ -952,22 +952,22 @@
 		"chromium-projects-ambco-laptop-light": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 200232,
+				"bytes": 201816,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 129209
+					"css": 6720,
+					"image": 130808
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 200232,
+				"bytes": 201816,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 129209
+					"css": 6720,
+					"image": 130808
 				}
 			},
 			"otherWeights": [],
@@ -1060,22 +1060,22 @@
 		"chromium-projects-ambco-laptop-dark": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 200232,
+				"bytes": 201816,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 129209
+					"css": 6720,
+					"image": 130808
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 200232,
+				"bytes": 201816,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 129209
+					"css": 6720,
+					"image": 130808
 				}
 			},
 			"otherWeights": [],
@@ -1168,22 +1168,22 @@
 		"chromium-projects-ambco-wide-light": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 129675,
+				"bytes": 128158,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 58652
+					"css": 6720,
+					"image": 57150
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 129675,
+				"bytes": 128158,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 58652
+					"css": 6720,
+					"image": 57150
 				}
 			},
 			"otherWeights": [],
@@ -1276,22 +1276,22 @@
 		"chromium-projects-ambco-wide-dark": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 129675,
+				"bytes": 128158,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 58652
+					"css": 6720,
+					"image": 57150
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 129675,
+				"bytes": 128158,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 58652
+					"css": 6720,
+					"image": 57150
 				}
 			},
 			"otherWeights": [],
@@ -1384,22 +1384,22 @@
 		"chromium-projects-css-cascade-phone-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -1477,22 +1477,22 @@
 		"chromium-projects-css-cascade-phone-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -1570,22 +1570,22 @@
 		"chromium-projects-css-cascade-laptop-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"otherWeights": [],
@@ -1683,22 +1683,22 @@
 		"chromium-projects-css-cascade-laptop-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"otherWeights": [],
@@ -1796,22 +1796,22 @@
 		"chromium-projects-css-cascade-wide-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -1909,22 +1909,22 @@
 		"chromium-projects-css-cascade-wide-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -2022,22 +2022,22 @@
 		"chromium-projects-innuendo-studios-phone-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 171551,
+				"bytes": 169697,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 100459
+					"css": 6720,
+					"image": 98620
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 171551,
+				"bytes": 169697,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 100459
+					"css": 6720,
+					"image": 98620
 				}
 			},
 			"otherWeights": [],
@@ -2111,22 +2111,22 @@
 		"chromium-projects-innuendo-studios-phone-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 171551,
+				"bytes": 169697,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 100459
+					"css": 6720,
+					"image": 98620
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 171551,
+				"bytes": 169697,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 100459
+					"css": 6720,
+					"image": 98620
 				}
 			},
 			"otherWeights": [],
@@ -2200,22 +2200,22 @@
 		"chromium-projects-innuendo-studios-laptop-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 187863,
+				"bytes": 185065,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 116771
+					"css": 6720,
+					"image": 113988
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 187863,
+				"bytes": 185065,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 116771
+					"css": 6720,
+					"image": 113988
 				}
 			},
 			"otherWeights": [],
@@ -2309,22 +2309,22 @@
 		"chromium-projects-innuendo-studios-laptop-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 187863,
+				"bytes": 185065,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 116771
+					"css": 6720,
+					"image": 113988
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 187863,
+				"bytes": 185065,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 116771
+					"css": 6720,
+					"image": 113988
 				}
 			},
 			"otherWeights": [],
@@ -2418,22 +2418,22 @@
 		"chromium-projects-innuendo-studios-wide-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 133696,
+				"bytes": 133426,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 62604
+					"css": 6720,
+					"image": 62349
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 133696,
+				"bytes": 133426,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 62604
+					"css": 6720,
+					"image": 62349
 				}
 			},
 			"otherWeights": [],
@@ -2527,22 +2527,22 @@
 		"chromium-projects-innuendo-studios-wide-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 133696,
+				"bytes": 133426,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 62604
+					"css": 6720,
+					"image": 62349
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 133696,
+				"bytes": 133426,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 62604
+					"css": 6720,
+					"image": 62349
 				}
 			},
 			"otherWeights": [],
@@ -2636,20 +2636,20 @@
 		"webkit-404-phone-light": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
-					"font": 60504,
-					"css": 6737
+					"css": 6720,
+					"font": 60504
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
-					"font": 60504,
-					"css": 6737
+					"css": 6720,
+					"font": 60504
 				}
 			},
 			"otherWeights": [],
@@ -2674,20 +2674,20 @@
 		"webkit-404-phone-dark": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -2712,20 +2712,20 @@
 		"webkit-404-laptop-light": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -2771,20 +2771,20 @@
 		"webkit-404-laptop-dark": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
-					"font": 60504,
-					"css": 6737
+					"css": 6720,
+					"font": 60504
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
-					"font": 60504,
-					"css": 6737
+					"css": 6720,
+					"font": 60504
 				}
 			},
 			"otherWeights": [],
@@ -2830,20 +2830,20 @@
 		"webkit-404-wide-light": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -2889,20 +2889,20 @@
 		"webkit-404-wide-dark": {
 			"firstView": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"wholePage": {
 				"requests": 5,
-				"bytes": 68272,
+				"bytes": 68255,
 				"byType": {
 					"html": 1031,
 					"font": 60504,
-					"css": 6737
+					"css": 6720
 				}
 			},
 			"otherWeights": [],
@@ -2948,22 +2948,22 @@
 		"webkit-home-phone-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 124552,
+				"bytes": 120998,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
+					"css": 6720,
 					"font": 60504,
-					"css": 6737,
-					"image": 53594
+					"image": 50065
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209194,
+				"bytes": 197305,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
+					"css": 6720,
 					"font": 60504,
-					"css": 6737,
-					"image": 138236
+					"image": 126372
 				}
 			},
 			"otherWeights": [],
@@ -3013,22 +3013,22 @@
 		"webkit-home-phone-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 124552,
+				"bytes": 120998,
 				"byType": {
-					"html": 3717,
-					"css": 6737,
+					"html": 3709,
 					"font": 60504,
-					"image": 53594
+					"css": 6720,
+					"image": 50065
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 209194,
+				"bytes": 197305,
 				"byType": {
-					"html": 3717,
-					"css": 6737,
+					"html": 3709,
 					"font": 60504,
-					"image": 138236
+					"css": 6720,
+					"image": 126372
 				}
 			},
 			"otherWeights": [],
@@ -3078,22 +3078,22 @@
 		"webkit-home-laptop-light": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 116819,
+				"bytes": 114654,
 				"byType": {
-					"html": 3717,
-					"css": 6737,
+					"html": 3709,
+					"css": 6720,
 					"font": 60504,
-					"image": 45861
+					"image": 43721
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 166513,
+				"bytes": 159803,
 				"byType": {
-					"html": 3717,
-					"css": 6737,
+					"html": 3709,
+					"css": 6720,
 					"font": 60504,
-					"image": 95555
+					"image": 88870
 				}
 			},
 			"otherWeights": [],
@@ -3158,22 +3158,22 @@
 		"webkit-home-laptop-dark": {
 			"firstView": {
 				"requests": 9,
-				"bytes": 116819,
+				"bytes": 114654,
 				"byType": {
-					"html": 3717,
-					"css": 6737,
+					"html": 3709,
 					"font": 60504,
-					"image": 45861
+					"css": 6720,
+					"image": 43721
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 166513,
+				"bytes": 159803,
 				"byType": {
-					"html": 3717,
-					"css": 6737,
+					"html": 3709,
 					"font": 60504,
-					"image": 95555
+					"css": 6720,
+					"image": 88870
 				}
 			},
 			"otherWeights": [],
@@ -3238,22 +3238,22 @@
 		"webkit-home-wide-light": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
+					"css": 6720,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"image": 42250
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
+					"css": 6720,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"image": 42250
 				}
 			},
 			"otherWeights": [],
@@ -3318,22 +3318,22 @@
 		"webkit-home-wide-dark": {
 			"firstView": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"css": 6720,
+					"image": 42250
 				}
 			},
 			"wholePage": {
 				"requests": 11,
-				"bytes": 118368,
+				"bytes": 113183,
 				"byType": {
-					"html": 3717,
+					"html": 3709,
 					"font": 60504,
-					"css": 6737,
-					"image": 47410
+					"css": 6720,
+					"image": 42250
 				}
 			},
 			"otherWeights": [],
@@ -3398,22 +3398,22 @@
 		"webkit-projects-ambco-phone-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 99889,
+				"bytes": 100279,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 28866
+					"css": 6720,
+					"image": 29271
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 189258,
+				"bytes": 189052,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 118235
+					"css": 6720,
+					"image": 118044
 				}
 			},
 			"otherWeights": [],
@@ -3486,22 +3486,22 @@
 		"webkit-projects-ambco-phone-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 99889,
+				"bytes": 100279,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 28866
+					"css": 6720,
+					"image": 29271
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 189258,
+				"bytes": 189052,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 118235
+					"css": 6720,
+					"image": 118044
 				}
 			},
 			"otherWeights": [],
@@ -3574,22 +3574,22 @@
 		"webkit-projects-ambco-laptop-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 110863,
+				"bytes": 113043,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 39840
+					"css": 6720,
+					"image": 42035
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 200232,
+				"bytes": 201816,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 129209
+					"css": 6720,
+					"image": 130808
 				}
 			},
 			"otherWeights": [],
@@ -3682,22 +3682,22 @@
 		"webkit-projects-ambco-laptop-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 110863,
+				"bytes": 113043,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 39840
+					"css": 6720,
+					"image": 42035
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 200232,
+				"bytes": 201816,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 129209
+					"css": 6720,
+					"image": 130808
 				}
 			},
 			"otherWeights": [],
@@ -3790,22 +3790,22 @@
 		"webkit-projects-ambco-wide-light": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 121011,
+				"bytes": 119164,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 49988
+					"css": 6720,
+					"image": 48156
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 129675,
+				"bytes": 128158,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 58652
+					"css": 6720,
+					"image": 57150
 				}
 			},
 			"otherWeights": [],
@@ -3898,22 +3898,22 @@
 		"webkit-projects-ambco-wide-dark": {
 			"firstView": {
 				"requests": 8,
-				"bytes": 121011,
+				"bytes": 119164,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 49988
+					"css": 6720,
+					"image": 48156
 				}
 			},
 			"wholePage": {
 				"requests": 9,
-				"bytes": 129675,
+				"bytes": 128158,
 				"byType": {
-					"html": 3782,
+					"html": 3784,
 					"font": 60504,
-					"css": 6737,
-					"image": 58652
+					"css": 6720,
+					"image": 57150
 				}
 			},
 			"otherWeights": [],
@@ -4006,22 +4006,22 @@
 		"webkit-projects-css-cascade-phone-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
-					"css": 6737,
+					"html": 3612,
 					"font": 60504,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
-					"css": 6737,
+					"html": 3612,
 					"font": 60504,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -4099,22 +4099,22 @@
 		"webkit-projects-css-cascade-phone-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
-					"css": 6737,
+					"html": 3612,
+					"css": 6720,
 					"font": 60504,
-					"image": 38303
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
-					"css": 6737,
+					"html": 3612,
+					"css": 6720,
 					"font": 60504,
-					"image": 38303
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -4192,22 +4192,22 @@
 		"webkit-projects-css-cascade-laptop-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"otherWeights": [],
@@ -4305,22 +4305,22 @@
 		"webkit-projects-css-cascade-laptop-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 125403,
+				"bytes": 124859,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 54552
+					"css": 6720,
+					"image": 54023
 				}
 			},
 			"otherWeights": [],
@@ -4418,22 +4418,22 @@
 		"webkit-projects-css-cascade-wide-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
+					"html": 3612,
 					"font": 60504,
-					"css": 6737,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -4531,22 +4531,22 @@
 		"webkit-projects-css-cascade-wide-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
-					"css": 6737,
+					"html": 3612,
 					"font": 60504,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"wholePage": {
 				"requests": 6,
-				"bytes": 109154,
+				"bytes": 107132,
 				"byType": {
-					"html": 3610,
-					"css": 6737,
+					"html": 3612,
 					"font": 60504,
-					"image": 38303
+					"css": 6720,
+					"image": 36296
 				}
 			},
 			"otherWeights": [],
@@ -4644,22 +4644,22 @@
 		"webkit-projects-innuendo-studios-phone-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 107393,
+				"bytes": 104819,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 36301
+					"css": 6720,
+					"image": 33742
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 171551,
+				"bytes": 169697,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 100459
+					"css": 6720,
+					"image": 98620
 				}
 			},
 			"otherWeights": [],
@@ -4733,22 +4733,22 @@
 		"webkit-projects-innuendo-studios-phone-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 107393,
+				"bytes": 104819,
 				"byType": {
-					"html": 3851,
-					"css": 6737,
+					"html": 3853,
 					"font": 60504,
-					"image": 36301
+					"css": 6720,
+					"image": 33742
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 171551,
+				"bytes": 169697,
 				"byType": {
-					"html": 3851,
-					"css": 6737,
+					"html": 3853,
 					"font": 60504,
-					"image": 100459
+					"css": 6720,
+					"image": 98620
 				}
 			},
 			"otherWeights": [],
@@ -4822,22 +4822,22 @@
 		"webkit-projects-innuendo-studios-laptop-light": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 123705,
+				"bytes": 120187,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 52613
+					"css": 6720,
+					"image": 49110
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 187863,
+				"bytes": 185065,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 116771
+					"css": 6720,
+					"image": 113988
 				}
 			},
 			"otherWeights": [],
@@ -4931,22 +4931,22 @@
 		"webkit-projects-innuendo-studios-laptop-dark": {
 			"firstView": {
 				"requests": 6,
-				"bytes": 123705,
+				"bytes": 120187,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
+					"css": 6720,
 					"font": 60504,
-					"css": 6737,
-					"image": 52613
+					"image": 49110
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 187863,
+				"bytes": 185065,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
+					"css": 6720,
 					"font": 60504,
-					"css": 6737,
-					"image": 116771
+					"image": 113988
 				}
 			},
 			"otherWeights": [],
@@ -5040,22 +5040,22 @@
 		"webkit-projects-innuendo-studios-wide-light": {
 			"firstView": {
 				"requests": 7,
-				"bytes": 119276,
+				"bytes": 117317,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 48184
+					"css": 6720,
+					"image": 46240
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 133696,
+				"bytes": 133426,
 				"byType": {
-					"html": 3851,
+					"html": 3853,
 					"font": 60504,
-					"css": 6737,
-					"image": 62604
+					"css": 6720,
+					"image": 62349
 				}
 			},
 			"otherWeights": [],
@@ -5149,22 +5149,22 @@
 		"webkit-projects-innuendo-studios-wide-dark": {
 			"firstView": {
 				"requests": 7,
-				"bytes": 119276,
+				"bytes": 117317,
 				"byType": {
-					"html": 3851,
-					"css": 6737,
+					"html": 3853,
+					"css": 6720,
 					"font": 60504,
-					"image": 48184
+					"image": 46240
 				}
 			},
 			"wholePage": {
 				"requests": 8,
-				"bytes": 133696,
+				"bytes": 133426,
 				"byType": {
-					"html": 3851,
-					"css": 6737,
+					"html": 3853,
+					"css": 6720,
 					"font": 60504,
-					"image": 62604
+					"image": 62349
 				}
 			},
 			"otherWeights": [],
@@ -5266,7 +5266,32 @@
 		{
 			"level": "unchecked",
 			"area": "Links",
+			"text": "https://indieweb.social/@arpit (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
 			"text": "https://www.linkedin.com/in/arpit-codes/ (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://modern-html-and-css-for-artists.netlify.app/css/how-css-works/ (no answer: Request was cancelled.)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)"
+		},
+		{
+			"level": "unchecked",
+			"area": "Links",
+			"text": "https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "unchecked",
@@ -5281,37 +5306,12 @@
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://modern-html-and-css-for-artists.netlify.app/css/how-css-works/ (no answer: Request was cancelled.)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
 			"text": "https://github.com/elmoiv/ccapi (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "unchecked",
 			"area": "Links",
-			"text": "https://github.com/Peevish/innuendo-studios-curious-cat (HTTP 403, from the site or a proxy on the way)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
-			"text": "https://github.com/arpit-agr (HTTP 403, from the site or a proxy on the way)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
 			"text": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html (no answer: Request was cancelled.)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
-			"text": "https://indieweb.social/@arpit (no answer: Request was cancelled.)"
-		},
-		{
-			"level": "unchecked",
-			"area": "Links",
-			"text": "https://github.com/arpit-agr/css-cascade (HTTP 403, from the site or a proxy on the way)"
 		},
 		{
 			"level": "known",
