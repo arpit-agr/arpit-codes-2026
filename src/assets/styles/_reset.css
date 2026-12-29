@@ -38,8 +38,8 @@
 		display: flex;
 		flex-direction: column;
 		min-block-size: 100%;
-		background: var(--body-bg-color, canvas);
-		color: var(--text-color, canvasText);
+		background: var(--color-bg, canvas);
+		color: var(--color-text, canvasText);
 		font-size: var(--step-0, 1rem);
 		font-weight: var(--font-weight-normal);
 		font-family: var(--font-body, system-ui, sans-serif);
@@ -159,7 +159,7 @@
 		color: inherit;
 		border: 0;
 		border-block-start: var(--hr-border-width, 1px) var(--hr-border, solid)
-			var(--hr-border-color, currentColor);
+			var(--hr-color-border, currentColor);
 	}
 
 	abbr {
@@ -200,8 +200,8 @@
    ============================================ */
 
 	a {
-		background: var(--link-bg-color, #0000);
-		color: var(--link-color, LinkText);
+		background: var(--link-color-bg, #0000);
+		color: var(--link-color-text, LinkText);
 		text-decoration-line: var(--link-decoration-line, underline);
 		text-decoration-style: var(--link-decoration-style, solid);
 		text-decoration-color: var(--link-decoration-color, currentColor);
@@ -209,11 +209,11 @@
 		text-underline-offset: var(--link-underline-offset, 0.1625em);
 
 		&:visited {
-			color: var(--link-visited-color, VisitedText);
+			color: var(--link-color-text-visited, VisitedText);
 		}
 
 		&:hover {
-			color: var(--link-hover-color, currentColor);
+			color: var(--link-color-text-hover, currentColor);
 			text-decoration-style: var(--link-decoration-style-hover, solid);
 			text-decoration-color: var(--link-decoration-color-hover, currentColor);
 			text-decoration-thickness: var(--link-decoration-thickness-hover, 3px);
@@ -221,13 +221,14 @@
 		}
 
 		&:active {
-			color: var(--link-active-color, canvasText);
+			color: var(--link-color-text-active, canvasText);
 		}
 
 		&:focus-visible {
-			box-shadow: 0 var(--focus-ring-width, 3px) var(--focus-color, canvasText);
-			background: var(--focus-bg-color);
-			color: var(--focus-color, canvasText);
+			box-shadow: 0 var(--focus-ring-width, 3px)
+				var(--focus-color-text, canvasText);
+			background: var(--focus-color-bg);
+			color: var(--focus-color-text, canvasText);
 			text-decoration: none;
 		}
 	}
@@ -242,7 +243,7 @@
 		/*display: inline-block;*/
 		padding-inline: var(--code-padding-inline, 0.25em);
 		border: var(--code-border-width, 1px) var(--code-border-style, solid)
-			var(--code-border-color, currentColor);
+			var(--code-color-border, currentColor);
 		border-radius: var(--code-radius, 0.25rem);
 		background: var(--code-color-bg);
 
@@ -271,7 +272,7 @@
 		max-inline-size: fit-content;
 		padding: var(--pre-padding, 0.875rem);
 		border: var(--pre-border-width, 1px) var(--pre-border-style, solid)
-			var(--pre-border-color, currentColor);
+			var(--pre-color-border, currentColor);
 		border-radius: var(--pre-radius, 0.25em);
 		background: var(--pre-color-bg, #0000);
 		line-height: var(--pre-line-height, 1.3);

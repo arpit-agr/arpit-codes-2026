@@ -35,7 +35,7 @@
 		row-gap: var(--space-m);
 		padding: var(--space-m);
 		outline: var(--border-width-hairline) var(--border-style)
-			var(--border-color);
+			var(--color-border);
 		outline-offset: calc(0.5 * var(--border-width-hairline));
 	}
 
@@ -54,7 +54,7 @@
 		display: grid;
 		row-gap: var(--space-3xs);
 		padding-inline-start: 1.1em;
-		color: var(--secondary-text-color);
+		color: var(--color-text-soft);
 
 		li::marker {
 			content: "– ";
@@ -72,7 +72,10 @@
 			inline-size: 100%;
 			filter: drop-shadow(
 				0rem 1ex 1ex
-					light-dark(oklch(from var(--text-color) l c h / 0.25), var(--black))
+					light-dark(
+						oklch(from var(--color-text) l c h / 0.25),
+						var(--color-black)
+					)
 			);
 		}
 	}

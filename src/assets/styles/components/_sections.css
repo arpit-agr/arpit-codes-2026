@@ -2,6 +2,6 @@
 	/* a hairline between one section of a page and the next */
 	.sections > * + * {
 		border-block-start: var(--border-width-hairline) var(--border-style)
-			var(--border-color);
+			var(--color-border);
 	}
 }

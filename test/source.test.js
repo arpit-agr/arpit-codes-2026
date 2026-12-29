@@ -101,6 +101,29 @@ test("css: components leave rows and stacks to the compositions", () => {
 	);
 });
 
+test("css: colour tokens are named like the blog's: --color-text, --code-color-border", () => {
+	// A token for everything starts with --color. A token for one thing names it
+	// first, then says color, then what is coloured. A ring or an underline is
+	// only a line, so nothing follows its color but a state.
+	const inOrder =
+		/^--color-|-color-(bg|text|border)(-[\w-]+)?$|-(ring|decoration)-color(-hover)?$/;
+	const misnamed = list(STYLES, ".css").flatMap((file) =>
+		[...withoutComments(read(file)).matchAll(/--[\w-]*color[\w-]*/g)]
+			.filter(([name]) => !inOrder.test(name))
+			.map(([name]) => `${file}: ${name}`),
+	);
+	const uncategorised = ["_base", "_semantic"].flatMap((name) =>
+		[
+			...withoutComments(read(`${STYLES}/theme/${name}.css`)).matchAll(
+				/(--[\w-]+):\s*(#|light-dark|color-mix|rgb|hsl|oklch|oklab)/g,
+			),
+		]
+			.filter(([, token]) => !token.startsWith("--color-"))
+			.map(([, token]) => `${name}.css: ${token} holds a colour`),
+	);
+	assert.deepEqual([...new Set([...misnamed, ...uncategorised])], []);
+});
+
 test("css: a workaround has a comment with the browser version and a date", () => {
 	const undated = list(STYLES, ".css").flatMap((file) =>
 		read(file)

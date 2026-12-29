@@ -6,7 +6,7 @@
 			--border-style: dotted;
 			padding-block: var(--space-s);
 			border-block-start: var(--border-width-hairline) var(--border-style)
-				var(--border-color);
+				var(--color-border);
 
 			&:last-child {
 				padding-block-end: 0;
@@ -19,7 +19,7 @@
 
 		p {
 			--flow-space: var(--space-2xs);
-			color: var(--secondary-text-color);
+			color: var(--color-text-soft);
 		}
 	}
 }

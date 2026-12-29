@@ -32,7 +32,7 @@
 
 	.lighthouse-note {
 		margin-block-start: var(--space-2xs);
-		color: var(--secondary-text-color);
+		color: var(--color-text-soft);
 	}
 
 	.lighthouse-ring {
