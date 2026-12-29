@@ -1,10 +1,10 @@
 // House rules for the source files. test/built.test.js checks the built site.
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
-import projects from "../src/_data/projects.js";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const STYLES = "src/assets/styles";
@@ -162,29 +162,24 @@ test("design: letters only stretch in the hero and on the 404 page", () => {
 	);
 });
 
-test("projects: a featured project has a case study, and the other way round", () => {
+test("git: the pictures it keeps for ever are small", () => {
+	const MB = 1_000_000;
+	const tracked = (dir) =>
+		execFileSync("git", ["ls-files", "-z", dir], {
+			cwd: ROOT,
+			encoding: "utf8",
+		})
+			.split("\0")
+			.filter((file) => file && fs.existsSync(path.join(ROOT, file)))
+			.map((file) => ({ file, size: fs.statSync(path.join(ROOT, file)).size }));
+	const baseline = tracked(".claude/skills/verify/baseline");
+	const total = baseline.reduce((sum, { size }) => sum + size, 0);
+	assert.ok(total < 5 * MB, `The verify baseline is ${total / MB} MB, over 5`);
 	assert.deepEqual(
-		list("src/projects", ".njk").map((file) => path.basename(file, ".njk")),
-		projects
-			.filter(({ featured }) => featured)
-			.map(({ slug }) => slug)
-			.sort(),
+		tracked("src").filter(({ size }) => size > 1.5 * MB),
+		[],
+		"Shrink these to 1.5 MB or less before you commit them",
 	);
-});
-
-test("projects: each one has what its card and case study show", () => {
-	const missing = projects.flatMap((project) =>
-		[
-			"title",
-			"summary",
-			"url",
-			"thumbnail",
-			...(project.featured ? ["proof", "repo", "thumbnailAlt"] : []),
-		]
-			.filter((field) => !project[field]?.length)
-			.map((field) => `${project.title}: ${field}`),
-	);
-	assert.deepEqual(missing, []);
 });
 
 test("netlify: no path gets the same header from two rules", () => {

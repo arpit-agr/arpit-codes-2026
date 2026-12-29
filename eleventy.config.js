@@ -30,6 +30,13 @@ export default async function (eleventyConfig) {
 		},
 	});
 
+	// The projects, in the order of their cards
+	eleventyConfig.addCollection("projects", (collections) =>
+		collections
+			.getFilteredByGlob("src/projects/*.njk")
+			.sort((a, b) => a.data.order - b.data.order),
+	);
+
 	//Plugins
 	eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
 		// output image formats
