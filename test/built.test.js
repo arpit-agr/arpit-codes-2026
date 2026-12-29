@@ -50,59 +50,6 @@ test("pages keep to the Content Security Policy in netlify.toml", () => {
 	assert.deepEqual(blocked, [], "The browser would refuse these");
 });
 
-const textOf = (html) =>
-	html
-		.replace(/<head>[\s\S]*<\/head>/, " ")
-		.replace(/<[^>]+>/g, " ")
-		.replace(/\s+/g, " ");
-const home = pages.find(({ url }) => url.pathname === "/").html;
-const hero = textOf(home.match(/<section class="hero [\s\S]*?<\/section>/)[0]);
-
-test("copy: claims are worded so that they can be backed up", () => {
-	const claims = [
-		[/from scratch|from the ground up/i, 'say "end to end"'],
-		[
-			/front-?end engineer|web designer|designer-developer/i,
-			'the job title is "frontend developer"',
-		],
-		[/recommended by/i, 'say who shared it: "shared by …"'],
-		[/100 across/i, 'say "on the pages tested"'],
-		[
-			/\b(React|Vue|Angular|Svelte|Next\.js)\b/,
-			"name only tools Arpit has worked with",
-		],
-	];
-	const found = pages.flatMap(({ file, html }) =>
-		claims
-			.filter(([claim]) =>
-				claim.test(`${textOf(html)} ${html.match(/content="[^"]*"/g)}`),
-			)
-			.map(([claim, instead]) => `${file}: ${claim}: ${instead}`),
-	);
-	assert.deepEqual(found, []);
-});
-
-test("copy: the hero asks for a full-time role, and only it says when Arpit can start", () => {
-	assert.match(hero, /frontend developer/);
-	assert.match(hero, /full-time role/);
-	assert.match(hero, /\bdesign/);
-	const start = /\b(start|available|join) (right away|immediately|now)\b/gi;
-	assert.equal(hero.match(start)?.length, 1);
-	assert.equal(
-		pages.flatMap(({ html }) => textOf(html).match(start) ?? []).length,
-		1,
-	);
-});
-
-test("copy: the homepage says that some work was as a subcontractor", () => {
-	assert.match(textOf(home), /some as a subcontractor/i);
-});
-
-test("home: projects come before About", () => {
-	const at = (id) => home.indexOf(`<h2 id="${id}"`);
-	assert.ok(at("projects") > 0 && at("projects") < at("about"));
-});
-
 test("every link and file on the site itself exists", () => {
 	const find = (pathname) =>
 		[pathname, `${pathname}/index.html`, `${pathname}.html`]

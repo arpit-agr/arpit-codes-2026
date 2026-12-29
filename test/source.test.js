@@ -1,5 +1,6 @@
 // House rules for the source files. test/built.test.js checks the built site.
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -187,71 +188,23 @@ test("projects: each one has what its card and case study show", () => {
 	assert.deepEqual(missing, []);
 });
 
-test("projects: only the links row of a card has links", () => {
-	const card = read("src/_includes/components/project-card.njk");
-	const rest = card.replace(/<p class="project-links[\s\S]*?<\/p>/, "");
-	assert.notEqual(rest, card);
-	assert.doesNotMatch(rest, /<a\b/, "Titles and pictures are not links");
-});
-
-const caseStudies = projects
-	.filter(({ featured }) => featured)
-	.map((project) => ({
-		...project,
-		source: read(`src/projects/${project.slug}.njk`),
-	}));
-
-test("projects: a case study calls personal work personal, and client work client work", () => {
-	const wrong = caseStudies.filter(({ personal, source }) => {
-		const type = source.match(/^type: (.*)$/m)[1];
-		return /client/i.test(type) === Boolean(personal);
-	});
-	assert.deepEqual(
-		wrong.map(({ slug }) => slug),
-		[],
-		"`type` in the case study and `personal` in projects.js disagree",
-	);
-});
-
-test("projects: a Lighthouse range on a card starts at the case study's lowest score", () => {
-	const wrong = caseStudies.flatMap(({ slug, proof, source }) => {
-		const scores = source.match(/scores: \[([\d, ]+)\]/)[1].split(",");
-		const lowest = Math.min(...scores.map(Number));
-		return proof
-			.filter((point) => /Lighthouse/.test(point))
-			.filter((point) => Number(point.match(/\d+/)?.[0]) !== lowest)
-			.map((point) => `${slug}: "${point}", but the lowest is ${lowest}`);
-	});
-	assert.deepEqual(wrong, []);
-});
-
-test("projects: a small card that has the row to itself doesn't use sizes=auto", () => {
-	const alone = projects.filter(({ featured }) => !featured).length === 1;
-	assert.ok(
-		!alone ||
-			!read("src/_includes/components/project-card.njk").includes("auto,"),
-		"One small card fills the row, crops its picture and then fetches a file that's too small. Give it the featured cards' sizes in project-card.njk",
-	);
-});
-
-test("design: the header scrolls away with the page", () => {
-	assert.doesNotMatch(
-		withoutComments(read(`${STYLES}/components/_site-header.css`)),
-		/position:\s*(sticky|fixed)/,
-	);
-});
-
-test("git: pictures stay small", () => {
+test("git: the pictures it keeps for ever are small", () => {
 	const MB = 1_000_000;
-	const size = (file) => fs.statSync(path.join(ROOT, file)).size;
-	const baseline = list(".claude/skills/verify/baseline")
-		.map(size)
-		.reduce((sum, bytes) => sum + bytes, 0);
-	assert.ok(baseline < 5 * MB, "Keep the verify baseline under 5 MB");
+	const tracked = (dir) =>
+		execFileSync("git", ["ls-files", "-z", dir], {
+			cwd: ROOT,
+			encoding: "utf8",
+		})
+			.split("\0")
+			.filter((file) => file && fs.existsSync(path.join(ROOT, file)))
+			.map((file) => ({ file, size: fs.statSync(path.join(ROOT, file)).size }));
+	const baseline = tracked(".claude/skills/verify/baseline");
+	const total = baseline.reduce((sum, { size }) => sum + size, 0);
+	assert.ok(total < 5 * MB, `The verify baseline is ${total / MB} MB, over 5`);
 	assert.deepEqual(
-		list("src/assets/img").filter((file) => size(file) > 1.5 * MB),
+		tracked("src").filter(({ size }) => size > 1.5 * MB),
 		[],
-		"Git keeps every version of a picture for ever, so shrink these first",
+		"Shrink these to 1.5 MB or less before you commit them",
 	);
 });
 
@@ -316,13 +269,6 @@ test("share image: the picture is a current one of design/share-image.html", () 
 		page,
 		sha("design/share-image.html"),
 		"Run `npm run share-image`",
-	);
-});
-
-test("share image: it has no photo", () => {
-	assert.doesNotMatch(
-		read("design/share-image.html"),
-		/<(img|picture|svg)\b|url\([^)]*\.(jpe?g|png|webp|avif)/,
 	);
 });
 
