@@ -5,12 +5,12 @@
 	"main": "index.js",
 	"scripts": {
 		"clean": "rm -rf _site",
-		"build": "rm -rf _site/assets/styles && eleventy",
+		"build": "node --test test/source.test.js && rm -rf _site/assets/styles && eleventy && node --test test/built.test.js",
 		"start": "eleventy --serve",
 		"preview": "serve _site -l 8080",
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
-		"test": "npm run format:check && node --test test/source.test.js && npm run build && node --test test/built.test.js",
+		"test": "npm run format:check && npm run build",
 		"verify": ".claude/skills/verify/setup.sh && npm run -s --prefix .claude/skills/verify verify --",
 		"share-image": ".claude/skills/verify/setup.sh && node .claude/skills/verify/share-image.mjs"
 	},
