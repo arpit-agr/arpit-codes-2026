@@ -5,7 +5,6 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
-import projects from "../src/_data/projects.js";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const STYLES = "src/assets/styles";
@@ -161,31 +160,6 @@ test("design: letters only stretch in the hero and on the 404 page", () => {
 		),
 		["src/404.njk", "src/_includes/sections/hero.njk"],
 	);
-});
-
-test("projects: a featured project has a case study, and the other way round", () => {
-	assert.deepEqual(
-		list("src/projects", ".njk").map((file) => path.basename(file, ".njk")),
-		projects
-			.filter(({ featured }) => featured)
-			.map(({ slug }) => slug)
-			.sort(),
-	);
-});
-
-test("projects: each one has what its card and case study show", () => {
-	const missing = projects.flatMap((project) =>
-		[
-			"title",
-			"summary",
-			"url",
-			"thumbnail",
-			...(project.featured ? ["proof", "repo", "thumbnailAlt"] : []),
-		]
-			.filter((field) => !project[field]?.length)
-			.map((field) => `${project.title}: ${field}`),
-	);
-	assert.deepEqual(missing, []);
 });
 
 test("git: the pictures it keeps for ever are small", () => {

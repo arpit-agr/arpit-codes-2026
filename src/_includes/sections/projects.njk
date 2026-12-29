@@ -7,15 +7,15 @@
 			result holds up. Then two more client sites.
 		</p>
 		<ul class="project-list" role="list">
-			{%- for project in projects %}
-				{%- if project.featured %}
+			{%- for project in collections.projects %}
+				{%- if project.url %}
 					<li>{% include 'components/project-card.njk' %}</li>
 				{%- endif %}
 			{%- endfor %}
 		</ul>
 		<ul class="project-list" data-size="small" role="list">
-			{%- for project in projects %}
-				{%- if not project.featured %}
+			{%- for project in collections.projects %}
+				{%- if not project.url %}
 					<li>{% include 'components/project-card.njk' %}</li>
 				{%- endif %}
 			{%- endfor %}

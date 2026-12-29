@@ -1,28 +1,28 @@
 <article class="project-card">
 	<div class="project-card-content">
-		<h3>{{ project.title }}</h3>
-		{%- if project.personal %}
+		<h3>{{ project.data.name }}</h3>
+		{%- if project.data.type and project.data.type != "Client project" %}
 			<p class="project-badge">Personal project</p>
 		{%- endif %}
-		<p>{{ project.summary }}</p>
-		{%- if project.proof %}
+		<p>{{ project.data.summary }}</p>
+		{%- if project.data.proof %}
 			<ul class="project-proof">
-				{%- for point in project.proof %}
+				{%- for point in project.data.proof %}
 					<li>{{ point }}</li>
 				{%- endfor %}
 			</ul>
 		{%- endif %}
 		<p class="project-links cluster">
-			{%- if project.featured %}
-				<a class="project-card-link" href="/projects/{{ project.slug }}/"
+			{%- if project.url %}
+				<a class="project-card-link" href="{{ project.url }}"
 					>Read the case study<span class="visually-hidden"
-						>: {{ project.title }}</span
+						>: {{ project.data.name }}</span
 					></a
 				>
 			{%- endif %}
-			<a href="{{ project.url }}"
+			<a href="{{ project.data.website }}"
 				>Visit the site<span class="visually-hidden"
-					>: {{ project.title }}</span
+					>: {{ project.data.name }}</span
 				></a
 			>
 		</p>
@@ -37,12 +37,12 @@
 	#}
 	<picture class="project-card-thumbnail">
 		<img
-			src="{{ project.thumbnail }}"
+			src="{{ project.data.thumbnail }}"
 			alt=""
 			loading="lazy"
 			decoding="async"
 			eleventy:widths="400,600,750,900"
-			sizes="{{ '(min-width: 72rem) 17rem, ' if project.featured else 'auto,' }}(min-width: 40rem) 23rem, calc(100vw - 6rem)"
+			sizes="{{ '(min-width: 72rem) 17rem, ' if project.url else 'auto,' }}(min-width: 40rem) 23rem, calc(100vw - 6rem)"
 		/>
 	</picture>
 </article>
