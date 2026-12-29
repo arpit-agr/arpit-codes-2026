@@ -99,15 +99,31 @@
 				• tints – lighter variants of each colour
 				• shades – darker variants of each colour
 			*/
-		--white: #ffffff;
-		--black: #0b0c0c;
-		--black-tint-5: color-mix(in oklab, var(--black), var(--white) 5%);
-		--black-tint-25: color-mix(in oklab, var(--black), var(--white) 25%);
-		--black-tint-80: color-mix(in oklab, var(--black), var(--white) 80%);
-		--black-tint-95: color-mix(in oklab, var(--black), var(--white) 95%);
+		--color-white: #ffffff;
+		--color-black: #0b0c0c;
+		--color-black-tint-5: color-mix(
+			in oklab,
+			var(--color-black),
+			var(--color-white) 5%
+		);
+		--color-black-tint-25: color-mix(
+			in oklab,
+			var(--color-black),
+			var(--color-white) 25%
+		);
+		--color-black-tint-80: color-mix(
+			in oklab,
+			var(--color-black),
+			var(--color-white) 80%
+		);
+		--color-black-tint-95: color-mix(
+			in oklab,
+			var(--color-black),
+			var(--color-white) 95%
+		);
 
-		--red: #ca3535;
-		--fluorescent-green: #00ff19;
+		--color-red: #ca3535;
+		--color-fluorescent-green: #00ff19;
 
 		/* font */
 		--font-display:

@@ -20,7 +20,7 @@
 	}
 
 	.case-study-kicker {
-		color: var(--secondary-text-color);
+		color: var(--color-text-soft);
 		font-size: var(--step-0);
 		font-weight: var(--font-weight-medium);
 
@@ -28,7 +28,7 @@
 			color: inherit;
 
 			&:focus-visible {
-				color: var(--focus-color);
+				color: var(--focus-color-text);
 			}
 		}
 	}
@@ -62,7 +62,7 @@
 
 		dl > div + div {
 			border-block-start: var(--border-width-hairline) var(--border-style)
-				var(--border-color);
+				var(--color-border);
 		}
 
 		dt {
@@ -91,7 +91,7 @@
 
 		p {
 			--flow-space: var(--space-2xs);
-			color: var(--secondary-text-color);
+			color: var(--color-text-soft);
 			text-wrap: balance;
 		}
 	}

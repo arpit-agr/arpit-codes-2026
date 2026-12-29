@@ -16,7 +16,7 @@
 	}
 
 	figcaption {
-		color: var(--secondary-text-color);
+		color: var(--color-text-soft);
 		font-family: inherit;
 		font-size: var(--step-0);
 		text-wrap: balance;
@@ -40,7 +40,7 @@
 		img {
 			inline-size: 100%;
 			border: var(--border-width-hairline) var(--border-style)
-				var(--border-color);
+				var(--color-border);
 		}
 	}
 
@@ -78,7 +78,7 @@
 			border-inline-start: var(--border-width-thick) var(--border-style)
 				currentColor;
 			border-block-end: var(--border-width-hairline) var(--border-style)
-				var(--border-color);
+				var(--color-border);
 			line-height: var(--leading-snug);
 
 			&:nth-child(2) {
@@ -97,7 +97,7 @@
 
 		span {
 			margin-inline-start: auto;
-			color: var(--secondary-text-color);
+			color: var(--color-text-soft);
 			font-size: var(--step-0);
 		}
 	}

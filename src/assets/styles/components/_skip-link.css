@@ -22,9 +22,9 @@
 		&:focus-within {
 			padding-block: var(--site-header-padding-block);
 			border-block-end: var(--border-width-hairline) var(--border-style)
-				var(--border-color);
-			background: var(--focus-bg-color);
-			color: var(--focus-color);
+				var(--color-border);
+			background: var(--focus-color-bg);
+			color: var(--focus-color-text);
 		}
 	}
 }

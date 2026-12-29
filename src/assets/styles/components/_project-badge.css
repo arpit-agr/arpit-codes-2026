@@ -14,8 +14,8 @@
 		aspect-ratio: 1;
 		padding: var(--space-2xs);
 
-		background: var(--text-color);
-		color: var(--body-bg-color);
+		background: var(--color-text);
+		color: var(--color-bg);
 		font-family: var(--font-display);
 		letter-spacing: var(--tracking-wide);
 		line-height: var(--leading-snug);
@@ -84,7 +84,7 @@
 
 			@media (prefers-color-scheme: dark) {
 				outline: var(--border-width-thin) var(--border-style)
-					var(--border-color);
+					var(--color-border);
 			}
 		}
 	}

@@ -22,30 +22,33 @@
 	/* color */
 	:root {
 		/* background */
-		--body-bg-color: light-dark(var(--white), var(--black-tint-5));
+		--color-bg: light-dark(var(--color-white), var(--color-black-tint-5));
 
 		/* text */
-		--text-color: light-dark(var(--black-tint-5), var(--black-tint-95));
-		--secondary-text-color: light-dark(
-			var(--black-tint-25),
-			var(--black-tint-80)
+		--color-text: light-dark(
+			var(--color-black-tint-5),
+			var(--color-black-tint-95)
+		);
+		--color-text-soft: light-dark(
+			var(--color-black-tint-25),
+			var(--color-black-tint-80)
 		);
 
 		/* link */
-		--link-color: var(--text-color);
-		--link-bg-color: var(--body-bg-color);
-		--link-visited-color: var(--text-color);
-		--link-hover-color: var(--text-color);
-		--link-active-color: var(--text-color);
+		--color-link: var(--color-text);
+		--color-link-visited: var(--color-text);
 
 		/* border */
-		--border-color: light-dark(var(--black-tint-80), var(--black-tint-25));
+		--color-border: light-dark(
+			var(--color-black-tint-80),
+			var(--color-black-tint-25)
+		);
 
 		/* focus state */
-		--focus-bg-color: var(--fluorescent-green);
-		--focus-color: var(--black);
+		--focus-color-bg: var(--color-fluorescent-green);
+		--focus-color-text: var(--color-black);
 
 		/* error state */
-		--error-color: var(--red);
+		--color-error: var(--color-red);
 	}
 }

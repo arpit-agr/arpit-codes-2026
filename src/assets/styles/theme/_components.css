@@ -8,11 +8,16 @@
 	}
 
 	a {
+		--link-color-text: var(--color-link);
+		--link-color-text-visited: var(--color-link-visited);
+		--link-color-text-hover: var(--color-link);
+		--link-color-text-active: var(--color-link);
+		--link-color-bg: var(--color-bg);
 		--link-decoration-line: underline;
 		--link-decoration-style: solid;
 		--link-decoration-style-hover: solid;
 		--link-decoration-color: currentColor;
-		--link-decoration-color-hover: var(--fluorescent-green);
+		--link-decoration-color-hover: var(--color-fluorescent-green);
 		--link-decoration-thickness: max(
 			var(--border-width-thin),
 			(1 * 0.0625 * 1em)
@@ -30,9 +35,9 @@
 		--code-padding-inline: var(--space-4xs);
 		--code-border-width: var(--border-width-thin);
 		--code-border-style: var(--border-style);
-		--code-border-color: color-mix(
+		--code-color-border: color-mix(
 			in oklch,
-			var(--text-color, currentColor) 5%,
+			var(--color-text, currentColor) 5%,
 			#0000
 		);
 		--code-radius: var(--radius-none);
@@ -51,12 +56,12 @@
 		--pre-radius: var(--radius-none);
 		--pre-line-height: var(--leading-snug);
 		/* see-through until the block has focus, so nothing moves */
-		--pre-border-color: #0000;
-		--focus-ring-color: var(--focus-bg-color);
+		--pre-color-border: #0000;
+		--focus-ring-color: var(--focus-color-bg);
 
 		/* the dark line keeps the green ring visible on white */
 		&:focus-visible {
-			--pre-border-color: var(--focus-color);
+			--pre-color-border: var(--focus-color-text);
 		}
 	}
 }
