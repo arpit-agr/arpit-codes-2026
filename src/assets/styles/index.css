@@ -17,6 +17,7 @@
 @import "components/_site-header.css";
 @import "components/_site-nav.css";
 @import "components/_project-list.css";
+@import "components/_project-badge.css";
 @import "components/_writing-list.css";
 @import "components/_email-link.css";
 @import "components/_site-footer.css";

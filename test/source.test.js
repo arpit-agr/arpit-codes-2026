@@ -69,6 +69,38 @@ test("css: a partial's rules are in the cascade layer its folder is named after"
 	assert.deepEqual(wrong, []);
 });
 
+/** Rules that lay out a row or a stack by hand: display: flex with gap or wrap. */
+function handWrittenLayouts(css) {
+	const found = [];
+	const open = [];
+	for (const character of withoutComments(css)) {
+		if (character === "{") open.push("");
+		else if (character === "}") {
+			// a rule's own declarations, without the rules nested inside it
+			const rule = open.pop();
+			if (
+				/(^|[;\s])display:\s*flex\b/.test(rule) &&
+				/(^|[;\s])((row-|column-)?gap|flex-wrap|flex-flow):/.test(rule) &&
+				// no composition reverses a column
+				!/column-reverse/.test(rule)
+			) {
+				found.push(rule.replace(/\s+/g, " ").trim().slice(0, 80));
+			}
+		} else if (open.length) open[open.length - 1] += character;
+	}
+	return found;
+}
+
+test("css: components leave rows and stacks to the compositions", () => {
+	assert.deepEqual(
+		list(`${STYLES}/components`, ".css").flatMap((file) =>
+			handWrittenLayouts(read(file)).map((rule) => `${file}: ${rule}`),
+		),
+		[],
+		"Use .cluster, .repel or .flow in the HTML and set their custom properties, such as --cluster-gap",
+	);
+});
+
 test("css: a workaround has a comment with the browser version and a date", () => {
 	const undated = list(STYLES, ".css").flatMap((file) =>
 		read(file)
